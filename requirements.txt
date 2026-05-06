@@ -1,0 +1,12 @@
+requests
+beautifulsoup4
+pymupdf
+pillow
+pytesseract
+python-dateutil
+streamlit
+pandas
+numpy
+scikit-learn
+sentence-transformers
+tqdm

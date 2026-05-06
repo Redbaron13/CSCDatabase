@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# macOS / editor noise
+.DS_Store
+
+# Local browser and automation artifacts
+.playwright-mcp/
+
+# Databases, backups, and generated binary artifacts
+*.db
+*.sqlite
+*.sqlite3
+*.db.backup*
+*.backup-*
+*.workflow-backup-*
+
+# Generated reports and logs
+reports/
+*.log
+
+# Temporary files
+*.tmp
+*.swp

@@ -452,8 +452,8 @@ def load_pattern_dashboard_result(
     year_min,
     year_max,
     min_confidence,
+    cache_version,
 ):
-    _cache_version = DASHBOARD_CACHE_VERSION
     return build_pattern_dashboard(
         appeal_type=appeal_type or None,
         decision_type=decision_type or None,
@@ -512,6 +512,40 @@ def load_argument_optimization_result(
         appeal_type=appeal_type,
         agency_level=agency_level,
     )
+
+
+def commissioner_table_row(row):
+    return {
+        "commissioner": row.get("commissioner", "Unknown"),
+        "vote_matters": row.get("cases", 0),
+        "appellant_favorable_vote_rate": row.get(
+            "appellant_favorable_vote_rate",
+            row.get("grant_or_reversal_rate", 0.0),
+        ),
+        "appellant_favorable_votes": row.get("appellant_favorable_votes", 0),
+        "appellant_unfavorable_votes": row.get("appellant_unfavorable_votes", 0),
+        "supports_final_csc_result": row.get(
+            "supports_final_result_votes",
+            row.get("cases", 0) - row.get("no_votes", 0),
+        ),
+        "dissenting_votes": row.get("dissenting_votes", row.get("no_votes", 0)),
+        "split_vote_matters": row.get("split_vote_matters", row.get("split_votes", 0)),
+        "abstentions": row.get("abstentions", 0),
+        "recusals": row.get("recusals", 0),
+    }
+
+
+def chair_table_row(row):
+    return {
+        "chair": row.get("chair", "Unknown"),
+        "chair_decisions": row.get("chair_decisions", 0),
+        "appellant_favorable_rate": row.get("appellant_favorable_rate", 0.0),
+        "favorable_decisions": row.get("favorable_decisions", 0),
+        "unfavorable_decisions": row.get("unfavorable_decisions", 0),
+        "mixed_decisions": row.get("mixed_decisions", 0),
+        "procedural_decisions": row.get("procedural_decisions", 0),
+        "top_appeal_type": row.get("top_appeal_type", ""),
+    }
 
 
 def render_case_research(research, filters):
@@ -1402,6 +1436,7 @@ with tab_dashboard:
         dash_year_min,
         dash_year_max,
         dash_min_confidence,
+        DASHBOARD_CACHE_VERSION,
     )
 
     if st.button("Save Pattern Dashboard Report", key="save_pattern_dashboard_report"):
@@ -1493,40 +1528,14 @@ with tab_dashboard:
         "\"Supports final CSC result\" means the member voted for the outcome the Commission actually issued. "
         "\"Dissenting vote\" means the member voted against the final result on a split matter."
     )
-    st.table([
-        {
-            "commissioner": row["commissioner"],
-            "vote_matters": row["cases"],
-            "appellant_favorable_vote_rate": row["appellant_favorable_vote_rate"],
-            "appellant_favorable_votes": row["appellant_favorable_votes"],
-            "appellant_unfavorable_votes": row["appellant_unfavorable_votes"],
-            "supports_final_csc_result": row["supports_final_result_votes"],
-            "dissenting_votes": row["dissenting_votes"],
-            "split_vote_matters": row["split_vote_matters"],
-            "abstentions": row["abstentions"],
-            "recusals": row["recusals"],
-        }
-        for row in dashboard["commissioners"]
-    ])
+    st.table([commissioner_table_row(row) for row in dashboard["commissioners"]])
 
     if dashboard["chair_decision_makers"]:
         st.subheader("Chair-Only Decision Snapshot")
         st.caption(
             "These rows cover written chair or chief executive officer decisions that were not decided by a commission vote."
         )
-        st.table([
-            {
-                "chair": row["chair"],
-                "chair_decisions": row["chair_decisions"],
-                "appellant_favorable_rate": row["appellant_favorable_rate"],
-                "favorable_decisions": row["favorable_decisions"],
-                "unfavorable_decisions": row["unfavorable_decisions"],
-                "mixed_decisions": row["mixed_decisions"],
-                "procedural_decisions": row["procedural_decisions"],
-                "top_appeal_type": row["top_appeal_type"],
-            }
-            for row in dashboard["chair_decision_makers"]
-        ])
+        st.table([chair_table_row(row) for row in dashboard["chair_decision_makers"]])
 
 
 with tab_reports:

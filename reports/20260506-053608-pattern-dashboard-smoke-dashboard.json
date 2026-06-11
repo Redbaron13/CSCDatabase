@@ -1,0 +1,463 @@
+{
+  "report_type": "pattern_dashboard",
+  "title": "smoke-dashboard",
+  "created_at": "2026-05-06T05:36:08",
+  "filters": {
+    "appeal_type": "major_discipline"
+  },
+  "result_count": 470,
+  "dashboard": {
+    "summary": {
+      "total_cases": 470,
+      "average_confidence": 0.977,
+      "earliest_meeting_date": "2020-01-15",
+      "latest_meeting_date": "2026-04-08"
+    },
+    "outcomes": [
+      {
+        "label": "denied",
+        "count": 171
+      },
+      {
+        "label": "reversed",
+        "count": 94
+      },
+      {
+        "label": "granted",
+        "count": 76
+      },
+      {
+        "label": "dismissed",
+        "count": 63
+      },
+      {
+        "label": "modified",
+        "count": 28
+      },
+      {
+        "label": "affirmed",
+        "count": 27
+      },
+      {
+        "label": "remanded",
+        "count": 7
+      },
+      {
+        "label": "oal_referral",
+        "count": 4
+      }
+    ],
+    "votes": [
+      {
+        "label": "unknown",
+        "count": 260
+      },
+      {
+        "label": "unanimous",
+        "count": 186
+      },
+      {
+        "label": "split",
+        "count": 24
+      }
+    ],
+    "appeal_types": [
+      {
+        "label": "major_discipline",
+        "count": 470
+      }
+    ],
+    "decision_types": [
+      {
+        "label": "appeal",
+        "count": 470
+      }
+    ],
+    "years": [
+      {
+        "label": 2026,
+        "count": 22
+      },
+      {
+        "label": 2025,
+        "count": 2
+      },
+      {
+        "label": 2024,
+        "count": 83
+      },
+      {
+        "label": 2023,
+        "count": 91
+      },
+      {
+        "label": 2022,
+        "count": 88
+      },
+      {
+        "label": 2021,
+        "count": 99
+      },
+      {
+        "label": 2020,
+        "count": 85
+      }
+    ],
+    "top_issues": [
+      {
+        "label": "discipline",
+        "count": 470
+      },
+      {
+        "label": "oal_referral",
+        "count": 424
+      },
+      {
+        "label": "procedural_issue",
+        "count": 151
+      },
+      {
+        "label": "timeliness",
+        "count": 40
+      }
+    ],
+    "top_arguments": [
+      {
+        "label": "burden_issue",
+        "count": 313
+      },
+      {
+        "label": "procedural_failure",
+        "count": 141
+      },
+      {
+        "label": "arbitrary_capricious",
+        "count": 105
+      },
+      {
+        "label": "bad_faith",
+        "count": 79
+      }
+    ],
+    "top_topics": [
+      {
+        "label": "major discipline",
+        "count": 470
+      },
+      {
+        "label": "appeal",
+        "count": 470
+      },
+      {
+        "label": "discipline",
+        "count": 470
+      },
+      {
+        "label": "oal referral",
+        "count": 424
+      },
+      {
+        "label": "burden issue",
+        "count": 313
+      },
+      {
+        "label": "disciplinary removal",
+        "count": 281
+      },
+      {
+        "label": "back pay",
+        "count": 197
+      },
+      {
+        "label": "denied outcome",
+        "count": 171
+      },
+      {
+        "label": "disciplinary suspension",
+        "count": 167
+      },
+      {
+        "label": "municipal service",
+        "count": 162
+      },
+      {
+        "label": "procedural issue",
+        "count": 151
+      },
+      {
+        "label": "procedural failure",
+        "count": 141
+      },
+      {
+        "label": "county service",
+        "count": 119
+      },
+      {
+        "label": "state service",
+        "count": 110
+      },
+      {
+        "label": "arbitrary capricious",
+        "count": 105
+      }
+    ],
+    "commissioners": [
+      {
+        "commissioner": "Allison Chris Myers",
+        "cases": 796,
+        "grant_or_reversal_rate": 0.371,
+        "denial_or_affirmance_count": 420,
+        "split_votes": 6,
+        "no_votes": 1,
+        "abstentions": 0,
+        "recusals": 0,
+        "issues": {
+          "discipline": 179,
+          "oal_referral": 225,
+          "extension": 3,
+          "timeliness": 54,
+          "working_test_period": 40,
+          "discrimination": 67,
+          "exam": 239,
+          "administrative_appeal": 49,
+          "classification": 41,
+          "reconsideration": 21,
+          "medical_psychological_disqualification": 50,
+          "eligible_list": 64,
+          "procedural_issue": 80,
+          "back_pay": 7
+        }
+      },
+      {
+        "commissioner": "Dolores Gorczyca",
+        "cases": 627,
+        "grant_or_reversal_rate": 0.372,
+        "denial_or_affirmance_count": 325,
+        "split_votes": 9,
+        "no_votes": 1,
+        "abstentions": 0,
+        "recusals": 3,
+        "issues": {
+          "discipline": 148,
+          "oal_referral": 192,
+          "extension": 1,
+          "timeliness": 40,
+          "working_test_period": 30,
+          "discrimination": 53,
+          "exam": 181,
+          "administrative_appeal": 41,
+          "classification": 36,
+          "reconsideration": 18,
+          "medical_psychological_disqualification": 40,
+          "eligible_list": 48,
+          "procedural_issue": 67,
+          "layoff": 1,
+          "back_pay": 6
+        }
+      },
+      {
+        "commissioner": "Daniel O'Mullan",
+        "cases": 431,
+        "grant_or_reversal_rate": 0.367,
+        "denial_or_affirmance_count": 237,
+        "split_votes": 0,
+        "no_votes": 0,
+        "abstentions": 0,
+        "recusals": 0,
+        "issues": {
+          "discipline": 100,
+          "oal_referral": 115,
+          "procedural_issue": 47,
+          "working_test_period": 21,
+          "extension": 2,
+          "eligible_list": 41,
+          "exam": 125,
+          "timeliness": 30,
+          "classification": 16,
+          "medical_psychological_disqualification": 32,
+          "discrimination": 29,
+          "reconsideration": 14,
+          "administrative_appeal": 25,
+          "back_pay": 3
+        }
+      },
+      {
+        "commissioner": "Diomedes Tsitouras",
+        "cases": 403,
+        "grant_or_reversal_rate": 0.387,
+        "denial_or_affirmance_count": 206,
+        "split_votes": 9,
+        "no_votes": 1,
+        "abstentions": 0,
+        "recusals": 0,
+        "issues": {
+          "discipline": 113,
+          "oal_referral": 133,
+          "extension": 2,
+          "timeliness": 33,
+          "working_test_period": 21,
+          "discrimination": 29,
+          "exam": 92,
+          "administrative_appeal": 27,
+          "classification": 18,
+          "reconsideration": 17,
+          "medical_psychological_disqualification": 29,
+          "eligible_list": 35,
+          "procedural_issue": 53,
+          "layoff": 1,
+          "back_pay": 2
+        }
+      },
+      {
+        "commissioner": "Christina Mongon",
+        "cases": 243,
+        "grant_or_reversal_rate": 0.407,
+        "denial_or_affirmance_count": 119,
+        "split_votes": 9,
+        "no_votes": 0,
+        "abstentions": 0,
+        "recusals": 2,
+        "issues": {
+          "discipline": 63,
+          "oal_referral": 82,
+          "extension": 2,
+          "timeliness": 22,
+          "working_test_period": 15,
+          "discrimination": 19,
+          "exam": 56,
+          "administrative_appeal": 20,
+          "classification": 15,
+          "reconsideration": 10,
+          "medical_psychological_disqualification": 16,
+          "eligible_list": 19,
+          "procedural_issue": 28,
+          "layoff": 1,
+          "back_pay": 3
+        }
+      },
+      {
+        "commissioner": "Delores Gorczyca",
+        "cases": 103,
+        "grant_or_reversal_rate": 0.311,
+        "denial_or_affirmance_count": 62,
+        "split_votes": 0,
+        "no_votes": 0,
+        "abstentions": 0,
+        "recusals": 0,
+        "issues": {
+          "eligible_list": 7,
+          "oal_referral": 23,
+          "procedural_issue": 11,
+          "discipline": 21,
+          "timeliness": 11,
+          "working_test_period": 3,
+          "medical_psychological_disqualification": 5,
+          "exam": 39,
+          "discrimination": 9,
+          "reconsideration": 3,
+          "back_pay": 1,
+          "administrative_appeal": 3,
+          "extension": 1,
+          "classification": 2
+        }
+      },
+      {
+        "commissioner": "Daniel W. O'Mullan",
+        "cases": 89,
+        "grant_or_reversal_rate": 0.461,
+        "denial_or_affirmance_count": 33,
+        "split_votes": 7,
+        "no_votes": 0,
+        "abstentions": 1,
+        "recusals": 0,
+        "issues": {
+          "discipline": 25,
+          "oal_referral": 37,
+          "extension": 1,
+          "timeliness": 9,
+          "working_test_period": 7,
+          "discrimination": 8,
+          "exam": 18,
+          "administrative_appeal": 6,
+          "classification": 6,
+          "reconsideration": 4,
+          "medical_psychological_disqualification": 6,
+          "eligible_list": 6,
+          "procedural_issue": 9,
+          "layoff": 1,
+          "back_pay": 1
+        }
+      },
+      {
+        "commissioner": "Mary Cruz",
+        "cases": 31,
+        "grant_or_reversal_rate": 0.419,
+        "denial_or_affirmance_count": 14,
+        "split_votes": 3,
+        "no_votes": 1,
+        "abstentions": 0,
+        "recusals": 0,
+        "issues": {
+          "discipline": 10,
+          "oal_referral": 15,
+          "procedural_issue": 7,
+          "working_test_period": 1,
+          "discrimination": 3,
+          "exam": 4,
+          "administrative_appeal": 2,
+          "timeliness": 3,
+          "reconsideration": 4,
+          "layoff": 1,
+          "medical_psychological_disqualification": 1,
+          "eligible_list": 1,
+          "back_pay": 1,
+          "classification": 3
+        }
+      },
+      {
+        "commissioner": "Dolores Gorczyca Daniel W. O'Mullan",
+        "cases": 14,
+        "grant_or_reversal_rate": 0.429,
+        "denial_or_affirmance_count": 5,
+        "split_votes": 0,
+        "no_votes": 0,
+        "abstentions": 0,
+        "recusals": 0,
+        "issues": {
+          "discipline": 4,
+          "oal_referral": 4,
+          "medical_psychological_disqualification": 2,
+          "eligible_list": 1,
+          "administrative_appeal": 1,
+          "timeliness": 1,
+          "exam": 1,
+          "discrimination": 2,
+          "reconsideration": 1,
+          "procedural_issue": 2,
+          "working_test_period": 1
+        }
+      },
+      {
+        "commissioner": "Deirdré L. Webster Cobb",
+        "cases": 13,
+        "grant_or_reversal_rate": 0.308,
+        "denial_or_affirmance_count": 5,
+        "split_votes": 0,
+        "no_votes": 0,
+        "abstentions": 0,
+        "recusals": 0,
+        "issues": {
+          "discipline": 4,
+          "oal_referral": 4,
+          "procedural_issue": 2,
+          "medical_psychological_disqualification": 1,
+          "eligible_list": 2,
+          "discrimination": 1,
+          "timeliness": 1,
+          "administrative_appeal": 1,
+          "exam": 4
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "report_type": "search",
+  "title": "smoke-search",
+  "created_at": "2026-05-06T05:36:08",
+  "filters": {
+    "appeal_type": "exam_scoring"
+  },
+  "result_count": 3,
+  "rows": [
+    {
+      "id": 9,
+      "meeting_date": "2026-04-08",
+      "case_title": "In the Matters of Chris Wojaczyk and Leslie Robertson",
+      "agency_name": "Youth Justice Commission",
+      "appeal_type": "exam_scoring",
+      "outcome": "denied",
+      "data_confidence": 1.0,
+      "topic_tags": "examination appeal, exam, state service, denied outcome, burden issue, exam argument",
+      "headnote": "Examination appeal involving Chris Wojaczyk and Leslie Robertson and Youth Justice Commission. Outcome: denied. Topics: examination appeal, exam, state service, denied outcome.",
+      "url": "https://www.nj.gov/csc/about/meetings/minutes/decisions/2026%20pdf%20decisions/4-8-26%20meeting/B-003%20%2004-08-2026%20SCD.pdf"
+    },
+    {
+      "id": 25,
+      "meeting_date": "2026-03-18",
+      "case_title": "In the Matter of Fabienne Debe Family Service Worker (C0159G)",
+      "agency_name": "Essex County",
+      "appeal_type": "exam_scoring",
+      "outcome": "denied",
+      "data_confidence": 1.0,
+      "topic_tags": "examination appeal, exam, county service, denied outcome, burden issue, exam argument, education requirements, provisional service",
+      "headnote": "Examination appeal involving Fabienne Debe Family Service Worker (C0159G) and Essex County. Outcome: denied. Topics: examination appeal, exam, county service, denied outcome.",
+      "url": "https://www.nj.gov/csc/about/meetings/minutes/decisions/2026%20pdf%20decisions/3-18-26%20meeting/B-002%20%2003-18-2026%20ED.pdf"
+    },
+    {
+      "id": 26,
+      "meeting_date": "2026-03-18",
+      "case_title": "In the Matter of Anthony Steneck",
+      "agency_name": "Union County",
+      "appeal_type": "exam_scoring",
+      "outcome": "denied",
+      "data_confidence": 1.0,
+      "topic_tags": "examination appeal, exam, county service, denied outcome, burden issue, exam argument",
+      "headnote": "Examination appeal involving Anthony Steneck and Union County. Outcome: denied. Topics: examination appeal, exam, county service, denied outcome.",
+      "url": "https://www.nj.gov/csc/about/meetings/minutes/decisions/2026%20pdf%20decisions/3-18-26%20meeting/B-003%20%2003-18-2026%20SCD.pdf"
+    }
+  ]
+}

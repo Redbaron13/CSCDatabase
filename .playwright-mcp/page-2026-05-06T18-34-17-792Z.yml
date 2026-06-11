@@ -1,0 +1,1306 @@
+- generic [ref=e3]:
+  - banner [ref=e6]:
+    - generic [ref=e9]:
+      - button "Deploy" [ref=e11] [cursor=pointer]:
+        - generic [ref=e13]: Deploy
+      - button "Main menu" [ref=e15] [cursor=pointer]:
+        - img [ref=e16]
+  - generic [ref=e19]:
+    - heading "CSC Precedent Finder and Timeline ML Analyzer" [level=1] [ref=e24]:
+      - text: CSC Precedent Finder and Timeline ML Analyzer
+      - generic [ref=e25]:
+        - link "Link to heading":
+          - /url: "#csc-precedent-finder-and-timeline-ml-analyzer"
+          - img
+    - generic [ref=e29]:
+      - generic [ref=e30]:
+        - tablist [ref=e32]:
+          - tab "Search" [ref=e33] [cursor=pointer]:
+            - paragraph [ref=e35]: Search
+          - tab "Vote Review" [ref=e36] [cursor=pointer]:
+            - paragraph [ref=e38]: Vote Review
+          - tab "Database Health" [ref=e39] [cursor=pointer]:
+            - paragraph [ref=e41]: Database Health
+          - tab "Case Research" [active] [selected] [ref=e42] [cursor=pointer]:
+            - paragraph [ref=e44]: Case Research
+          - tab "Pattern Dashboard" [ref=e45] [cursor=pointer]:
+            - paragraph [ref=e47]: Pattern Dashboard
+          - tab "Saved Reports" [ref=e48] [cursor=pointer]:
+            - paragraph [ref=e50]: Saved Reports
+          - tab "Timeline ML Predictor" [ref=e51] [cursor=pointer]:
+            - paragraph [ref=e53]: Timeline ML Predictor
+          - tab "Predict Existing Case" [ref=e54] [cursor=pointer]:
+            - paragraph [ref=e56]: Predict Existing Case
+          - tab "Argument Optimizer" [ref=e57] [cursor=pointer]:
+            - paragraph [ref=e59]: Argument Optimizer
+        - tabpanel "Case Research" [ref=e209]:
+          - generic [ref=e210]:
+            - heading "Case Research Lab" [level=2] [ref=e215]:
+              - text: Case Research Lab
+              - generic [ref=e216]:
+                - link "Link to heading":
+                  - /url: "#case-research-lab"
+                  - img
+            - paragraph [ref=e221]: Find a case by name, docket number, file code, agency, or record ID, then pull similar cases, cluster patterns, and argument trends.
+            - paragraph [ref=e226]: You can also start this workflow from the Search tab by clicking "Find Similar Cases" on a case result.
+            - paragraph [ref=e231]: "Researchable records: 3033. Internal record IDs still exist, but you should not need to memorize them. IDs can have gaps up to 3425."
+            - generic [ref=e233]:
+              - generic [ref=e234]:
+                - paragraph [ref=e237]: Find case for research
+                - button "Help for Find case for research" [ref=e241] [cursor=pointer]:
+                  - img [ref=e242]
+              - textbox "Find case for research" [ref=e247]:
+                - /placeholder: John Arrington, 2026-1234, A-3, Mercer County, or 398
+            - paragraph [ref=e252]: Matching case records. Start typing to narrow the list, or leave it blank to browse recent records.
+            - generic [ref=e257]:
+              - button "Show/hide columns" [ref=e261] [cursor=pointer]:
+                - img [ref=e262]
+              - button "Download as CSV" [ref=e267] [cursor=pointer]:
+                - img [ref=e268]
+              - button "Search" [ref=e273] [cursor=pointer]:
+                - img [ref=e274]
+              - button "Fullscreen" [ref=e279] [cursor=pointer]:
+                - img [ref=e280]
+            - generic [ref=e292]:
+              - paragraph [ref=e296]: Choose case for similar-case research
+              - generic [ref=e298]:
+                - generic [ref=e299]:
+                  - generic [ref=e300]: "Record #1 | 2026-04-08 | Docket 2024-1336 | In the Matter of Na Asha Brown, a County Correctional Police Officer"
+                  - 'combobox "Selected Record #1 | 2026-04-08 | Docket 2024-1336 | In the Matter of Na Asha Brown, a County Correctional Police Officer. Choose case for similar-case research" [ref=e302]'
+                - img "open" [ref=e304]
+            - group [ref=e308]:
+              - 'generic "keyboard_arrow_right Advanced: use an internal record ID directly" [ref=e309] [cursor=pointer]':
+                - generic [ref=e310]:
+                  - generic [ref=e312]: keyboard_arrow_right
+                  - paragraph [ref=e315]: "Advanced: use an internal record ID directly"
+            - generic [ref=e317]:
+              - generic [ref=e322]:
+                - paragraph [ref=e326]: Similar cases to show
+                - generic [ref=e327]:
+                  - slider "Similar cases to show" [ref=e331]:
+                    - generic:
+                      - generic:
+                        - paragraph: "10"
+                  - generic:
+                    - generic:
+                      - paragraph: "5"
+                    - generic:
+                      - paragraph: "20"
+              - generic [ref=e337]:
+                - paragraph [ref=e341]: Cluster similarity threshold
+                - generic [ref=e342]:
+                  - slider "Cluster similarity threshold" [ref=e346]:
+                    - generic:
+                      - generic:
+                        - paragraph: "0.45"
+                  - generic:
+                    - generic:
+                      - paragraph: "0.30"
+                    - generic:
+                      - paragraph: "0.80"
+            - generic [ref=e350]:
+              - paragraph [ref=e354]: Minimum data confidence for similar cases
+              - generic [ref=e355]:
+                - slider "Minimum data confidence for similar cases" [ref=e359]:
+                  - generic:
+                    - generic:
+                      - paragraph: "0.65"
+                - generic:
+                  - generic:
+                    - paragraph: "0.00"
+                  - generic:
+                    - paragraph: "1.00"
+            - button "Analyze Selected Case" [ref=e363] [cursor=pointer]:
+              - paragraph [ref=e367]: Analyze Selected Case
+            - heading "In the Matter of Na Asha Brown, a County Correctional Police Officer" [level=3] [ref=e372]:
+              - text: In the Matter of Na Asha Brown, a County Correctional Police Officer
+              - generic [ref=e373]:
+                - link "Link to heading":
+                  - /url: "#in-the-matter-of-na-asha-brown-a-county-correctional-police-officer"
+                  - img
+            - paragraph [ref=e378]: "Case #1 | 2026-04-08 | confidence=1.000"
+            - paragraph [ref=e383]: "Major discipline involving Na Asha Brown, a County Correctional Police Officer and Mercer County Department of Corrections. Result: Appeal granted; removal reversed. ALJ recommendation: reverse the removal. Topics: major discipline, discipline, procedural issue, arbitrary capricious."
+            - paragraph [ref=e388]: "Topics: major discipline, discipline, procedural issue, arbitrary capricious, burden issue, procedural failure, back pay, reinstatement, disciplinary removal"
+            - button "Save Case Research Report" [ref=e391] [cursor=pointer]:
+              - paragraph [ref=e395]: Save Case Research Report
+            - generic [ref=e397]:
+              - generic [ref=e399]:
+                - paragraph [ref=e404]: "Agency: Mercer County Department of Corrections"
+                - paragraph [ref=e409]: "Agency Level: county"
+                - paragraph [ref=e414]: "Appeal Type: major_discipline"
+              - generic [ref=e416]:
+                - paragraph [ref=e421]: "Decision Type: appeal"
+                - paragraph [ref=e426]: "Outcome: granted"
+                - paragraph [ref=e431]: "Vote: unanimous"
+                - paragraph [ref=e436]: "ALJ Recommendation: reverse the removal"
+              - generic [ref=e438]:
+                - paragraph [ref=e443]: "Issues: discipline,procedural_issue"
+                - paragraph [ref=e448]: "Arguments: arbitrary_capricious,burden_issue,procedural_failure"
+                - paragraph [ref=e453]:
+                  - link "Open Decision" [ref=e454] [cursor=pointer]:
+                    - /url: https://www.nj.gov/csc/about/meetings/minutes/decisions/2026%20pdf%20decisions/4-8-26%20meeting/A002%20BROWN%20NA%20ASHA.pdf
+            - heading "Similar Cases" [level=3] [ref=e459]:
+              - text: Similar Cases
+              - generic [ref=e460]:
+                - link "Link to heading":
+                  - /url: "#similar-cases"
+                  - img
+            - paragraph [ref=e465]: "Cluster size above threshold: 30"
+            - heading "#439 - In the Matter of Kevin Norton (score=0.7892)" [level=3] [ref=e471]:
+              - text: "#439 - In the Matter of Kevin Norton (score=0.7892)"
+              - generic [ref=e472]:
+                - link "Link to heading":
+                  - /url: "#439-in-the-matter-of-kevin-norton-score-0-7892"
+                  - img
+            - paragraph [ref=e477]: "Agency: Wanaque Police Department | Appeal Type: major_discipline | Outcome: granted | Confidence: 1.000"
+            - paragraph [ref=e482]: "Topics: major discipline, discipline, procedural issue, arbitrary capricious, burden issue, procedural failure, ada accommodation, back pay, reinstatement, disciplinary removal, disciplinary suspension"
+            - paragraph [ref=e487]: "Major discipline involving Kevin Norton and Wanaque Police Department. Result: Appeal granted; removal reversed. ALJ recommendation: modify the removal to a 45 working day suspension. Topics: major discipline, discipline, procedural issue, arbitrary capricious."
+            - button "Research This Similar Case" [ref=e490] [cursor=pointer]:
+              - paragraph [ref=e494]: Research This Similar Case
+            - generic [ref=e500]:
+              - generic [ref=e502] [cursor=pointer]:
+                - img [ref=e505]
+                - generic [ref=e507]: "{"
+              - generic [ref=e509]:
+                - generic [ref=e510]:
+                  - generic [ref=e511]:
+                    - generic [ref=e512]:
+                      - text: "\""
+                      - generic [ref=e513]: timeline
+                      - text: "\""
+                    - generic [ref=e514]: ":"
+                  - generic [ref=e516] [cursor=pointer]: "1"
+                - generic [ref=e517]:
+                  - generic [ref=e518]:
+                    - generic [ref=e519]:
+                      - text: "\""
+                      - generic [ref=e520]: arguments
+                      - text: "\""
+                    - generic [ref=e521]: ":"
+                  - generic [ref=e523] [cursor=pointer]: "1"
+                - generic [ref=e524]:
+                  - generic [ref=e525]:
+                    - generic [ref=e526]:
+                      - text: "\""
+                      - generic [ref=e527]: issues
+                      - text: "\""
+                    - generic [ref=e528]: ":"
+                  - generic [ref=e530] [cursor=pointer]: "1"
+                - generic [ref=e531]:
+                  - generic [ref=e532]:
+                    - generic [ref=e533]:
+                      - text: "\""
+                      - generic [ref=e534]: title
+                      - text: "\""
+                    - generic [ref=e535]: ":"
+                  - generic [ref=e537] [cursor=pointer]: "0"
+                - generic [ref=e538]:
+                  - generic [ref=e539]:
+                    - generic [ref=e540]:
+                      - text: "\""
+                      - generic [ref=e541]: headnote
+                      - text: "\""
+                    - generic [ref=e542]: ":"
+                  - generic [ref=e544] [cursor=pointer]: "0.5"
+                - generic [ref=e545]:
+                  - generic [ref=e546]:
+                    - generic [ref=e547]:
+                      - text: "\""
+                      - generic [ref=e548]: topics
+                      - text: "\""
+                    - generic [ref=e549]: ":"
+                  - generic [ref=e551] [cursor=pointer]: "0.8182"
+                - generic [ref=e552]:
+                  - generic [ref=e553]:
+                    - generic [ref=e554]:
+                      - text: "\""
+                      - generic [ref=e555]: metadata
+                      - text: "\""
+                    - generic [ref=e556]: ":"
+                  - generic [ref=e558] [cursor=pointer]: "0.65"
+                - generic [ref=e559]:
+                  - generic [ref=e560]:
+                    - generic [ref=e561]:
+                      - text: "\""
+                      - generic [ref=e562]: outcome
+                      - text: "\""
+                    - generic [ref=e563]: ":"
+                  - generic [ref=e565] [cursor=pointer]: "1"
+                - generic [ref=e566]:
+                  - generic [ref=e567]:
+                    - generic [ref=e568]:
+                      - text: "\""
+                      - generic [ref=e569]: confidence_factor
+                      - text: "\""
+                    - generic [ref=e570]: ":"
+                  - generic [ref=e572] [cursor=pointer]: "1"
+              - generic [ref=e574] [cursor=pointer]: "}"
+            - paragraph [ref=e579]:
+              - text: "[Open Similar Decision]("
+              - link "https://www.nj.gov/csc/about/meetings/minutes/decisions/2024%20pdf" [ref=e580] [cursor=pointer]:
+                - /url: https://www.nj.gov/csc/about/meetings/minutes/decisions/2024%20pdf
+              - text: decisions/2-28-24 meeting/A005 NORTON KEVIN.pdf)
+            - heading "#3242 - In the Matter of Sergio Santiago (score=0.7684)" [level=3] [ref=e586]:
+              - text: "#3242 - In the Matter of Sergio Santiago (score=0.7684)"
+              - generic [ref=e587]:
+                - link "Link to heading":
+                  - /url: "#3242-in-the-matter-of-sergio-santiago-score-0-7684"
+                  - img
+            - paragraph [ref=e592]: "Agency: Northern State Prison Department of Corrections | Appeal Type: major_discipline | Outcome: granted | Confidence: 1.000"
+            - paragraph [ref=e597]: "Topics: major discipline, discipline, procedural issue, arbitrary capricious, burden issue, procedural failure, back pay, reinstatement, disciplinary removal"
+            - paragraph [ref=e602]: "Major discipline involving Sergio Santiago and Northern State Prison Department of Corrections. Result: Appeal granted; removal reversed. ALJ recommendation: reverse the removal. Topics: major discipline, discipline, procedural issue, arbitrary capricious."
+            - button "Research This Similar Case" [ref=e605] [cursor=pointer]:
+              - paragraph [ref=e609]: Research This Similar Case
+            - generic [ref=e615]:
+              - generic [ref=e617] [cursor=pointer]:
+                - img [ref=e620]
+                - generic [ref=e622]: "{"
+              - generic [ref=e624]:
+                - generic [ref=e625]:
+                  - generic [ref=e626]:
+                    - generic [ref=e627]:
+                      - text: "\""
+                      - generic [ref=e628]: timeline
+                      - text: "\""
+                    - generic [ref=e629]: ":"
+                  - generic [ref=e631] [cursor=pointer]: "0.75"
+                - generic [ref=e632]:
+                  - generic [ref=e633]:
+                    - generic [ref=e634]:
+                      - text: "\""
+                      - generic [ref=e635]: arguments
+                      - text: "\""
+                    - generic [ref=e636]: ":"
+                  - generic [ref=e638] [cursor=pointer]: "1"
+                - generic [ref=e639]:
+                  - generic [ref=e640]:
+                    - generic [ref=e641]:
+                      - text: "\""
+                      - generic [ref=e642]: issues
+                      - text: "\""
+                    - generic [ref=e643]: ":"
+                  - generic [ref=e645] [cursor=pointer]: "1"
+                - generic [ref=e646]:
+                  - generic [ref=e647]:
+                    - generic [ref=e648]:
+                      - text: "\""
+                      - generic [ref=e649]: title
+                      - text: "\""
+                    - generic [ref=e650]: ":"
+                  - generic [ref=e652] [cursor=pointer]: "0"
+                - generic [ref=e653]:
+                  - generic [ref=e654]:
+                    - generic [ref=e655]:
+                      - text: "\""
+                      - generic [ref=e656]: headnote
+                      - text: "\""
+                    - generic [ref=e657]: ":"
+                  - generic [ref=e659] [cursor=pointer]: "0.5926"
+                - generic [ref=e660]:
+                  - generic [ref=e661]:
+                    - generic [ref=e662]:
+                      - text: "\""
+                      - generic [ref=e663]: topics
+                      - text: "\""
+                    - generic [ref=e664]: ":"
+                  - generic [ref=e666] [cursor=pointer]: "1"
+                - generic [ref=e667]:
+                  - generic [ref=e668]:
+                    - generic [ref=e669]:
+                      - text: "\""
+                      - generic [ref=e670]: metadata
+                      - text: "\""
+                    - generic [ref=e671]: ":"
+                  - generic [ref=e673] [cursor=pointer]: "0.65"
+                - generic [ref=e674]:
+                  - generic [ref=e675]:
+                    - generic [ref=e676]:
+                      - text: "\""
+                      - generic [ref=e677]: outcome
+                      - text: "\""
+                    - generic [ref=e678]: ":"
+                  - generic [ref=e680] [cursor=pointer]: "1"
+                - generic [ref=e681]:
+                  - generic [ref=e682]:
+                    - generic [ref=e683]:
+                      - text: "\""
+                      - generic [ref=e684]: confidence_factor
+                      - text: "\""
+                    - generic [ref=e685]: ":"
+                  - generic [ref=e687] [cursor=pointer]: "1"
+              - generic [ref=e689] [cursor=pointer]: "}"
+            - paragraph [ref=e694]:
+              - text: "[Open Similar Decision]("
+              - link "https://www.nj.gov/csc/about/meetings/minutes/decisions/2023pdf/05-03-23/A010%20SANTIAGO" [ref=e695] [cursor=pointer]:
+                - /url: https://www.nj.gov/csc/about/meetings/minutes/decisions/2023pdf/05-03-23/A010%20SANTIAGO
+              - text: SERGIO.pdf)
+            - heading "#3080 - In the Matter of Ellen Ganopolous (score=0.7612)" [level=3] [ref=e701]:
+              - text: "#3080 - In the Matter of Ellen Ganopolous (score=0.7612)"
+              - generic [ref=e702]:
+                - link "Link to heading":
+                  - /url: "#3080-in-the-matter-of-ellen-ganopolous-score-0-7612"
+                  - img
+            - paragraph [ref=e707]: "Agency: Ocean County Department of Roads | Appeal Type: major_discipline | Outcome: granted | Confidence: 1.000"
+            - paragraph [ref=e712]: "Topics: major discipline, discipline, procedural issue, burden issue, procedural failure, back pay, reinstatement, disciplinary removal"
+            - paragraph [ref=e717]: "Major discipline involving Ellen Ganopolous and Ocean County Department of Roads. Result: Appeal granted; removal reversed. ALJ recommendation: modify the removal to a six-month suspension. Topics: major discipline, discipline, procedural issue, burden issue."
+            - button "Research This Similar Case" [ref=e720] [cursor=pointer]:
+              - paragraph [ref=e724]: Research This Similar Case
+            - generic [ref=e730]:
+              - generic [ref=e732] [cursor=pointer]:
+                - img [ref=e735]
+                - generic [ref=e737]: "{"
+              - generic [ref=e739]:
+                - generic [ref=e740]:
+                  - generic [ref=e741]:
+                    - generic [ref=e742]:
+                      - text: "\""
+                      - generic [ref=e743]: timeline
+                      - text: "\""
+                    - generic [ref=e744]: ":"
+                  - generic [ref=e746] [cursor=pointer]: "1"
+                - generic [ref=e747]:
+                  - generic [ref=e748]:
+                    - generic [ref=e749]:
+                      - text: "\""
+                      - generic [ref=e750]: arguments
+                      - text: "\""
+                    - generic [ref=e751]: ":"
+                  - generic [ref=e753] [cursor=pointer]: "0.6667"
+                - generic [ref=e754]:
+                  - generic [ref=e755]:
+                    - generic [ref=e756]:
+                      - text: "\""
+                      - generic [ref=e757]: issues
+                      - text: "\""
+                    - generic [ref=e758]: ":"
+                  - generic [ref=e760] [cursor=pointer]: "1"
+                - generic [ref=e761]:
+                  - generic [ref=e762]:
+                    - generic [ref=e763]:
+                      - text: "\""
+                      - generic [ref=e764]: title
+                      - text: "\""
+                    - generic [ref=e765]: ":"
+                  - generic [ref=e767] [cursor=pointer]: "0"
+                - generic [ref=e768]:
+                  - generic [ref=e769]:
+                    - generic [ref=e770]:
+                      - text: "\""
+                      - generic [ref=e771]: headnote
+                      - text: "\""
+                    - generic [ref=e772]: ":"
+                  - generic [ref=e774] [cursor=pointer]: "0.4062"
+                - generic [ref=e775]:
+                  - generic [ref=e776]:
+                    - generic [ref=e777]:
+                      - text: "\""
+                      - generic [ref=e778]: topics
+                      - text: "\""
+                    - generic [ref=e779]: ":"
+                  - generic [ref=e781] [cursor=pointer]: "0.8889"
+                - generic [ref=e782]:
+                  - generic [ref=e783]:
+                    - generic [ref=e784]:
+                      - text: "\""
+                      - generic [ref=e785]: metadata
+                      - text: "\""
+                    - generic [ref=e786]: ":"
+                  - generic [ref=e788] [cursor=pointer]: "0.8"
+                - generic [ref=e789]:
+                  - generic [ref=e790]:
+                    - generic [ref=e791]:
+                      - text: "\""
+                      - generic [ref=e792]: outcome
+                      - text: "\""
+                    - generic [ref=e793]: ":"
+                  - generic [ref=e795] [cursor=pointer]: "1"
+                - generic [ref=e796]:
+                  - generic [ref=e797]:
+                    - generic [ref=e798]:
+                      - text: "\""
+                      - generic [ref=e799]: confidence_factor
+                      - text: "\""
+                    - generic [ref=e800]: ":"
+                  - generic [ref=e802] [cursor=pointer]: "1"
+              - generic [ref=e804] [cursor=pointer]: "}"
+            - paragraph [ref=e809]:
+              - text: "[Open Similar Decision]("
+              - link "https://www.nj.gov/csc/about/meetings/minutes/decisions/2023pdf/9-20-23/A003%20GANOPOLOUS" [ref=e810] [cursor=pointer]:
+                - /url: https://www.nj.gov/csc/about/meetings/minutes/decisions/2023pdf/9-20-23/A003%20GANOPOLOUS
+              - text: ELLEN.pdf)
+            - heading "#18 - In the Matter of Ronald Artis-Font, a Police Officer (score=0.7438)" [level=3] [ref=e816]:
+              - text: "#18 - In the Matter of Ronald Artis-Font, a Police Officer (score=0.7438)"
+              - generic [ref=e817]:
+                - link "Link to heading":
+                  - /url: "#18-in-the-matter-of-ronald-artis-font-a-police-officer-score-0-7438"
+                  - img
+            - paragraph [ref=e822]: "Agency: City of East Orange Department of Public Safety | Appeal Type: major_discipline | Outcome: granted | Confidence: 1.000"
+            - paragraph [ref=e827]: "Topics: major discipline, discipline, procedural issue, arbitrary capricious, burden issue, procedural failure, back pay, disciplinary suspension"
+            - paragraph [ref=e832]: "Major discipline involving Ronald Artis-Font, a Police Officer and City of East Orange Department of Public Safety. Result: Appeal granted; removal reversed. ALJ recommendation: uphold the 10 working day suspension. Topics: major discipline, discipline, procedural issue, arbitrary capricious."
+            - button "Research This Similar Case" [ref=e835] [cursor=pointer]:
+              - paragraph [ref=e839]: Research This Similar Case
+            - generic [ref=e845]:
+              - generic [ref=e847] [cursor=pointer]:
+                - img [ref=e850]
+                - generic [ref=e852]: "{"
+              - generic [ref=e854]:
+                - generic [ref=e855]:
+                  - generic [ref=e856]:
+                    - generic [ref=e857]:
+                      - text: "\""
+                      - generic [ref=e858]: timeline
+                      - text: "\""
+                    - generic [ref=e859]: ":"
+                  - generic [ref=e861] [cursor=pointer]: "0.75"
+                - generic [ref=e862]:
+                  - generic [ref=e863]:
+                    - generic [ref=e864]:
+                      - text: "\""
+                      - generic [ref=e865]: arguments
+                      - text: "\""
+                    - generic [ref=e866]: ":"
+                  - generic [ref=e868] [cursor=pointer]: "1"
+                - generic [ref=e869]:
+                  - generic [ref=e870]:
+                    - generic [ref=e871]:
+                      - text: "\""
+                      - generic [ref=e872]: issues
+                      - text: "\""
+                    - generic [ref=e873]: ":"
+                  - generic [ref=e875] [cursor=pointer]: "1"
+                - generic [ref=e876]:
+                  - generic [ref=e877]:
+                    - generic [ref=e878]:
+                      - text: "\""
+                      - generic [ref=e879]: title
+                      - text: "\""
+                    - generic [ref=e880]: ":"
+                  - generic [ref=e882] [cursor=pointer]: "0.2222"
+                - generic [ref=e883]:
+                  - generic [ref=e884]:
+                    - generic [ref=e885]:
+                      - text: "\""
+                      - generic [ref=e886]: headnote
+                      - text: "\""
+                    - generic [ref=e887]: ":"
+                  - generic [ref=e889] [cursor=pointer]: "0.4571"
+                - generic [ref=e890]:
+                  - generic [ref=e891]:
+                    - generic [ref=e892]:
+                      - text: "\""
+                      - generic [ref=e893]: topics
+                      - text: "\""
+                    - generic [ref=e894]: ":"
+                  - generic [ref=e896] [cursor=pointer]: "0.7"
+                - generic [ref=e897]:
+                  - generic [ref=e898]:
+                    - generic [ref=e899]:
+                      - text: "\""
+                      - generic [ref=e900]: metadata
+                      - text: "\""
+                    - generic [ref=e901]: ":"
+                  - generic [ref=e903] [cursor=pointer]: "0.65"
+                - generic [ref=e904]:
+                  - generic [ref=e905]:
+                    - generic [ref=e906]:
+                      - text: "\""
+                      - generic [ref=e907]: outcome
+                      - text: "\""
+                    - generic [ref=e908]: ":"
+                  - generic [ref=e910] [cursor=pointer]: "1"
+                - generic [ref=e911]:
+                  - generic [ref=e912]:
+                    - generic [ref=e913]:
+                      - text: "\""
+                      - generic [ref=e914]: confidence_factor
+                      - text: "\""
+                    - generic [ref=e915]: ":"
+                  - generic [ref=e917] [cursor=pointer]: "1"
+              - generic [ref=e919] [cursor=pointer]: "}"
+            - paragraph [ref=e924]:
+              - link "Open Similar Decision" [ref=e925] [cursor=pointer]:
+                - /url: https://www.nj.gov/csc/about/meetings/minutes/decisions/2026%20pdf%20decisions/3-18-26%20meeting/A-002%20ARTIS-FONT%20RONALD.pdf
+            - heading "#115 - In the Matter of John Joseph 5 (score=0.7339)" [level=3] [ref=e931]:
+              - text: "#115 - In the Matter of John Joseph 5 (score=0.7339)"
+              - generic [ref=e932]:
+                - link "Link to heading":
+                  - /url: "#115-in-the-matter-of-john-joseph-5-score-0-7339"
+                  - img
+            - paragraph [ref=e937]: "Agency: Ringwood Department of Public Works | Appeal Type: major_discipline | Outcome: granted | Confidence: 1.000"
+            - paragraph [ref=e942]: "Topics: major discipline, discipline, procedural issue, arbitrary capricious, burden issue, procedural failure, back pay, reinstatement, disciplinary removal"
+            - paragraph [ref=e947]: "Major discipline involving John Joseph 5 and Ringwood Department of Public Works. Result: Appeal granted; removal reversed. ALJ recommendation: reverse the removal. Topics: major discipline, discipline, procedural issue, arbitrary capricious."
+            - button "Research This Similar Case" [ref=e950] [cursor=pointer]:
+              - paragraph [ref=e954]: Research This Similar Case
+            - generic [ref=e960]:
+              - generic [ref=e962] [cursor=pointer]:
+                - img [ref=e965]
+                - generic [ref=e967]: "{"
+              - generic [ref=e969]:
+                - generic [ref=e970]:
+                  - generic [ref=e971]:
+                    - generic [ref=e972]:
+                      - text: "\""
+                      - generic [ref=e973]: timeline
+                      - text: "\""
+                    - generic [ref=e974]: ":"
+                  - generic [ref=e976] [cursor=pointer]: "0.6"
+                - generic [ref=e977]:
+                  - generic [ref=e978]:
+                    - generic [ref=e979]:
+                      - text: "\""
+                      - generic [ref=e980]: arguments
+                      - text: "\""
+                    - generic [ref=e981]: ":"
+                  - generic [ref=e983] [cursor=pointer]: "1"
+                - generic [ref=e984]:
+                  - generic [ref=e985]:
+                    - generic [ref=e986]:
+                      - text: "\""
+                      - generic [ref=e987]: issues
+                      - text: "\""
+                    - generic [ref=e988]: ":"
+                  - generic [ref=e990] [cursor=pointer]: "1"
+                - generic [ref=e991]:
+                  - generic [ref=e992]:
+                    - generic [ref=e993]:
+                      - text: "\""
+                      - generic [ref=e994]: title
+                      - text: "\""
+                    - generic [ref=e995]: ":"
+                  - generic [ref=e997] [cursor=pointer]: "0"
+                - generic [ref=e998]:
+                  - generic [ref=e999]:
+                    - generic [ref=e1000]:
+                      - text: "\""
+                      - generic [ref=e1001]: headnote
+                      - text: "\""
+                    - generic [ref=e1002]: ":"
+                  - generic [ref=e1004] [cursor=pointer]: "0.5357"
+                - generic [ref=e1005]:
+                  - generic [ref=e1006]:
+                    - generic [ref=e1007]:
+                      - text: "\""
+                      - generic [ref=e1008]: topics
+                      - text: "\""
+                    - generic [ref=e1009]: ":"
+                  - generic [ref=e1011] [cursor=pointer]: "1"
+                - generic [ref=e1012]:
+                  - generic [ref=e1013]:
+                    - generic [ref=e1014]:
+                      - text: "\""
+                      - generic [ref=e1015]: metadata
+                      - text: "\""
+                    - generic [ref=e1016]: ":"
+                  - generic [ref=e1018] [cursor=pointer]: "0.65"
+                - generic [ref=e1019]:
+                  - generic [ref=e1020]:
+                    - generic [ref=e1021]:
+                      - text: "\""
+                      - generic [ref=e1022]: outcome
+                      - text: "\""
+                    - generic [ref=e1023]: ":"
+                  - generic [ref=e1025] [cursor=pointer]: "1"
+                - generic [ref=e1026]:
+                  - generic [ref=e1027]:
+                    - generic [ref=e1028]:
+                      - text: "\""
+                      - generic [ref=e1029]: confidence_factor
+                      - text: "\""
+                    - generic [ref=e1030]: ":"
+                  - generic [ref=e1032] [cursor=pointer]: "1"
+              - generic [ref=e1034] [cursor=pointer]: "}"
+            - paragraph [ref=e1039]:
+              - text: "[Open Similar Decision]("
+              - link "https://www.nj.gov/csc/about/meetings/minutes/decisions/2024%20pdf" [ref=e1040] [cursor=pointer]:
+                - /url: https://www.nj.gov/csc/about/meetings/minutes/decisions/2024%20pdf
+              - text: decisions/11-27-24 decisions/A004 MULHOLLAND JOHN JOSEPH.pdf)
+            - heading "#1977 - In the Matters of Victor Vasquez, et (score=0.7269)" [level=3] [ref=e1046]:
+              - text: "#1977 - In the Matters of Victor Vasquez, et (score=0.7269)"
+              - generic [ref=e1047]:
+                - link "Link to heading":
+                  - /url: "#1977-in-the-matters-of-victor-vasquez-et-score-0-7269"
+                  - img
+            - paragraph [ref=e1052]: "Agency: City of Hackensack | Appeal Type: major_discipline | Outcome: granted | Confidence: 1.000"
+            - paragraph [ref=e1057]: "Topics: major discipline, discipline, procedural issue, arbitrary capricious, burden issue, procedural failure, back pay, reinstatement"
+            - paragraph [ref=e1062]: "Major discipline involving Victor Vasquez, et and City of Hackensack. Result: Appeal granted; removal reversed. ALJ recommendation: reverse the removals. Topics: major discipline, discipline, procedural issue, arbitrary capricious."
+            - button "Research This Similar Case" [ref=e1065] [cursor=pointer]:
+              - paragraph [ref=e1069]: Research This Similar Case
+            - generic [ref=e1075]:
+              - generic [ref=e1077] [cursor=pointer]:
+                - img [ref=e1080]
+                - generic [ref=e1082]: "{"
+              - generic [ref=e1084]:
+                - generic [ref=e1085]:
+                  - generic [ref=e1086]:
+                    - generic [ref=e1087]:
+                      - text: "\""
+                      - generic [ref=e1088]: timeline
+                      - text: "\""
+                    - generic [ref=e1089]: ":"
+                  - generic [ref=e1091] [cursor=pointer]: "0.6667"
+                - generic [ref=e1092]:
+                  - generic [ref=e1093]:
+                    - generic [ref=e1094]:
+                      - text: "\""
+                      - generic [ref=e1095]: arguments
+                      - text: "\""
+                    - generic [ref=e1096]: ":"
+                  - generic [ref=e1098] [cursor=pointer]: "1"
+                - generic [ref=e1099]:
+                  - generic [ref=e1100]:
+                    - generic [ref=e1101]:
+                      - text: "\""
+                      - generic [ref=e1102]: issues
+                      - text: "\""
+                    - generic [ref=e1103]: ":"
+                  - generic [ref=e1105] [cursor=pointer]: "1"
+                - generic [ref=e1106]:
+                  - generic [ref=e1107]:
+                    - generic [ref=e1108]:
+                      - text: "\""
+                      - generic [ref=e1109]: title
+                      - text: "\""
+                    - generic [ref=e1110]: ":"
+                  - generic [ref=e1112] [cursor=pointer]: "0"
+                - generic [ref=e1113]:
+                  - generic [ref=e1114]:
+                    - generic [ref=e1115]:
+                      - text: "\""
+                      - generic [ref=e1116]: headnote
+                      - text: "\""
+                    - generic [ref=e1117]: ":"
+                  - generic [ref=e1119] [cursor=pointer]: "0.5357"
+                - generic [ref=e1120]:
+                  - generic [ref=e1121]:
+                    - generic [ref=e1122]:
+                      - text: "\""
+                      - generic [ref=e1123]: topics
+                      - text: "\""
+                    - generic [ref=e1124]: ":"
+                  - generic [ref=e1126] [cursor=pointer]: "0.8889"
+                - generic [ref=e1127]:
+                  - generic [ref=e1128]:
+                    - generic [ref=e1129]:
+                      - text: "\""
+                      - generic [ref=e1130]: metadata
+                      - text: "\""
+                    - generic [ref=e1131]: ":"
+                  - generic [ref=e1133] [cursor=pointer]: "0.6"
+                - generic [ref=e1134]:
+                  - generic [ref=e1135]:
+                    - generic [ref=e1136]:
+                      - text: "\""
+                      - generic [ref=e1137]: outcome
+                      - text: "\""
+                    - generic [ref=e1138]: ":"
+                  - generic [ref=e1140] [cursor=pointer]: "1"
+                - generic [ref=e1141]:
+                  - generic [ref=e1142]:
+                    - generic [ref=e1143]:
+                      - text: "\""
+                      - generic [ref=e1144]: confidence_factor
+                      - text: "\""
+                    - generic [ref=e1145]: ":"
+                  - generic [ref=e1147] [cursor=pointer]: "1"
+              - generic [ref=e1149] [cursor=pointer]: "}"
+            - paragraph [ref=e1154]:
+              - text: "[Open Similar Decision]("
+              - link "https://www.nj.gov/csc/about/meetings/archive/2021/July" [ref=e1155] [cursor=pointer]:
+                - /url: https://www.nj.gov/csc/about/meetings/archive/2021/July
+              - text: 2021.zip#member=July 2021/7-21-21/A-006 7-21-21.pdf)
+            - heading "#986 - In the Matter of Michael Dalrymple, _ (score=0.7269)" [level=3] [ref=e1161]:
+              - text: "#986 - In the Matter of Michael Dalrymple, _ (score=0.7269)"
+              - generic [ref=e1162]:
+                - link "Link to heading":
+                  - /url: "#986-in-the-matter-of-michael-dalrymple-score-0-7269"
+                  - img
+            - paragraph [ref=e1167]: "Agency: Secured Facilities, Edna Mahan Correctional Facility Department of Corrections | Appeal Type: major_discipline | Outcome: granted | Confidence: 0.980"
+            - paragraph [ref=e1172]: "Topics: major discipline, discipline, procedural issue, burden issue, procedural failure, back pay, reinstatement, disciplinary removal, disciplinary suspension"
+            - paragraph [ref=e1177]: "Major discipline involving Michael Dalrymple, _ and Secured Facilities, Edna Mahan Correctional Facility Department of Corrections. Result: Appeal granted; removal reversed. ALJ recommendation: reverse the removal. Topics: major discipline, discipline, procedural issue, burden issue."
+            - button "Research This Similar Case" [ref=e1180] [cursor=pointer]:
+              - paragraph [ref=e1184]: Research This Similar Case
+            - generic [ref=e1190]:
+              - generic [ref=e1192] [cursor=pointer]:
+                - img [ref=e1195]
+                - generic [ref=e1197]: "{"
+              - generic [ref=e1199]:
+                - generic [ref=e1200]:
+                  - generic [ref=e1201]:
+                    - generic [ref=e1202]:
+                      - text: "\""
+                      - generic [ref=e1203]: timeline
+                      - text: "\""
+                    - generic [ref=e1204]: ":"
+                  - generic [ref=e1206] [cursor=pointer]: "1"
+                - generic [ref=e1207]:
+                  - generic [ref=e1208]:
+                    - generic [ref=e1209]:
+                      - text: "\""
+                      - generic [ref=e1210]: arguments
+                      - text: "\""
+                    - generic [ref=e1211]: ":"
+                  - generic [ref=e1213] [cursor=pointer]: "0.6667"
+                - generic [ref=e1214]:
+                  - generic [ref=e1215]:
+                    - generic [ref=e1216]:
+                      - text: "\""
+                      - generic [ref=e1217]: issues
+                      - text: "\""
+                    - generic [ref=e1218]: ":"
+                  - generic [ref=e1220] [cursor=pointer]: "1"
+                - generic [ref=e1221]:
+                  - generic [ref=e1222]:
+                    - generic [ref=e1223]:
+                      - text: "\""
+                      - generic [ref=e1224]: title
+                      - text: "\""
+                    - generic [ref=e1225]: ":"
+                  - generic [ref=e1227] [cursor=pointer]: "0"
+                - generic [ref=e1228]:
+                  - generic [ref=e1229]:
+                    - generic [ref=e1230]:
+                      - text: "\""
+                      - generic [ref=e1231]: headnote
+                      - text: "\""
+                    - generic [ref=e1232]: ":"
+                  - generic [ref=e1234] [cursor=pointer]: "0.4839"
+                - generic [ref=e1235]:
+                  - generic [ref=e1236]:
+                    - generic [ref=e1237]:
+                      - text: "\""
+                      - generic [ref=e1238]: topics
+                      - text: "\""
+                    - generic [ref=e1239]: ":"
+                  - generic [ref=e1241] [cursor=pointer]: "0.8"
+                - generic [ref=e1242]:
+                  - generic [ref=e1243]:
+                    - generic [ref=e1244]:
+                      - text: "\""
+                      - generic [ref=e1245]: metadata
+                      - text: "\""
+                    - generic [ref=e1246]: ":"
+                  - generic [ref=e1248] [cursor=pointer]: "0.6"
+                - generic [ref=e1249]:
+                  - generic [ref=e1250]:
+                    - generic [ref=e1251]:
+                      - text: "\""
+                      - generic [ref=e1252]: outcome
+                      - text: "\""
+                    - generic [ref=e1253]: ":"
+                  - generic [ref=e1255] [cursor=pointer]: "1"
+                - generic [ref=e1256]:
+                  - generic [ref=e1257]:
+                    - generic [ref=e1258]:
+                      - text: "\""
+                      - generic [ref=e1259]: confidence_factor
+                      - text: "\""
+                    - generic [ref=e1260]: ":"
+                  - generic [ref=e1262] [cursor=pointer]: "0.9975"
+              - generic [ref=e1264] [cursor=pointer]: "}"
+            - paragraph [ref=e1269]:
+              - text: "[Open Similar Decision]("
+              - link "https://www.nj.gov/csc/about/meetings/archive/2022/November" [ref=e1270] [cursor=pointer]:
+                - /url: https://www.nj.gov/csc/about/meetings/archive/2022/November
+              - text: 2022.zip#member=November 2022/11-02-22/A002 DALRYMPLE MICHAEL.pdf)
+            - heading "#3320 - In the Matter of Robert Nguetsop (score=0.7264)" [level=3] [ref=e1276]:
+              - text: "#3320 - In the Matter of Robert Nguetsop (score=0.7264)"
+              - generic [ref=e1277]:
+                - link "Link to heading":
+                  - /url: "#3320-in-the-matter-of-robert-nguetsop-score-0-7264"
+                  - img
+            - paragraph [ref=e1282]: "Agency: NEW JERSEY DEPARTMENT OF TRANSPORTATION | Appeal Type: major_discipline | Outcome: granted | Confidence: 1.000"
+            - paragraph [ref=e1287]: "Topics: major discipline, discipline, procedural issue, arbitrary capricious, burden issue, procedural failure, back pay, disciplinary suspension"
+            - paragraph [ref=e1292]: "Major discipline involving Robert Nguetsop and NEW JERSEY DEPARTMENT OF TRANSPORTATION. Result: Appeal granted; removal reversed. ALJ recommendation: reverse the suspensions. Topics: major discipline, discipline, procedural issue, arbitrary capricious."
+            - button "Research This Similar Case" [ref=e1295] [cursor=pointer]:
+              - paragraph [ref=e1299]: Research This Similar Case
+            - generic [ref=e1305]:
+              - generic [ref=e1307] [cursor=pointer]:
+                - img [ref=e1310]
+                - generic [ref=e1312]: "{"
+              - generic [ref=e1314]:
+                - generic [ref=e1315]:
+                  - generic [ref=e1316]:
+                    - generic [ref=e1317]:
+                      - text: "\""
+                      - generic [ref=e1318]: timeline
+                      - text: "\""
+                    - generic [ref=e1319]: ":"
+                  - generic [ref=e1321] [cursor=pointer]: "0.75"
+                - generic [ref=e1322]:
+                  - generic [ref=e1323]:
+                    - generic [ref=e1324]:
+                      - text: "\""
+                      - generic [ref=e1325]: arguments
+                      - text: "\""
+                    - generic [ref=e1326]: ":"
+                  - generic [ref=e1328] [cursor=pointer]: "1"
+                - generic [ref=e1329]:
+                  - generic [ref=e1330]:
+                    - generic [ref=e1331]:
+                      - text: "\""
+                      - generic [ref=e1332]: issues
+                      - text: "\""
+                    - generic [ref=e1333]: ":"
+                  - generic [ref=e1335] [cursor=pointer]: "1"
+                - generic [ref=e1336]:
+                  - generic [ref=e1337]:
+                    - generic [ref=e1338]:
+                      - text: "\""
+                      - generic [ref=e1339]: title
+                      - text: "\""
+                    - generic [ref=e1340]: ":"
+                  - generic [ref=e1342] [cursor=pointer]: "0"
+                - generic [ref=e1343]:
+                  - generic [ref=e1344]:
+                    - generic [ref=e1345]:
+                      - text: "\""
+                      - generic [ref=e1346]: headnote
+                      - text: "\""
+                    - generic [ref=e1347]: ":"
+                  - generic [ref=e1349] [cursor=pointer]: "0.5172"
+                - generic [ref=e1350]:
+                  - generic [ref=e1351]:
+                    - generic [ref=e1352]:
+                      - text: "\""
+                      - generic [ref=e1353]: topics
+                      - text: "\""
+                    - generic [ref=e1354]: ":"
+                  - generic [ref=e1356] [cursor=pointer]: "0.7"
+                - generic [ref=e1357]:
+                  - generic [ref=e1358]:
+                    - generic [ref=e1359]:
+                      - text: "\""
+                      - generic [ref=e1360]: metadata
+                      - text: "\""
+                    - generic [ref=e1361]: ":"
+                  - generic [ref=e1363] [cursor=pointer]: "0.65"
+                - generic [ref=e1364]:
+                  - generic [ref=e1365]:
+                    - generic [ref=e1366]:
+                      - text: "\""
+                      - generic [ref=e1367]: outcome
+                      - text: "\""
+                    - generic [ref=e1368]: ":"
+                  - generic [ref=e1370] [cursor=pointer]: "1"
+                - generic [ref=e1371]:
+                  - generic [ref=e1372]:
+                    - generic [ref=e1373]:
+                      - text: "\""
+                      - generic [ref=e1374]: confidence_factor
+                      - text: "\""
+                    - generic [ref=e1375]: ":"
+                  - generic [ref=e1377] [cursor=pointer]: "1"
+              - generic [ref=e1379] [cursor=pointer]: "}"
+            - paragraph [ref=e1384]:
+              - text: "[Open Similar Decision]("
+              - link "https://www.nj.gov/csc/about/meetings/minutes/decisions/2023pdf/02-22-23/A006%20NGUETSOP" [ref=e1385] [cursor=pointer]:
+                - /url: https://www.nj.gov/csc/about/meetings/minutes/decisions/2023pdf/02-22-23/A006%20NGUETSOP
+              - text: ROBERT.PDF)
+            - heading "#3241 - In the Matter of Matthew Radecky, B (score=0.726)" [level=3] [ref=e1391]:
+              - text: "#3241 - In the Matter of Matthew Radecky, B (score=0.726)"
+              - generic [ref=e1392]:
+                - link "Link to heading":
+                  - /url: "#3241-in-the-matter-of-matthew-radecky-b-score-0-726"
+                  - img
+            - paragraph [ref=e1397]: "Agency: City of Plainfield | Appeal Type: major_discipline | Outcome: granted | Confidence: 1.000"
+            - paragraph [ref=e1402]: "Topics: major discipline, discipline, procedural issue, arbitrary capricious, burden issue, procedural failure, back pay, reinstatement, disciplinary removal"
+            - paragraph [ref=e1407]: "Major discipline involving Matthew Radecky, B and City of Plainfield. Result: Appeal granted; removal reversed. ALJ recommendation: modify the removals to a six-month suspension. Topics: major discipline, discipline, procedural issue, arbitrary capricious."
+            - button "Research This Similar Case" [ref=e1410] [cursor=pointer]:
+              - paragraph [ref=e1414]: Research This Similar Case
+            - generic [ref=e1420]:
+              - generic [ref=e1422] [cursor=pointer]:
+                - img [ref=e1425]
+                - generic [ref=e1427]: "{"
+              - generic [ref=e1429]:
+                - generic [ref=e1430]:
+                  - generic [ref=e1431]:
+                    - generic [ref=e1432]:
+                      - text: "\""
+                      - generic [ref=e1433]: timeline
+                      - text: "\""
+                    - generic [ref=e1434]: ":"
+                  - generic [ref=e1436] [cursor=pointer]: "0.6"
+                - generic [ref=e1437]:
+                  - generic [ref=e1438]:
+                    - generic [ref=e1439]:
+                      - text: "\""
+                      - generic [ref=e1440]: arguments
+                      - text: "\""
+                    - generic [ref=e1441]: ":"
+                  - generic [ref=e1443] [cursor=pointer]: "1"
+                - generic [ref=e1444]:
+                  - generic [ref=e1445]:
+                    - generic [ref=e1446]:
+                      - text: "\""
+                      - generic [ref=e1447]: issues
+                      - text: "\""
+                    - generic [ref=e1448]: ":"
+                  - generic [ref=e1450] [cursor=pointer]: "1"
+                - generic [ref=e1451]:
+                  - generic [ref=e1452]:
+                    - generic [ref=e1453]:
+                      - text: "\""
+                      - generic [ref=e1454]: title
+                      - text: "\""
+                    - generic [ref=e1455]: ":"
+                  - generic [ref=e1457] [cursor=pointer]: "0"
+                - generic [ref=e1458]:
+                  - generic [ref=e1459]:
+                    - generic [ref=e1460]:
+                      - text: "\""
+                      - generic [ref=e1461]: headnote
+                      - text: "\""
+                    - generic [ref=e1462]: ":"
+                  - generic [ref=e1464] [cursor=pointer]: "0.4375"
+                - generic [ref=e1465]:
+                  - generic [ref=e1466]:
+                    - generic [ref=e1467]:
+                      - text: "\""
+                      - generic [ref=e1468]: topics
+                      - text: "\""
+                    - generic [ref=e1469]: ":"
+                  - generic [ref=e1471] [cursor=pointer]: "1"
+                - generic [ref=e1472]:
+                  - generic [ref=e1473]:
+                    - generic [ref=e1474]:
+                      - text: "\""
+                      - generic [ref=e1475]: metadata
+                      - text: "\""
+                    - generic [ref=e1476]: ":"
+                  - generic [ref=e1478] [cursor=pointer]: "0.65"
+                - generic [ref=e1479]:
+                  - generic [ref=e1480]:
+                    - generic [ref=e1481]:
+                      - text: "\""
+                      - generic [ref=e1482]: outcome
+                      - text: "\""
+                    - generic [ref=e1483]: ":"
+                  - generic [ref=e1485] [cursor=pointer]: "1"
+                - generic [ref=e1486]:
+                  - generic [ref=e1487]:
+                    - generic [ref=e1488]:
+                      - text: "\""
+                      - generic [ref=e1489]: confidence_factor
+                      - text: "\""
+                    - generic [ref=e1490]: ":"
+                  - generic [ref=e1492] [cursor=pointer]: "1"
+              - generic [ref=e1494] [cursor=pointer]: "}"
+            - paragraph [ref=e1499]:
+              - text: "[Open Similar Decision]("
+              - link "https://www.nj.gov/csc/about/meetings/minutes/decisions/2023pdf/05-03-23/A009%20RADECKY" [ref=e1500] [cursor=pointer]:
+                - /url: https://www.nj.gov/csc/about/meetings/minutes/decisions/2023pdf/05-03-23/A009%20RADECKY
+              - text: MATTHEW.pdf)
+            - heading "#398 - In the Matter of Adam Austino (score=0.7091)" [level=3] [ref=e1506]:
+              - text: "#398 - In the Matter of Adam Austino (score=0.7091)"
+              - generic [ref=e1507]:
+                - link "Link to heading":
+                  - /url: "#398-in-the-matter-of-adam-austino-score-0-7091"
+                  - img
+            - paragraph [ref=e1512]: "Agency: City of Vineland Police Department | Appeal Type: major_discipline | Outcome: granted | Confidence: 1.000"
+            - paragraph [ref=e1517]: "Topics: major discipline, discipline, procedural issue, arbitrary capricious, bad faith, burden issue, procedural failure, ada accommodation, back pay, reinstatement, disciplinary removal"
+            - paragraph [ref=e1522]: "Major discipline involving Adam Austino and City of Vineland Police Department. Result: Appeal granted; removal reversed. ALJ recommendation: reverse the removal. Topics: major discipline, discipline, procedural issue, arbitrary capricious."
+            - button "Research This Similar Case" [ref=e1525] [cursor=pointer]:
+              - paragraph [ref=e1529]: Research This Similar Case
+            - generic [ref=e1535]:
+              - generic [ref=e1537] [cursor=pointer]:
+                - img [ref=e1540]
+                - generic [ref=e1542]: "{"
+              - generic [ref=e1544]:
+                - generic [ref=e1545]:
+                  - generic [ref=e1546]:
+                    - generic [ref=e1547]:
+                      - text: "\""
+                      - generic [ref=e1548]: timeline
+                      - text: "\""
+                    - generic [ref=e1549]: ":"
+                  - generic [ref=e1551] [cursor=pointer]: "0.75"
+                - generic [ref=e1552]:
+                  - generic [ref=e1553]:
+                    - generic [ref=e1554]:
+                      - text: "\""
+                      - generic [ref=e1555]: arguments
+                      - text: "\""
+                    - generic [ref=e1556]: ":"
+                  - generic [ref=e1558] [cursor=pointer]: "0.75"
+                - generic [ref=e1559]:
+                  - generic [ref=e1560]:
+                    - generic [ref=e1561]:
+                      - text: "\""
+                      - generic [ref=e1562]: issues
+                      - text: "\""
+                    - generic [ref=e1563]: ":"
+                  - generic [ref=e1565] [cursor=pointer]: "1"
+                - generic [ref=e1566]:
+                  - generic [ref=e1567]:
+                    - generic [ref=e1568]:
+                      - text: "\""
+                      - generic [ref=e1569]: title
+                      - text: "\""
+                    - generic [ref=e1570]: ":"
+                  - generic [ref=e1572] [cursor=pointer]: "0"
+                - generic [ref=e1573]:
+                  - generic [ref=e1574]:
+                    - generic [ref=e1575]:
+                      - text: "\""
+                      - generic [ref=e1576]: headnote
+                      - text: "\""
+                    - generic [ref=e1577]: ":"
+                  - generic [ref=e1579] [cursor=pointer]: "0.5926"
+                - generic [ref=e1580]:
+                  - generic [ref=e1581]:
+                    - generic [ref=e1582]:
+                      - text: "\""
+                      - generic [ref=e1583]: topics
+                      - text: "\""
+                    - generic [ref=e1584]: ":"
+                  - generic [ref=e1586] [cursor=pointer]: "0.8182"
+                - generic [ref=e1587]:
+                  - generic [ref=e1588]:
+                    - generic [ref=e1589]:
+                      - text: "\""
+                      - generic [ref=e1590]: metadata
+                      - text: "\""
+                    - generic [ref=e1591]: ":"
+                  - generic [ref=e1593] [cursor=pointer]: "0.65"
+                - generic [ref=e1594]:
+                  - generic [ref=e1595]:
+                    - generic [ref=e1596]:
+                      - text: "\""
+                      - generic [ref=e1597]: outcome
+                      - text: "\""
+                    - generic [ref=e1598]: ":"
+                  - generic [ref=e1600] [cursor=pointer]: "1"
+                - generic [ref=e1601]:
+                  - generic [ref=e1602]:
+                    - generic [ref=e1603]:
+                      - text: "\""
+                      - generic [ref=e1604]: confidence_factor
+                      - text: "\""
+                    - generic [ref=e1605]: ":"
+                  - generic [ref=e1607] [cursor=pointer]: "1"
+              - generic [ref=e1609] [cursor=pointer]: "}"
+            - paragraph [ref=e1614]:
+              - text: "[Open Similar Decision]("
+              - link "https://www.nj.gov/csc/about/meetings/minutes/decisions/2024%20pdf" [ref=e1615] [cursor=pointer]:
+                - /url: https://www.nj.gov/csc/about/meetings/minutes/decisions/2024%20pdf
+              - text: decisions/3-20-24 meeting/A002 Austino Adam.pdf)
+            - heading "Cluster Pattern Summary" [level=3] [ref=e1620]:
+              - text: Cluster Pattern Summary
+              - generic [ref=e1621]:
+                - link "Link to heading":
+                  - /url: "#cluster-pattern-summary"
+                  - img
+            - generic [ref=e1623]:
+              - generic [ref=e1625]:
+                - paragraph [ref=e1630]: Outcomes
+                - table [ref=e1634]:
+                  - rowgroup [ref=e1635]:
+                    - row "label count" [ref=e1636]:
+                      - columnheader "label" [ref=e1637]:
+                        - paragraph [ref=e1639]: label
+                      - columnheader "count" [ref=e1640]:
+                        - paragraph [ref=e1642]: count
+                  - rowgroup [ref=e1643]:
+                    - row "granted 20" [ref=e1644]:
+                      - cell "granted" [ref=e1645]:
+                        - paragraph [ref=e1647]: granted
+                      - cell "20" [ref=e1648]:
+                        - paragraph [ref=e1650]: "20"
+                    - row "denied 7" [ref=e1651]:
+                      - cell "denied" [ref=e1652]:
+                        - paragraph [ref=e1654]: denied
+                      - cell "7" [ref=e1655]:
+                        - paragraph [ref=e1657]: "7"
+                    - row "dismissed 3" [ref=e1658]:
+                      - cell "dismissed" [ref=e1659]:
+                        - paragraph [ref=e1661]: dismissed
+                      - cell "3" [ref=e1662]:
+                        - paragraph [ref=e1664]: "3"
+                - paragraph [ref=e1669]: Appeal Types
+                - table [ref=e1673]:
+                  - rowgroup [ref=e1674]:
+                    - row "label count" [ref=e1675]:
+                      - columnheader "label" [ref=e1676]:
+                        - paragraph [ref=e1678]: label
+                      - columnheader "count" [ref=e1679]:
+                        - paragraph [ref=e1681]: count
+                  - rowgroup [ref=e1682]:
+                    - row "major_discipline 30" [ref=e1683]:
+                      - cell "major_discipline" [ref=e1684]:
+                        - paragraph [ref=e1686]: major_discipline
+                      - cell "30" [ref=e1687]:
+                        - paragraph [ref=e1689]: "30"
+              - generic [ref=e1691]:
+                - paragraph [ref=e1696]: Issues
+                - table [ref=e1700]:
+                  - rowgroup [ref=e1701]:
+                    - row "label count" [ref=e1702]:
+                      - columnheader "label" [ref=e1703]:
+                        - paragraph [ref=e1705]: label
+                      - columnheader "count" [ref=e1706]:
+                        - paragraph [ref=e1708]: count
+                  - rowgroup [ref=e1709]:
+                    - row "discipline 30" [ref=e1710]:
+                      - cell "discipline" [ref=e1711]:
+                        - paragraph [ref=e1713]: discipline
+                      - cell "30" [ref=e1714]:
+                        - paragraph [ref=e1716]: "30"
+                    - row "procedural_issue 29" [ref=e1717]:
+                      - cell "procedural_issue" [ref=e1718]:
+                        - paragraph [ref=e1720]: procedural_issue
+                      - cell "29" [ref=e1721]:
+                        - paragraph [ref=e1723]: "29"
+                    - row "timeliness 1" [ref=e1724]:
+                      - cell "timeliness" [ref=e1725]:
+                        - paragraph [ref=e1727]: timeliness
+                      - cell "1" [ref=e1728]:
+                        - paragraph [ref=e1730]: "1"
+                - paragraph [ref=e1735]: Agency Levels
+                - table [ref=e1739]:
+                  - rowgroup [ref=e1740]:
+                    - row "label count" [ref=e1741]:
+                      - columnheader "label" [ref=e1742]:
+                        - paragraph [ref=e1744]: label
+                      - columnheader "count" [ref=e1745]:
+                        - paragraph [ref=e1747]: count
+                  - rowgroup [ref=e1748]:
+                    - row "municipal 14" [ref=e1749]:
+                      - cell "municipal" [ref=e1750]:
+                        - paragraph [ref=e1752]: municipal
+                      - cell "14" [ref=e1753]:
+                        - paragraph [ref=e1755]: "14"
+                    - row "state 8" [ref=e1756]:
+                      - cell "state" [ref=e1757]:
+                        - paragraph [ref=e1759]: state
+                      - cell "8" [ref=e1760]:
+                        - paragraph [ref=e1762]: "8"
+                    - row "county 6" [ref=e1763]:
+                      - cell "county" [ref=e1764]:
+                        - paragraph [ref=e1766]: county
+                      - cell "6" [ref=e1767]:
+                        - paragraph [ref=e1769]: "6"
+                    - row "unknown 2" [ref=e1770]:
+                      - cell "unknown" [ref=e1771]:
+                        - paragraph [ref=e1773]: unknown
+                      - cell "2" [ref=e1774]:
+                        - paragraph [ref=e1776]: "2"
+            - paragraph [ref=e1781]: Topic Tags
+            - table [ref=e1785]:
+              - rowgroup [ref=e1786]:
+                - row "label count" [ref=e1787]:
+                  - columnheader "label" [ref=e1788]:
+                    - paragraph [ref=e1790]: label
+                  - columnheader "count" [ref=e1791]:
+                    - paragraph [ref=e1793]: count
+              - rowgroup [ref=e1794]:
+                - row "burden issue 30" [ref=e1795]:
+                  - cell "burden issue" [ref=e1796]:
+                    - paragraph [ref=e1798]: burden issue
+                  - cell "30" [ref=e1799]:
+                    - paragraph [ref=e1801]: "30"
+                - row "discipline 30" [ref=e1802]:
+                  - cell "discipline" [ref=e1803]:
+                    - paragraph [ref=e1805]: discipline
+                  - cell "30" [ref=e1806]:
+                    - paragraph [ref=e1808]: "30"
+                - row "major discipline 30" [ref=e1809]:
+                  - cell "major discipline" [ref=e1810]:
+                    - paragraph [ref=e1812]: major discipline
+                  - cell "30" [ref=e1813]:
+                    - paragraph [ref=e1815]: "30"
+                - row "procedural failure 29" [ref=e1816]:
+                  - cell "procedural failure" [ref=e1817]:
+                    - paragraph [ref=e1819]: procedural failure
+                  - cell "29" [ref=e1820]:
+                    - paragraph [ref=e1822]: "29"
+                - row "procedural issue 29" [ref=e1823]:
+                  - cell "procedural issue" [ref=e1824]:
+                    - paragraph [ref=e1826]: procedural issue
+                  - cell "29" [ref=e1827]:
+                    - paragraph [ref=e1829]: "29"
+                - row "disciplinary removal 21" [ref=e1830]:
+                  - cell "disciplinary removal" [ref=e1831]:
+                    - paragraph [ref=e1833]: disciplinary removal
+                  - cell "21" [ref=e1834]:
+                    - paragraph [ref=e1836]: "21"
+                - row "back pay 20" [ref=e1837]:
+                  - cell "back pay" [ref=e1838]:
+                    - paragraph [ref=e1840]: back pay
+                  - cell "20" [ref=e1841]:
+                    - paragraph [ref=e1843]: "20"
+                - row "reinstatement 17" [ref=e1844]:
+                  - cell "reinstatement" [ref=e1845]:
+                    - paragraph [ref=e1847]: reinstatement
+                  - cell "17" [ref=e1848]:
+                    - paragraph [ref=e1850]: "17"
+                - row "arbitrary capricious 16" [ref=e1851]:
+                  - cell "arbitrary capricious" [ref=e1852]:
+                    - paragraph [ref=e1854]: arbitrary capricious
+                  - cell "16" [ref=e1855]:
+                    - paragraph [ref=e1857]: "16"
+                - row "disciplinary suspension 12" [ref=e1858]:
+                  - cell "disciplinary suspension" [ref=e1859]:
+                    - paragraph [ref=e1861]: disciplinary suspension
+                  - cell "12" [ref=e1862]:
+                    - paragraph [ref=e1864]: "12"
+                - row "ada accommodation 4" [ref=e1865]:
+                  - cell "ada accommodation" [ref=e1866]:
+                    - paragraph [ref=e1868]: ada accommodation
+                  - cell "4" [ref=e1869]:
+                    - paragraph [ref=e1871]: "4"
+                - row "bad faith 3" [ref=e1872]:
+                  - cell "bad faith" [ref=e1873]:
+                    - paragraph [ref=e1875]: bad faith
+                  - cell "3" [ref=e1876]:
+                    - paragraph [ref=e1878]: "3"
+            - paragraph [ref=e1883]: Argument Trends
+            - table [ref=e1887]:
+              - rowgroup [ref=e1888]:
+                - row "argument count wins win_rate" [ref=e1889]:
+                  - columnheader "argument" [ref=e1890]:
+                    - paragraph [ref=e1892]: argument
+                  - columnheader "count" [ref=e1893]:
+                    - paragraph [ref=e1895]: count
+                  - columnheader "wins" [ref=e1896]:
+                    - paragraph [ref=e1898]: wins
+                  - columnheader "win_rate" [ref=e1899]:
+                    - paragraph [ref=e1901]: win_rate
+              - rowgroup [ref=e1902]:
+                - row "bad_faith 9 8 0.8890" [ref=e1903]:
+                  - cell "bad_faith" [ref=e1904]:
+                    - paragraph [ref=e1906]: bad_faith
+                  - cell "9" [ref=e1907]:
+                    - paragraph [ref=e1909]: "9"
+                  - cell "8" [ref=e1910]:
+                    - paragraph [ref=e1912]: "8"
+                  - cell "0.8890" [ref=e1913]:
+                    - paragraph [ref=e1915]: "0.8890"
+                - row "arbitrary_capricious 39 24 0.6150" [ref=e1916]:
+                  - cell "arbitrary_capricious" [ref=e1917]:
+                    - paragraph [ref=e1919]: arbitrary_capricious
+                  - cell "39" [ref=e1920]:
+                    - paragraph [ref=e1922]: "39"
+                  - cell "24" [ref=e1923]:
+                    - paragraph [ref=e1925]: "24"
+                  - cell "0.6150" [ref=e1926]:
+                    - paragraph [ref=e1928]: "0.6150"
+                - row "burden_issue 66 39 0.5910" [ref=e1929]:
+                  - cell "burden_issue" [ref=e1930]:
+                    - paragraph [ref=e1932]: burden_issue
+                  - cell "66" [ref=e1933]:
+                    - paragraph [ref=e1935]: "66"
+                  - cell "39" [ref=e1936]:
+                    - paragraph [ref=e1938]: "39"
+                  - cell "0.5910" [ref=e1939]:
+                    - paragraph [ref=e1941]: "0.5910"
+                - row "procedural_failure 60 29 0.4830" [ref=e1942]:
+                  - cell "procedural_failure" [ref=e1943]:
+                    - paragraph [ref=e1945]: procedural_failure
+                  - cell "60" [ref=e1946]:
+                    - paragraph [ref=e1948]: "60"
+                  - cell "29" [ref=e1949]:
+                    - paragraph [ref=e1951]: "29"
+                  - cell "0.4830" [ref=e1952]:
+                    - paragraph [ref=e1954]: "0.4830"
+      - button "Scroll tabs right" [ref=e205] [cursor=pointer]:
+        - img [ref=e206]

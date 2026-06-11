@@ -1,0 +1,4 @@
+id,meeting_date,case_title,agency_name,appeal_type,outcome,data_confidence,score,url
+342,2024-06-12,"In the Matter of Thomas Riordan, Fs",City of Vineland Police Department,major_discipline,reversed,0.98,0.7882,https://www.nj.gov/csc/about/meetings/minutes/decisions/2024%20pdf decisions/6-12-24 meeting/A006 Thomas Riordan.pdf
+3241,2023-05-03,"In the Matter of Matthew Radecky, B",City of Plainfield,major_discipline,reversed,1.0,0.7412,https://www.nj.gov/csc/about/meetings/minutes/decisions/2023pdf/05-03-23/A009%20RADECKY MATTHEW.pdf
+481,2024-01-17,In the Matter of Rudolph Beu,City of Vineland Police Department,major_discipline,reversed,1.0,0.741,https://www.nj.gov/csc/about/meetings/minutes/decisions/2024%20pdf decisions/1-17-24 meeting/A003 BEU RUDOLPH.pdf

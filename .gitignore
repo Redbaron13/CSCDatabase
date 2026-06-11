@@ -1,50 +1,14 @@
-# Python
+.venv/
 __pycache__/
 *.py[cod]
-*.pyo
-*.pyd
 
-# Virtual environments
-.venv/
-venv/
-env/
-
-# Local environment / secrets
-.env
-.env.*
-*.pem
-*.key
-
-# macOS
 .DS_Store
 
-# SQLite databases
-*.db
-*.sqlite
-*.sqlite3
-
-# App / cache artifacts
-.streamlit/secrets.toml
-.cache/
-dist/
-build/
-
-# Local tool/cache folders
-.playwright-mcp/
-
-# Logs
+data/*.db
+data/*.db-*
+data/exports/
+logs/
 *.log
-streamlit.log
 
-# Generated reports
-reports/
-
-# SQLite backups / generated database backups
-*.db.backup*
-*.db.backup-*
-csc.db.backup*
-vote.db.backup*
-
-# Workflow/backfill logs
-archive_backfill_*.log
-workflow*.log
+tmp/
+temp/

@@ -1,0 +1,2805 @@
+{
+  "report_type": "case_research",
+  "title": "case-research-1",
+  "created_at": "2026-05-06T05:52:24",
+  "filters": {
+    "case_id": 1,
+    "top_n": 10,
+    "similarity_threshold": 0.45,
+    "min_confidence": 0.65
+  },
+  "result_count": 10,
+  "research": {
+    "case": {
+      "id": 1,
+      "case_title": "In the Matter of Na Asha Brown, a County Correctional Police Officer",
+      "agency_name": "Mercer County Department of Corrections",
+      "agency_level": "county",
+      "decision_type": "appeal",
+      "appeal_type": "major_discipline",
+      "outcome": "reversed",
+      "vote": "unanimous",
+      "issues": "discipline,oal_referral,procedural_issue",
+      "arguments": "arbitrary_capricious,burden_issue,procedural_failure",
+      "topic_tags": "major discipline, appeal, county service, reversed outcome, discipline, oal referral, procedural issue, arbitrary capricious, burden issue, procedural failure, back pay, reinstatement, disciplinary removal",
+      "headnote": "Major discipline involving Na Asha Brown, a County Correctional Police Officer and Mercer County Department of Corrections. Outcome: reversed. Topics: major discipline, appeal, county service, reversed outcome.",
+      "meeting_date": "2026-04-08",
+      "year": 2026,
+      "url": "https://www.nj.gov/csc/about/meetings/minutes/decisions/2026%20pdf%20decisions/4-8-26%20meeting/A002%20BROWN%20NA%20ASHA.pdf",
+      "data_confidence": 1.0
+    },
+    "similar_cases": [
+      {
+        "case": {
+          "id": 439,
+          "title": "In the Matter of Kevin Norton",
+          "title_tokens": [
+            "kevin",
+            "norton"
+          ],
+          "headnote": "Major discipline involving Kevin Norton and Wanaque Police Department. Outcome: reversed. Topics: major discipline, appeal, municipal service, reversed outcome.",
+          "headnote_tokens": [
+            "major",
+            "discipline",
+            "involving",
+            "kevin",
+            "norton",
+            "wanaque",
+            "police",
+            "outcome",
+            "reversed",
+            "topics",
+            "major",
+            "discipline",
+            "municipal",
+            "reversed",
+            "outcome"
+          ],
+          "outcome": "reversed",
+          "issues": [
+            "discipline",
+            "oal_referral",
+            "procedural_issue"
+          ],
+          "arguments": [
+            "arbitrary_capricious",
+            "burden_issue",
+            "procedural_failure"
+          ],
+          "topic_tags": [
+            "major discipline",
+            "appeal",
+            "municipal service",
+            "reversed outcome",
+            "discipline",
+            "oal referral",
+            "procedural issue",
+            "arbitrary capricious",
+            "burden issue",
+            "procedural failure",
+            "ada accommodation",
+            "back pay",
+            "reinstatement",
+            "disciplinary removal",
+            "disciplinary suspension"
+          ],
+          "facts": {
+            "appeal_type": "major_discipline",
+            "wtp": false,
+            "extension": false,
+            "extension_requested": false,
+            "timeliness_issue": false,
+            "extension_outcome": "unknown",
+            "dates": [
+              "September 21, 1989",
+              "January 12, 1993",
+              "February 22, 2006",
+              "April 26, 2006",
+              "June 4, 2008",
+              "February 5, 2009",
+              "March 27, 2009",
+              "February 19, 2022",
+              "February 20, 2022",
+              "02/24/2022",
+              "May 4, 2022",
+              "May 20, 2022",
+              "December 1, 2022",
+              "December 21, 2022",
+              "January 10, 2023",
+              "January 11, 2023",
+              "06/19/2023",
+              "October 6, 2023",
+              "October 10, 2023",
+              "October 27, 2023",
+              "November 20, 2023",
+              "January 18, 2024",
+              "February 28, 2024"
+            ],
+            "event_dates": [
+              {
+                "event": "filed",
+                "date": "February 20, 2022",
+                "date_iso": "2022-02-20",
+                "context": "changed. If additional information is to be noted it requires a supplemental report. The police report for the incident in this matter was closed on February 20, 2022 at 8:13 a.m. K.P. filed his complaint the same day at 9:13 p.m. Appellant's Case Appellant Kevin Norton, testified as follows: After high school, app"
+              },
+              {
+                "event": "final_notice",
+                "date": "December 1, 2022",
+                "date_iso": "2022-12-01",
+                "context": "THOMAS R. BETANCOURT, ALJ: STATEMENT OF THE CASE AND PROCEDURAL HISTORY Appellant, Kevin, appeals a Final Notice of Disciplinary Action (FNDA), dated December 1, 2022, providing for a penalty of removal. The Civil Service Commission transmitted the contested case pursuant to N.J.S.A. 52:14B-1 to 15 and N.J.S.A. 52:"
+              },
+              {
+                "event": "filed",
+                "date": "October 6, 2023",
+                "date_iso": "2023-10-06",
+                "context": "ts of the proceedings and to file closing briefs. Appellant filed his closing brief dated October 10, 2023 Respondent filed their closing brief dated October 6, 2023. Respondent was permitted to file a supplemental brief, which was received on October 27, 2023. The undersigned did not receive transcripts of the he"
+              },
+              {
+                "event": "filed",
+                "date": "October 10, 2023",
+                "date_iso": "2023-10-10",
+                "context": "The record remained open for the parties to obtain transcripts of the proceedings and to file closing briefs. Appellant filed his closing brief dated October 10, 2023 Respondent filed their closing brief dated October 6, 2023. Respondent was permitted to file a supplemental brief, which was received on October 27,"
+              },
+              {
+                "event": "record_closed",
+                "date": "October 27, 2023",
+                "date_iso": "2023-10-27",
+                "context": "ber 10, 2023 Respondent filed their closing brief dated October 6, 2023. Respondent was permitted to file a supplemental brief, which was received on October 27, 2023. The undersigned did not receive transcripts of the hearing until November 20, 2023, whereupon the record closed. ISSUES Whether there is sufficient"
+              },
+              {
+                "event": "record_closed",
+                "date": "November 20, 2023",
+                "date_iso": "2023-11-20",
+                "context": "llant Kevin Norton (Caruso Smith Picini, LLC, attorneys) Sean Dias, Esq., for respondent Borough of Wanaque (Dias Law, LLC. attorneys) Record Closed: November 20, 2023 Decided: January 18, 2024 BEFORE THOMAS R. BETANCOURT, ALJ: STATEMENT OF THE CASE AND PROCEDURAL HISTORY Appellant, Kevin, appeals a Final Notice of"
+              },
+              {
+                "event": "final_notice",
+                "date": "November 20, 2023",
+                "date_iso": "2023-11-20",
+                "context": "was permitted to file a supplemental brief, which was received on October 27, 2023. The undersigned did not receive transcripts of the hearing until November 20, 2023, whereupon the record closed. ISSUES Whether there is sufficient credible evidence to sustain the charges in the Final Notice of Disciplinary Action;"
+              },
+              {
+                "event": "final_notice",
+                "date": "January 18, 2024",
+                "date_iso": "2024-01-18",
+                "context": "Smith Picini, LLC, attorneys) Sean Dias, Esq., for respondent Borough of Wanaque (Dias Law, LLC. attorneys) Record Closed: November 20, 2023 Decided: January 18, 2024 BEFORE THOMAS R. BETANCOURT, ALJ: STATEMENT OF THE CASE AND PROCEDURAL HISTORY Appellant, Kevin, appeals a Final Notice of Disciplinary Action (FNDA)"
+              }
+            ],
+            "timeline_features": {
+              "event_count": 8,
+              "has_submission": true,
+              "has_deadline": false,
+              "has_approval": false,
+              "has_denial": false,
+              "has_extension_request": false,
+              "has_wtp_start": false,
+              "has_wtp_end": false,
+              "has_preliminary_notice": false,
+              "has_final_notice": true,
+              "has_record_closed": true,
+              "has_commission_meeting": false,
+              "has_certification": false,
+              "has_appointment": false,
+              "has_time_extension_request": false,
+              "days_submission_after_deadline": null
+            },
+            "keywords": [
+              "approved",
+              "classification",
+              "denied",
+              "major_discipline",
+              "procedural",
+              "submitted"
+            ]
+          },
+          "vote": "unanimous",
+          "decision_type": "appeal",
+          "appeal_type": "major_discipline",
+          "agency_name": "Wanaque Police Department",
+          "agency_level": "municipal",
+          "meeting_date": "2024-02-28",
+          "year": 2024,
+          "url": "https://www.nj.gov/csc/about/meetings/minutes/decisions/2024%20pdf decisions/2-28-24 meeting/A005 NORTON KEVIN.pdf",
+          "data_confidence": 1.0
+        },
+        "score": 0.7721,
+        "breakdown": {
+          "timeline": 1.0,
+          "arguments": 1.0,
+          "issues": 1.0,
+          "title": 0.0,
+          "headnote": 0.3889,
+          "topics": 0.75,
+          "metadata": 0.65,
+          "outcome": 1.0,
+          "confidence_factor": 1.0
+        }
+      },
+      {
+        "case": {
+          "id": 3080,
+          "title": "In the Matter of Ellen Ganopolous",
+          "title_tokens": [
+            "ellen",
+            "ganopolous"
+          ],
+          "headnote": "Major discipline involving Ellen Ganopolous and Ocean County Department of Roads. Outcome: reversed. Topics: major discipline, appeal, county service, reversed outcome.",
+          "headnote_tokens": [
+            "major",
+            "discipline",
+            "involving",
+            "ellen",
+            "ganopolous",
+            "ocean",
+            "county",
+            "roads",
+            "outcome",
+            "reversed",
+            "topics",
+            "major",
+            "discipline",
+            "county",
+            "reversed",
+            "outcome"
+          ],
+          "outcome": "reversed",
+          "issues": [
+            "discipline",
+            "oal_referral",
+            "procedural_issue"
+          ],
+          "arguments": [
+            "burden_issue",
+            "procedural_failure"
+          ],
+          "topic_tags": [
+            "major discipline",
+            "appeal",
+            "county service",
+            "reversed outcome",
+            "discipline",
+            "oal referral",
+            "procedural issue",
+            "burden issue",
+            "procedural failure",
+            "back pay",
+            "reinstatement",
+            "disciplinary removal"
+          ],
+          "facts": {
+            "appeal_type": "major_discipline",
+            "wtp": false,
+            "extension": false,
+            "extension_requested": false,
+            "timeliness_issue": false,
+            "extension_outcome": "unknown",
+            "dates": [
+              "September 21, 1989",
+              "January 12, 1993",
+              "January 1, 2014",
+              "May 15, 2014",
+              "July 14, 2014",
+              "August 14, 2014",
+              "September 5, 2014",
+              "September 6, 2014",
+              "September 11, 2014",
+              "December 31, 2014",
+              "January 2, 2015",
+              "March 26, 2015",
+              "January 1, 2016",
+              "January 2, 2016",
+              "December 31, 2016",
+              "August 1, 2017",
+              "August 3, 2017",
+              "August 4, 2017",
+              "08/05/2017",
+              "August 6, 2017",
+              "August 8, 2017",
+              "August 9, 2017",
+              "September 13, 2017",
+              "September 18, 2017",
+              "September 20, 2017",
+              "October 4, 2017",
+              "October 10, 2017",
+              "October 25, 2017",
+              "August 8, 2018",
+              "January 1, 2020",
+              "October 4, 2022",
+              "October 5, 2022",
+              "January 11, 2023",
+              "January 17, 2023",
+              "July 17, 2023",
+              "August 8, 2023",
+              "September 20, 2023"
+            ],
+            "event_dates": [
+              {
+                "event": "removal_or_termination",
+                "date": "May 15, 2014",
+                "date_iso": "2014-05-15",
+                "context": "their credibility, FIND the following as FACTS: Appellant was employed by respondent as an intermittent bridge operator at the Beaver Dam Bridge from May 15, 2014, until this incident of August 4, 2017, which resulted in her removal, effective September 20, 2017. Her hours of work were from 10:00 p.m. 6:00 a.m."
+              },
+              {
+                "event": "received",
+                "date": "September 6, 2014",
+                "date_iso": "2014-09-06",
+                "context": "s of progressive discipline. Despite any political intercession appellant may have received that resulted in her receiving lesser discipline from the September 6, 2014, incident, the fact remains that appellant has had no prior major discipline. All she has is a prior verbal warning from the September 6, 2014, incid"
+              },
+              {
+                "event": "decision",
+                "date": "August 1, 2017",
+                "date_iso": "2017-08-01",
+                "context": "inety-day review evaluation done by John Lochman stating her performance was satisfactory. Between Mrs. Ganopoulos starting date of May 15, 2014, and August 1, 2017, her only discipline was for the incident in September 2014 involving Messrs. Britton and Curcio. She was written up for this incident. She decided t"
+              },
+              {
+                "event": "received",
+                "date": "August 4, 2017",
+                "date_iso": "2017-08-04",
+                "context": "elations and his signature is located at the lower lefthand corner of the document, which he authored on August 8, 2017. He first became aware of the August 4, 2017, incident when he received a copy of the notice of employee disciplinary action form the same date. He recalls talking to Tom Curcio, the road superi"
+              },
+              {
+                "event": "decision",
+                "date": "August 4, 2017",
+                "date_iso": "2017-08-04",
+                "context": "e video and reports and believed his actions were appropriate based on the facts that he had at the time. If there had been no sleeping on the job on August 4, 2017, it might have altered his opinion. His decision was based on the video which he watched from the beginning to the end. He concluded that the employe"
+              },
+              {
+                "event": "hearing",
+                "date": "August 4, 2017",
+                "date_iso": "2017-08-04",
+                "context": "n August 4, 2017, was Michael Reina, who had been supervisor for approximately two years. He had never come for a visit during her shift prior to the August 4, 2017, incident. She heard Mr. Reina s testimony during this hearing that he came that evening to offer her a promotion. She had a close relationship with"
+              },
+              {
+                "event": "removal_or_termination",
+                "date": "August 4, 2017",
+                "date_iso": "2017-08-04",
+                "context": "as even inside the building. Mrs. Ganopoulos believes she was wrongfully terminated. She removed herself from her post at 5:00 a.m. on the morning of August 4, 2017, to go to the hospital. She was under physical, emotional, and medical distress and was incapable of operating the bridge, while her heart was poundi"
+              },
+              {
+                "event": "removal_or_termination",
+                "date": "August 4, 2017",
+                "date_iso": "2017-08-04",
+                "context": "he was terminated when John Lachman advised that they were filling the position. Mr. Galletto was contacted by Mike Reina at 5:00 a.m. the morning of August 4, 2017, and asked if he could come into work because he said he went in and caught Ellen sleeping and that she started screaming, yelling and left the bridg"
+              },
+              {
+                "event": "hearing",
+                "date": "August 4, 2017",
+                "date_iso": "2017-08-04",
+                "context": "three in this hearing and the parties stipulated that the two main issues in this case were whether appellant was sleeping on the job the morning of August 4, 2017, and whether she abandoned her post without being properly relieved. The issues of whether the lights should have been on or off or whether appellant"
+              },
+              {
+                "event": "removal_or_termination",
+                "date": "August 4, 2017",
+                "date_iso": "2017-08-04",
+                "context": "as FACTS: Appellant was employed by respondent as an intermittent bridge operator at the Beaver Dam Bridge from May 15, 2014, until this incident of August 4, 2017, which resulted in her removal, effective September 20, 2017. Her hours of work were from 10:00 p.m. 6:00 a.m. As an intermittent bridge operator, ap"
+              },
+              {
+                "event": "removal_or_termination",
+                "date": "September 20, 2017",
+                "date_iso": "2017-09-20",
+                "context": "Appellant, Ellen Ganopoulos, an intermittent bridge operator for the County of Ocean, Department of Roads, respondent, appeals her removal effective September 20, 2017, for violations of a NJ.A.C. 4A:2-2.3(a)1, Incompetency, inefficiency, or failure to perform duties; N.J.A.C. 4A:2.3(a)7, Neglect of duty; and N.J.A."
+              },
+              {
+                "event": "final_notice",
+                "date": "September 20, 2017",
+                "date_iso": "2017-09-20",
+                "context": "Notice of Disciplinary Action (PNDA) (31-A) setting forth the charges and specifications made against the appellant. After a departmental hearing on September 20, 2017, which appellant requested but did not attend, the respondent issued a Final Notice of Disciplinary Action (FNDA) (31-B) on September 20, 2017, susta"
+              },
+              {
+                "event": "final_notice",
+                "date": "September 20, 2017",
+                "date_iso": "2017-09-20",
+                "context": "ing on September 20, 2017, which appellant requested but did not attend, the respondent issued a Final Notice of Disciplinary Action (FNDA) (31-B) on September 20, 2017, sustaining the charges in the PNDA and removing appellant effective September 20, 2017. Appellant filed an appeal on October 10, 2017, with the Civi"
+              },
+              {
+                "event": "final_notice",
+                "date": "September 20, 2017",
+                "date_iso": "2017-09-20",
+                "context": "issued a Final Notice of Disciplinary Action (FNDA) (31-B) on September 20, 2017, sustaining the charges in the PNDA and removing appellant effective September 20, 2017. Appellant filed an appeal on October 10, 2017, with the Civil Service Commission Division of Appeals and Regulatory Affairs. The matter was transmit"
+              },
+              {
+                "event": "removal_or_termination",
+                "date": "September 20, 2017",
+                "date_iso": "2017-09-20",
+                "context": "ermittent bridge operator at the Beaver Dam Bridge from May 15, 2014, until this incident of August 4, 2017, which resulted in her removal, effective September 20, 2017. Her hours of work were from 10:00 p.m. 6:00 a.m. As an intermittent bridge operator, appellant worked from the last weekend in May to the first week"
+              },
+              {
+                "event": "filed",
+                "date": "October 10, 2017",
+                "date_iso": "2017-10-10",
+                "context": "A) (31-B) on September 20, 2017, sustaining the charges in the PNDA and removing appellant effective September 20, 2017. Appellant filed an appeal on October 10, 2017, with the Civil Service Commission Division of Appeals and Regulatory Affairs. The matter was transmitted to the Office of Administrative Law (OAL) w"
+              },
+              {
+                "event": "filed",
+                "date": "October 25, 2017",
+                "date_iso": "2017-10-25",
+                "context": "ice Commission Division of Appeals and Regulatory Affairs. The matter was transmitted to the Office of Administrative Law (OAL) where it was filed on October 25, 2017, for a hearing as a contested case pursuant to N.J.S.A. 52:14B-1 to 15; N.J.S.A. 52:14F-1 to 13. The matter was heard in person at the OAL offices lo"
+              },
+              {
+                "event": "record_closed",
+                "date": "October 4, 2022",
+                "date_iso": "2022-10-04",
+                "context": "sted case pursuant to N.J.S.A. 52:14B-1 to 15; N.J.S.A. 52:14F-1 to 13. The matter was heard in person at the OAL offices located in Atlantic City on October 4, 2022, October 5, 2022, January 11, 2023, and January 17, 2023. The record closed on July 17, 2023, following receipt of closing submissions. FACTUAL DISCU"
+              },
+              {
+                "event": "record_closed",
+                "date": "October 5, 2022",
+                "date_iso": "2022-10-05",
+                "context": "t to N.J.S.A. 52:14B-1 to 15; N.J.S.A. 52:14F-1 to 13. The matter was heard in person at the OAL offices located in Atlantic City on October 4, 2022, October 5, 2022, January 11, 2023, and January 17, 2023. The record closed on July 17, 2023, following receipt of closing submissions. FACTUAL DISCUSSION AND FINDING"
+              },
+              {
+                "event": "record_closed",
+                "date": "January 11, 2023",
+                "date_iso": "2023-01-11",
+                "context": "14B-1 to 15; N.J.S.A. 52:14F-1 to 13. The matter was heard in person at the OAL offices located in Atlantic City on October 4, 2022, October 5, 2022, January 11, 2023, and January 17, 2023. The record closed on July 17, 2023, following receipt of closing submissions. FACTUAL DISCUSSION AND FINDINGS Testimony Michae"
+              },
+              {
+                "event": "hearing",
+                "date": "January 11, 2023",
+                "date_iso": "2023-01-11",
+                "context": "with common experience, or because it is overborne by other testimony. Congleton v. Pura-Tex Stone Corp., 53 N.J. Super. 282, 287 (App Div. 1958). On January 11, 2023, we conducted day three in this hearing and the parties stipulated that the two main issues in this case were whether appellant was sleeping on the j"
+              },
+              {
+                "event": "record_closed",
+                "date": "January 17, 2023",
+                "date_iso": "2023-01-17",
+                "context": "52:14F-1 to 13. The matter was heard in person at the OAL offices located in Atlantic City on October 4, 2022, October 5, 2022, January 11, 2023, and January 17, 2023. The record closed on July 17, 2023, following receipt of closing submissions. FACTUAL DISCUSSION AND FINDINGS Testimony Michael Reina testified on b"
+              },
+              {
+                "event": "record_closed",
+                "date": "July 17, 2023",
+                "date_iso": "2023-07-17",
+                "context": "torney) Robert D. Budesa, Esq., for respondent, Ocean County, Department of Roads (Berry, Sahradnik, Kotzas & Benson, P.C., attorneys) Record closed: July 17, 2023 Decided: August 8, 2023 BEFORE CATHERINE A. TUOHY, ALJ: STATEMENT OF THE CASE Appellant, Ellen Ganopoulos, an intermittent bridge operator for the Co"
+              },
+              {
+                "event": "record_closed",
+                "date": "July 17, 2023",
+                "date_iso": "2023-07-17",
+                "context": "person at the OAL offices located in Atlantic City on October 4, 2022, October 5, 2022, January 11, 2023, and January 17, 2023. The record closed on July 17, 2023, following receipt of closing submissions. FACTUAL DISCUSSION AND FINDINGS Testimony Michael Reina testified on behalf of the respondent. He is the s"
+              },
+              {
+                "event": "record_closed",
+                "date": "August 8, 2023",
+                "date_iso": "2023-08-08",
+                "context": "a, Esq., for respondent, Ocean County, Department of Roads (Berry, Sahradnik, Kotzas & Benson, P.C., attorneys) Record closed: July 17, 2023 Decided: August 8, 2023 BEFORE CATHERINE A. TUOHY, ALJ: STATEMENT OF THE CASE Appellant, Ellen Ganopoulos, an intermittent bridge operator for the County of Ocean, Departmen"
+              }
+            ],
+            "timeline_features": {
+              "event_count": 25,
+              "has_submission": true,
+              "has_deadline": false,
+              "has_approval": false,
+              "has_denial": false,
+              "has_extension_request": false,
+              "has_wtp_start": false,
+              "has_wtp_end": false,
+              "has_preliminary_notice": false,
+              "has_final_notice": true,
+              "has_record_closed": true,
+              "has_commission_meeting": false,
+              "has_certification": false,
+              "has_appointment": false,
+              "has_time_extension_request": false,
+              "days_submission_after_deadline": null
+            },
+            "keywords": [
+              "approved",
+              "denied",
+              "eligible_list",
+              "major_discipline",
+              "procedural",
+              "submitted"
+            ]
+          },
+          "vote": "unanimous",
+          "decision_type": "appeal",
+          "appeal_type": "major_discipline",
+          "agency_name": "Ocean County Department of Roads",
+          "agency_level": "county",
+          "meeting_date": "2023-09-20",
+          "year": 2023,
+          "url": "https://www.nj.gov/csc/about/meetings/minutes/decisions/2023pdf/9-20-23/A003%20GANOPOLOUS ELLEN.pdf",
+          "data_confidence": 1.0
+        },
+        "score": 0.7639,
+        "breakdown": {
+          "timeline": 1.0,
+          "arguments": 0.6667,
+          "issues": 1.0,
+          "title": 0.0,
+          "headnote": 0.3889,
+          "topics": 0.9231,
+          "metadata": 0.8,
+          "outcome": 1.0,
+          "confidence_factor": 1.0
+        }
+      },
+      {
+        "case": {
+          "id": 6,
+          "title": "In the Matter of Matthew Strauss, a County Correctional Police Sergeant",
+          "title_tokens": [
+            "matthew",
+            "strauss",
+            "county",
+            "correctional",
+            "police",
+            "sergeant"
+          ],
+          "headnote": "Major discipline involving Matthew Strauss, a County Correctional Police Sergeant and Bergen County Sheriff's Department. Outcome: reversed. Topics: major discipline, appeal, county service, reversed outcome.",
+          "headnote_tokens": [
+            "major",
+            "discipline",
+            "involving",
+            "matthew",
+            "strauss",
+            "county",
+            "correctional",
+            "police",
+            "sergeant",
+            "bergen",
+            "county",
+            "sheriff",
+            "outcome",
+            "reversed",
+            "topics",
+            "major",
+            "discipline",
+            "county",
+            "reversed",
+            "outcome"
+          ],
+          "outcome": "reversed",
+          "issues": [
+            "discipline",
+            "oal_referral"
+          ],
+          "arguments": [
+            "arbitrary_capricious",
+            "burden_issue"
+          ],
+          "topic_tags": [
+            "major discipline",
+            "appeal",
+            "county service",
+            "reversed outcome",
+            "discipline",
+            "oal referral",
+            "arbitrary capricious",
+            "burden issue",
+            "back pay",
+            "reinstatement",
+            "disciplinary removal",
+            "disciplinary suspension",
+            "disciplinary demotion"
+          ],
+          "facts": {
+            "appeal_type": "major_discipline",
+            "wtp": false,
+            "extension": false,
+            "extension_requested": false,
+            "timeliness_issue": false,
+            "extension_outcome": "unknown",
+            "dates": [
+              "September 21, 1989",
+              "January 12, 1993",
+              "March 18, 2004",
+              "August 22, 2023",
+              "September 6, 2023",
+              "May 13, 2024",
+              "May 15, 2024",
+              "May 16, 2024",
+              "May 19, 2024",
+              "August 21, 2024",
+              "November 8, 2024",
+              "April 7, 2025",
+              "April 16, 2025",
+              "July 10, 2025",
+              "November 3, 2025",
+              "December 19, 2025",
+              "February 3, 2026",
+              "03/05/2026",
+              "March 19, 2026",
+              "April 8, 2026",
+              "April 27, 2026"
+            ],
+            "event_dates": [
+              {
+                "event": "submitted",
+                "date": "August 21, 2024",
+                "date_iso": "2024-08-21",
+                "context": "smitted the contested case pursuant to N.J.S.A. 52:14B-1 to 15 and N.J.S.A. 52:14F-1 to 13 to the Office of Administrative Law, where it was filed on August 21, 2024. Hearings were held on April 7, 2025, April 16, 2025, and July 10, 2025. Post hearing briefs were submitted November 3, 2025, at which time the recor"
+              },
+              {
+                "event": "hearing",
+                "date": "November 8, 2024",
+                "date_iso": "2024-11-08",
+                "context": "auss s use of force (deployment of the pepper spray) without authority to access such records The issues are, as stated in the Prehearing Order dated November 8, 2024. The issues to be answered are: Does the preponderance of the evidence substantiate the Statement of Charges of the FDNA dated May 15, 2024, and the"
+              },
+              {
+                "event": "submitted",
+                "date": "April 7, 2025",
+                "date_iso": "2025-04-07",
+                "context": "N.J.S.A. 52:14B-1 to 15 and N.J.S.A. 52:14F-1 to 13 to the Office of Administrative Law, where it was filed on August 21, 2024. Hearings were held on April 7, 2025, April 16, 2025, and July 10, 2025. Post hearing briefs were submitted November 3, 2025, at which time the record was closed. Owing to voluminous cas"
+              },
+              {
+                "event": "submitted",
+                "date": "April 16, 2025",
+                "date_iso": "2025-04-16",
+                "context": "-1 to 15 and N.J.S.A. 52:14F-1 to 13 to the Office of Administrative Law, where it was filed on August 21, 2024. Hearings were held on April 7, 2025, April 16, 2025, and July 10, 2025. Post hearing briefs were submitted November 3, 2025, at which time the record was closed. Owing to voluminous caseload, an Extens"
+              },
+              {
+                "event": "submitted",
+                "date": "July 10, 2025",
+                "date_iso": "2025-07-10",
+                "context": ". 52:14F-1 to 13 to the Office of Administrative Law, where it was filed on August 21, 2024. Hearings were held on April 7, 2025, April 16, 2025, and July 10, 2025. Post hearing briefs were submitted November 3, 2025, at which time the record was closed. Owing to voluminous caseload, an Extension of time Order f"
+              },
+              {
+                "event": "record_closed",
+                "date": "November 3, 2025",
+                "date_iso": "2025-11-03",
+                "context": "t, Matthew Strauss Brian M. Hak, Esq., (Eric M. Bernstein and Associates, attorneys) for respondent Bergen County Sheriff's Department Record Closed: November 3, 2025 Decided: March 5, 2026 BEFORE ERNEST M. BONGIOVANNI, ALJ: STATEMENT OF THE CASE AND PROCEDURAL HISTORY Matthew Strauss (Strauss or appellant) challen"
+              },
+              {
+                "event": "submitted",
+                "date": "November 3, 2025",
+                "date_iso": "2025-11-03",
+                "context": "aw, where it was filed on August 21, 2024. Hearings were held on April 7, 2025, April 16, 2025, and July 10, 2025. Post hearing briefs were submitted November 3, 2025, at which time the record was closed. Owing to voluminous caseload, an Extension of time Order for filing this decision was entered December 19, 2025"
+              },
+              {
+                "event": "final_notice",
+                "date": "December 19, 2025",
+                "date_iso": "2025-12-19",
+                "context": "November 3, 2025, at which time the record was closed. Owing to voluminous caseload, an Extension of time Order for filing this decision was entered December 19, 2025. A second Order was entered February 3, 2026, extending the time to March 19, 2026. The Final Notice of Disciplinary Action sustained multiple charge"
+              },
+              {
+                "event": "final_notice",
+                "date": "February 3, 2026",
+                "date_iso": "2026-02-03",
+                "context": "s closed. Owing to voluminous caseload, an Extension of time Order for filing this decision was entered December 19, 2025. A second Order was entered February 3, 2026, extending the time to March 19, 2026. The Final Notice of Disciplinary Action sustained multiple charges against Strauss but all of them based on tw"
+              },
+              {
+                "event": "record_closed",
+                "date": "March 5, 2026",
+                "date_iso": "2026-03-05",
+                "context": ". Hak, Esq., (Eric M. Bernstein and Associates, attorneys) for respondent Bergen County Sheriff's Department Record Closed: November 3, 2025 Decided: March 5, 2026 BEFORE ERNEST M. BONGIOVANNI, ALJ: STATEMENT OF THE CASE AND PROCEDURAL HISTORY Matthew Strauss (Strauss or appellant) challenges the actions of resp"
+              },
+              {
+                "event": "final_notice",
+                "date": "March 19, 2026",
+                "date_iso": "2026-03-19",
+                "context": "an Extension of time Order for filing this decision was entered December 19, 2025. A second Order was entered February 3, 2026, extending the time to March 19, 2026. The Final Notice of Disciplinary Action sustained multiple charges against Strauss but all of them based on two things 1) deployment of pepper spray"
+              }
+            ],
+            "timeline_features": {
+              "event_count": 11,
+              "has_submission": true,
+              "has_deadline": false,
+              "has_approval": false,
+              "has_denial": false,
+              "has_extension_request": false,
+              "has_wtp_start": false,
+              "has_wtp_end": false,
+              "has_preliminary_notice": false,
+              "has_final_notice": true,
+              "has_record_closed": true,
+              "has_commission_meeting": false,
+              "has_certification": false,
+              "has_appointment": false,
+              "has_time_extension_request": false,
+              "days_submission_after_deadline": null
+            },
+            "keywords": [
+              "denied",
+              "major_discipline",
+              "procedural",
+              "submitted"
+            ]
+          },
+          "vote": "unanimous",
+          "decision_type": "appeal",
+          "appeal_type": "major_discipline",
+          "agency_name": "Bergen County Sheriff's Department",
+          "agency_level": "county",
+          "meeting_date": "2026-04-08",
+          "year": 2026,
+          "url": "https://www.nj.gov/csc/about/meetings/minutes/decisions/2026%20pdf%20decisions/4-8-26%20meeting/A007%20STRAUSS%20MATTHEW.pdf",
+          "data_confidence": 1.0
+        },
+        "score": 0.7312,
+        "breakdown": {
+          "timeline": 1.0,
+          "arguments": 0.6667,
+          "issues": 0.6667,
+          "title": 0.3333,
+          "headnote": 0.4737,
+          "topics": 0.7333,
+          "metadata": 0.8,
+          "outcome": 1.0,
+          "confidence_factor": 1.0
+        }
+      },
+      {
+        "case": {
+          "id": 986,
+          "title": "In the Matter of Michael Dalrymple, _",
+          "title_tokens": [
+            "michael",
+            "dalrymple"
+          ],
+          "headnote": "Major discipline involving Michael Dalrymple, _ and Secured Facilities, Edna Mahan Correctional Facility Department of Corrections. Outcome: reversed. Topics: major discipline, appeal, state service, reversed outcome.",
+          "headnote_tokens": [
+            "major",
+            "discipline",
+            "involving",
+            "michael",
+            "dalrymple",
+            "secured",
+            "facilities",
+            "edna",
+            "mahan",
+            "correctional",
+            "facility",
+            "corrections",
+            "outcome",
+            "reversed",
+            "topics",
+            "major",
+            "discipline",
+            "reversed",
+            "outcome"
+          ],
+          "outcome": "reversed",
+          "issues": [
+            "discipline",
+            "oal_referral",
+            "procedural_issue"
+          ],
+          "arguments": [
+            "burden_issue",
+            "procedural_failure"
+          ],
+          "topic_tags": [
+            "major discipline",
+            "appeal",
+            "state service",
+            "reversed outcome",
+            "discipline",
+            "oal referral",
+            "procedural issue",
+            "burden issue",
+            "procedural failure",
+            "back pay",
+            "reinstatement",
+            "disciplinary removal",
+            "disciplinary suspension"
+          ],
+          "facts": {
+            "appeal_type": "major_discipline",
+            "wtp": false,
+            "extension": false,
+            "extension_requested": false,
+            "timeliness_issue": false,
+            "extension_outcome": "unknown",
+            "dates": [
+              "September 21, 1989",
+              "January 12, 1993",
+              "January 9, 2020",
+              "June 13, 2020",
+              "June 17, 2020",
+              "July 2, 2020",
+              "July 7, 2020",
+              "July 18, 2020",
+              "September 9, 2020",
+              "September 10, 2020",
+              "September 16, 2020",
+              "October 7, 2020",
+              "October 9, 2020",
+              "January 19, 2022",
+              "February 10, 2022",
+              "February 23, 2022",
+              "June 28, 2022",
+              "August 19, 2022",
+              "September 26, 2022",
+              "November 2, 2022"
+            ],
+            "event_dates": [
+              {
+                "event": "final_notice",
+                "date": "February 10, 2022",
+                "date_iso": "2022-02-10",
+                "context": "ized use of his work computer. PROCEDURAL HISTORY A Final Notice of Disciplinary Action (FNDA) removing the appellant from his position was served on February 10, 2022. The appellant filed an appeal, and the matter was transmitted to the Office of Administrative Law (OAL), where it was filed as a contested case on F"
+              },
+              {
+                "event": "filed",
+                "date": "February 23, 2022",
+                "date_iso": "2022-02-23",
+                "context": "2. The appellant filed an appeal, and the matter was transmitted to the Office of Administrative Law (OAL), where it was filed as a contested case on February 23, 2022. N.J.S.A. 52:14B-1 to -15; N.J.S.A. 52:14F-1 to -13. A Zoom hearing was conducted on June 27,2022, and June 28, 2022. The record was closed after pos"
+              },
+              {
+                "event": "filed",
+                "date": "June 28, 2022",
+                "date_iso": "2022-06-28",
+                "context": "filed as a contested case on February 23, 2022. N.J.S.A. 52:14B-1 to -15; N.J.S.A. 52:14F-1 to -13. A Zoom hearing was conducted on June 27,2022, and June 28, 2022. The record was closed after post hearing submissions were filed by the parties on August 19, 2022. The appellant waived the one-hundred-eighty-day p"
+              },
+              {
+                "event": "record_closed",
+                "date": "August 19, 2022",
+                "date_iso": "2022-08-19",
+                "context": "eputy Attorney General, for respondent Edna Mahan Correctional Facility (Matthew J. Platkin, Attorney General of New Jersey, attorney) Record Closed: August 19, 2022 Decided: September 26, 2022 BEFORE SARAH G. CROWLEY, ALJ: STATEMENT OF THE CASE Appellant, Michael Dalrymple, appeals from the determination of the r"
+              },
+              {
+                "event": "filed",
+                "date": "August 19, 2022",
+                "date_iso": "2022-08-19",
+                "context": "3. A Zoom hearing was conducted on June 27,2022, and June 28, 2022. The record was closed after post hearing submissions were filed by the parties on August 19, 2022. The appellant waived the one-hundred-eighty-day provision of the statute. FACTUAL DISCUSSION AND FINDINGS Testimony for Respondent Timathy Gonzalez"
+              },
+              {
+                "event": "record_closed",
+                "date": "September 26, 2022",
+                "date_iso": "2022-09-26",
+                "context": "or respondent Edna Mahan Correctional Facility (Matthew J. Platkin, Attorney General of New Jersey, attorney) Record Closed: August 19, 2022 Decided: September 26, 2022 BEFORE SARAH G. CROWLEY, ALJ: STATEMENT OF THE CASE Appellant, Michael Dalrymple, appeals from the determination of the respondent, the Edna Mahan Co"
+              },
+              {
+                "event": "removal_or_termination",
+                "date": "November 2, 2022",
+                "date_iso": "2022-11-02",
+                "context": "ndent evaluation of the record, including a thorough review of the exceptions and reply, the Civil Service Commission (Commission), at its meeting on November 2, 2022, the Commission did not adopt the ALJ s recommendation to reverse the removal. Rather, the Commission imposed a 30 working day suspension. The appell"
+              }
+            ],
+            "timeline_features": {
+              "event_count": 7,
+              "has_submission": true,
+              "has_deadline": false,
+              "has_approval": false,
+              "has_denial": false,
+              "has_extension_request": false,
+              "has_wtp_start": false,
+              "has_wtp_end": false,
+              "has_preliminary_notice": false,
+              "has_final_notice": true,
+              "has_record_closed": true,
+              "has_commission_meeting": false,
+              "has_certification": false,
+              "has_appointment": false,
+              "has_time_extension_request": false,
+              "days_submission_after_deadline": null
+            },
+            "keywords": [
+              "approved",
+              "classification",
+              "denied",
+              "major_discipline",
+              "procedural",
+              "submitted"
+            ]
+          },
+          "vote": "unknown",
+          "decision_type": "appeal",
+          "appeal_type": "major_discipline",
+          "agency_name": "Secured Facilities, Edna Mahan Correctional Facility Department of Corrections",
+          "agency_level": "state",
+          "meeting_date": "2022-11-02",
+          "year": 2022,
+          "url": "https://www.nj.gov/csc/about/meetings/archive/2022/November 2022.zip#member=November 2022/11-02-22/A002 DALRYMPLE MICHAEL.pdf",
+          "data_confidence": 0.98
+        },
+        "score": 0.7107,
+        "breakdown": {
+          "timeline": 1.0,
+          "arguments": 0.6667,
+          "issues": 1.0,
+          "title": 0.0,
+          "headnote": 0.381,
+          "topics": 0.7333,
+          "metadata": 0.6,
+          "outcome": 1.0,
+          "confidence_factor": 0.9975
+        }
+      },
+      {
+        "case": {
+          "id": 115,
+          "title": "In the Matter of John Joseph 5",
+          "title_tokens": [
+            "john",
+            "joseph"
+          ],
+          "headnote": "Major discipline involving John Joseph 5 and Ringwood Department of Public Works. Outcome: reversed. Topics: major discipline, appeal, reversed outcome, discipline.",
+          "headnote_tokens": [
+            "major",
+            "discipline",
+            "involving",
+            "john",
+            "joseph",
+            "ringwood",
+            "public",
+            "works",
+            "outcome",
+            "reversed",
+            "topics",
+            "major",
+            "discipline",
+            "reversed",
+            "outcome",
+            "discipline"
+          ],
+          "outcome": "reversed",
+          "issues": [
+            "discipline",
+            "oal_referral",
+            "procedural_issue"
+          ],
+          "arguments": [
+            "arbitrary_capricious",
+            "burden_issue",
+            "procedural_failure"
+          ],
+          "topic_tags": [
+            "major discipline",
+            "appeal",
+            "reversed outcome",
+            "discipline",
+            "oal referral",
+            "procedural issue",
+            "arbitrary capricious",
+            "burden issue",
+            "procedural failure",
+            "back pay",
+            "reinstatement",
+            "disciplinary removal"
+          ],
+          "facts": {
+            "appeal_type": "major_discipline",
+            "wtp": false,
+            "extension": false,
+            "extension_requested": false,
+            "timeliness_issue": false,
+            "extension_outcome": "unknown",
+            "dates": [
+              "05/05/2008",
+              "05/12/2008",
+              "01/30/2009",
+              "03/06/2009",
+              "04/27/2010",
+              "10/14/2010",
+              "02/09/2012",
+              "06/19/2015",
+              "07/20/2015",
+              "01/28/2016",
+              "03/18/2016",
+              "05/23/2018",
+              "06/19/2018",
+              "07/20/2018",
+              "12/10/2019",
+              "August 3, 2020",
+              "03/25/2022",
+              "04/11/2022",
+              "05/18/2022",
+              "May 22, 2022",
+              "June 1, 2022",
+              "06/16/2022",
+              "06/17/2022",
+              "06/23/2022",
+              "07/06/2022",
+              "July 12, 2022",
+              "July 19, 2022",
+              "July 26, 2022",
+              "June 27, 2023",
+              "October 16, 2024",
+              "October 29, 2024",
+              "November 27, 2024"
+            ],
+            "event_dates": [
+              {
+                "event": "appointment",
+                "date": "07/20/2015",
+                "date_iso": "2015-07-20",
+                "context": "rom citizen12/30/15 P Discharge from Active Duty Certificate Q Borough of Ringwood permanent position letter 3/18/16 & provisional appointment letter 7/20/15 R The Counseling and Wellness Center letter 4/11/22 s Memo 6/16/22 from Stout to Heck 18"
+              },
+              {
+                "event": "submitted",
+                "date": "01/28/2016",
+                "date_iso": "2016-01-28",
+                "context": "istory N Timeline Documents regarding stipulations as to petitioner's disciplinary history (submitted with post hearing summations) ce) Phone message 1/28/16 & Letter of thanks from citizen12/30/15 P Discharge from Active Duty Certificate Q Borough of Ringwood permanent position letter 3/18/16 & provisiona"
+              },
+              {
+                "event": "appointment",
+                "date": "03/18/2016",
+                "date_iso": "2016-03-18",
+                "context": "hone message 1/28/16 & Letter of thanks from citizen12/30/15 P Discharge from Active Duty Certificate Q Borough of Ringwood permanent position letter 3/18/16 & provisional appointment letter 7/20/15 R The Counseling and Wellness Center letter 4/11/22 s Memo 6/16/22 from Stout to Heck 18"
+              },
+              {
+                "event": "appointment",
+                "date": "04/11/2022",
+                "date_iso": "2022-04-11",
+                "context": "tificate Q Borough of Ringwood permanent position letter 3/18/16 & provisional appointment letter 7/20/15 R The Counseling and Wellness Center letter 4/11/22 s Memo 6/16/22 from Stout to Heck 18"
+              },
+              {
+                "event": "decision",
+                "date": "May 22, 2022",
+                "date_iso": "2022-05-22",
+                "context": "N.J. at 560, further CONCLUDE that Ringwood s decision to terminate as stated in the FNDA for violating the terms of his Last Chance Agreement dated May 22, 2022, is DISMISSED and therefore, no penalty is issued herein. ORDER Having concluded that Ringwood has not sustained its burden of proof the charges cont"
+              },
+              {
+                "event": "appointment",
+                "date": "06/16/2022",
+                "date_iso": "2022-06-16",
+                "context": "ugh of Ringwood permanent position letter 3/18/16 & provisional appointment letter 7/20/15 R The Counseling and Wellness Center letter 4/11/22 s Memo 6/16/22 from Stout to Heck 18"
+              },
+              {
+                "event": "preliminary_notice",
+                "date": "June 23, 2022",
+                "date_iso": "2022-06-23",
+                "context": "CSV 06623-22 PROCEDURAL HISTORY On June 23, 2022, Ringwood issued a Preliminary Notice of Disciplinary Action (PNDA), suspending Mulholland effective June 23, 2022, seeking a removal from employment effective the same date. Ringwood alleged the following charges in the PNDA: e NJA.C. 4A: 2-2.3(a), An employee ma"
+              },
+              {
+                "event": "decision",
+                "date": "June 23, 2022",
+                "date_iso": "2022-06-23",
+                "context": "t the time he issued the PNDA on June 23. (T94:19-23). On re-direct, Stout testified that it wasn't any one incident that resulted on his decision on June 23, 2022 to terminate Mulholland and that he had to think about the other group of men that are there, too in considering the decision to terminate Mulholland"
+              },
+              {
+                "event": "removal_or_termination",
+                "date": "June 23, 2022",
+                "date_iso": "2022-06-23",
+                "context": "ng the timeline of events leading to his decision to terminate Mulholland, Stout stated he made his decision to recommend Mulholland s termination on June 23, 2022, which was several days after the last incident on June 17, because termination is a very serious thing , and he wanted to fully consider his decisio"
+              },
+              {
+                "event": "final_notice",
+                "date": "July 6, 2022",
+                "date_iso": "2022-07-06",
+                "context": "ALJ: STATEMENT OF THE CASE Appellant, John Joseph Mulholland, (appellant or Mulholland), appeals the Final Notice of Disciplinary Action (FNDA) dated July 6, 2022, issued by the respondent, Borough of Ringwood (respondent or Ringwood), terminating appellant for insubordination and other sufficient cause, for vi"
+              },
+              {
+                "event": "final_notice",
+                "date": "July 6, 2022",
+                "date_iso": "2022-07-06",
+                "context": "not need safety instructions. Mulholland waived the departmental hearing, and Ringwood then issued a Final Notice of Disciplinary Action (FNDA) dated July 6, 2022, confirming the PNDA charges and allegations, and the penalty of removal. Thereafter, on or about July 19, 2022, Mulholland filed an appeal with the"
+              },
+              {
+                "event": "removal_or_termination",
+                "date": "July 6, 2022",
+                "date_iso": "2022-07-06",
+                "context": "g concluded that Ringwood has not sustained its burden of proof the charges contained in the FNDA, ORDER that the charges contained in the FNDA dated July 6, 2022, are DISMISSED, and further ORDER that the penalty of removal of Mulholland by Ringwood is DISMISSED. It is further ORDERED that Mulholland be reinst"
+              },
+              {
+                "event": "record_closed",
+                "date": "October 16, 2024",
+                "date_iso": "2024-10-16",
+                "context": "appellant, John Joseph Mulholland Justin D. Santagata, Esq., attorneys, for respondent Borough of Ringwood, Department of Public Works Record Closed: October 16, 2024 Decided: October 29, 2024 BEFORE JULIO C. MOREJON, ALJ: STATEMENT OF THE CASE Appellant, John Joseph Mulholland, (appellant or Mulholland), appeals t"
+              },
+              {
+                "event": "record_closed",
+                "date": "October 29, 2024",
+                "date_iso": "2024-10-29",
+                "context": "holland Justin D. Santagata, Esq., attorneys, for respondent Borough of Ringwood, Department of Public Works Record Closed: October 16, 2024 Decided: October 29, 2024 BEFORE JULIO C. MOREJON, ALJ: STATEMENT OF THE CASE Appellant, John Joseph Mulholland, (appellant or Mulholland), appeals the Final Notice of Discipl"
+              }
+            ],
+            "timeline_features": {
+              "event_count": 14,
+              "has_submission": true,
+              "has_deadline": false,
+              "has_approval": false,
+              "has_denial": false,
+              "has_extension_request": false,
+              "has_wtp_start": false,
+              "has_wtp_end": false,
+              "has_preliminary_notice": true,
+              "has_final_notice": true,
+              "has_record_closed": true,
+              "has_commission_meeting": false,
+              "has_certification": false,
+              "has_appointment": true,
+              "has_time_extension_request": false,
+              "days_submission_after_deadline": null
+            },
+            "keywords": [
+              "approved",
+              "denied",
+              "major_discipline",
+              "procedural",
+              "submitted"
+            ]
+          },
+          "vote": "unanimous",
+          "decision_type": "appeal",
+          "appeal_type": "major_discipline",
+          "agency_name": "Ringwood Department of Public Works",
+          "agency_level": "unknown",
+          "meeting_date": "2024-11-27",
+          "year": 2024,
+          "url": "https://www.nj.gov/csc/about/meetings/minutes/decisions/2024%20pdf decisions/11-27-24 decisions/A004 MULHOLLAND JOHN JOSEPH.pdf",
+          "data_confidence": 1.0
+        },
+        "score": 0.707,
+        "breakdown": {
+          "timeline": 0.6,
+          "arguments": 1.0,
+          "issues": 1.0,
+          "title": 0.0,
+          "headnote": 0.3158,
+          "topics": 0.9231,
+          "metadata": 0.65,
+          "outcome": 1.0,
+          "confidence_factor": 1.0
+        }
+      },
+      {
+        "case": {
+          "id": 3320,
+          "title": "In the Matter of Robert Nguetsop",
+          "title_tokens": [
+            "robert",
+            "nguetsop"
+          ],
+          "headnote": "Major discipline involving Robert Nguetsop and NEW JERSEY DEPARTMENT OF TRANSPORTATION. Outcome: reversed. Topics: major discipline, appeal, state service, reversed outcome.",
+          "headnote_tokens": [
+            "major",
+            "discipline",
+            "involving",
+            "robert",
+            "nguetsop",
+            "new",
+            "jersey",
+            "transportation",
+            "outcome",
+            "reversed",
+            "topics",
+            "major",
+            "discipline",
+            "reversed",
+            "outcome"
+          ],
+          "outcome": "reversed",
+          "issues": [
+            "discipline",
+            "oal_referral",
+            "procedural_issue"
+          ],
+          "arguments": [
+            "arbitrary_capricious",
+            "burden_issue",
+            "procedural_failure"
+          ],
+          "topic_tags": [
+            "major discipline",
+            "appeal",
+            "state service",
+            "reversed outcome",
+            "discipline",
+            "oal referral",
+            "procedural issue",
+            "arbitrary capricious",
+            "burden issue",
+            "procedural failure",
+            "back pay",
+            "disciplinary suspension"
+          ],
+          "facts": {
+            "appeal_type": "major_discipline",
+            "wtp": false,
+            "extension": false,
+            "extension_requested": false,
+            "timeliness_issue": false,
+            "extension_outcome": "unknown",
+            "dates": [
+              "July 1, 2008",
+              "October 3, 2016",
+              "October 20, 2018",
+              "November 16, 2018",
+              "June 14, 2019",
+              "June 17, 2019",
+              "June 19, 2019",
+              "June 20, 2019",
+              "June 21, 2019",
+              "June 24, 2019",
+              "November 19, 2019",
+              "December 3, 2019",
+              "December 12, 2019",
+              "January 2, 2020",
+              "January 6, 2020",
+              "January 18, 2020",
+              "January 22, 2020",
+              "January 29, 2020",
+              "January 31, 2020",
+              "February 11, 2020",
+              "February 20, 2020",
+              "March 6, 2020",
+              "March 10, 2020",
+              "March 11, 2020",
+              "June 4, 2020",
+              "June 9, 2020",
+              "June 18, 2020",
+              "June 25, 2020",
+              "July 6, 2020",
+              "July 29, 2020",
+              "August 14, 2020",
+              "April 17, 2021",
+              "June 21, 2021",
+              "December 21, 2021",
+              "February 22, 2022",
+              "June 1, 2022",
+              "July 15, 2022",
+              "September 28, 2022",
+              "December 9, 2022",
+              "December 12, 2022",
+              "January 13, 2023",
+              "February 22, 2023",
+              "December 12, 2023"
+            ],
+            "event_dates": [
+              {
+                "event": "preliminary_notice",
+                "date": "December 12, 2019",
+                "date_iso": "2019-12-12",
+                "context": "Disregard of Safety Regulations/Provisions; Section 2,B, Incompetency, Inefficiency, or Failure to Perform Duties and Section 2,C Neglect of Duty. On December 12, 2019, respondent served appellant with a Preliminary Notice of Disciplinary Action (PNDA) that informed him that he would be suspended for fifteen working"
+              },
+              {
+                "event": "final_notice",
+                "date": "January 2, 2020",
+                "date_iso": "2020-01-02",
+                "context": "Appellant requested an internal disciplinary hearing; however, his request was not filed timely. A Final Notice of Disciplinary Action (FNDA), dated January 2, 2020, was personally served on appeliant. The FNDA sustained the charges of other sufficient cause as set forth in the PNDA as failure to follow rules, re"
+              },
+              {
+                "event": "final_notice",
+                "date": "January 2, 2020",
+                "date_iso": "2020-01-02",
+                "context": "ciplinary action entered in the Final Notice of Disciplinary Action of New Jersey Department of Transportation, against appellant, Robert Nguetsop on January 2, 2020, is hereby REVERSED. It is ORDERED that the disciplinary action entered in the Final Notice of Disciplinary Action of New Jersey Department of Transp"
+              },
+              {
+                "event": "submitted",
+                "date": "February 20, 2020",
+                "date_iso": "2020-02-20",
+                "context": "ether it was for leaving the job early or taking a vacation day, while putting in eight hours on his timesheet. Bayous sent an email to Emily Hall on February 20, 2020, wherein he stated that the appellant submitted a fraudulent timesheet after his supervisor advised him to change his time due to leaving the job ear"
+              },
+              {
+                "event": "received",
+                "date": "March 11, 2020",
+                "date_iso": "2020-03-11",
+                "context": "rning and they both returned to the shop around 11:30 a.m. The appellant told him that he was going to leave early. Id. Anderson sent an email, dated March 11, 2020, to Emily Hall which states: Good morning, Emily, received Billy Neese s statement in regard to Robert's unauthorized leave on June 14, yesterday at"
+              },
+              {
+                "event": "hearing",
+                "date": "June 25, 2020",
+                "date_iso": "2020-06-25",
+                "context": "g days. The effective date of the suspension was not finalized at that date. Appellant did not request an internal disciplinary hearing. A FNDA dated June 25, 2020, was personally served on appellant. The FNDA sustained the charges of other sufficient cause as set forth in the PNDA as, unauthorized absence, leav"
+              },
+              {
+                "event": "hearing",
+                "date": "December 21, 2021",
+                "date_iso": "2021-12-21",
+                "context": "r consolidation was issued. After several prehearing conferences were conducted, a hearing date was assigned. The matter was scheduled to be heard on December 21, 2021, however the appellant's father passed away in Cameroon, West Africa, and appellant requested an adjournment to attend the funeral. A hearing was hel"
+              },
+              {
+                "event": "hearing",
+                "date": "July 15, 2022",
+                "date_iso": "2022-07-15",
+                "context": "to him because of difficulty understanding the written English. After a short discussion off the record with the parties, the matter was continued to July 15, 2022, to allow the appellant the opportunity to obtain a translator/interpreter. Hearings were conducted via ZOOM on July 15, 2022, and September 28, 2022"
+              },
+              {
+                "event": "record_closed",
+                "date": "July 15, 2022",
+                "date_iso": "2022-07-15",
+                "context": "matter was continued to July 15, 2022, to allow the appellant the opportunity to obtain a translator/interpreter. Hearings were conducted via ZOOM on July 15, 2022, and September 28, 2022. The parties submitted closing briefs on December 12, 2022, and the record closed at that time. TESTIMONY For Respondent: Bil"
+              },
+              {
+                "event": "record_closed",
+                "date": "September 28, 2022",
+                "date_iso": "2022-09-28",
+                "context": "d to July 15, 2022, to allow the appellant the opportunity to obtain a translator/interpreter. Hearings were conducted via ZOOM on July 15, 2022, and September 28, 2022. The parties submitted closing briefs on December 12, 2022, and the record closed at that time. TESTIMONY For Respondent: Billy Nees (Nees) testified"
+              },
+              {
+                "event": "record_closed",
+                "date": "December 12, 2022",
+                "date_iso": "2022-12-12",
+                "context": "o obtain a translator/interpreter. Hearings were conducted via ZOOM on July 15, 2022, and September 28, 2022. The parties submitted closing briefs on December 12, 2022, and the record closed at that time. TESTIMONY For Respondent: Billy Nees (Nees) testified that in 2019 he worked for the NJDOT as a microelectronic"
+              },
+              {
+                "event": "record_closed",
+                "date": "January 13, 2023",
+                "date_iso": "2023-01-13",
+                "context": "w Jersey Department of Transportation (Matthew J. Platkin, Attorney General, State of New Jersey, attorney) Record Closed: December 12, 2023 Decided: January 13, 2023 BEFORE JOAN M. BURKE, ALJ: STATEMENT OF THE CASE AND PROCEDURAL HISTORY The New Jersey Department of Transportation (respondent or DOT) brings a majo"
+              },
+              {
+                "event": "record_closed",
+                "date": "December 12, 2023",
+                "date_iso": "2023-12-12",
+                "context": "eral, for the respondent New Jersey Department of Transportation (Matthew J. Platkin, Attorney General, State of New Jersey, attorney) Record Closed: December 12, 2023 Decided: January 13, 2023 BEFORE JOAN M. BURKE, ALJ: STATEMENT OF THE CASE AND PROCEDURAL HISTORY The New Jersey Department of Transportation (respon"
+              }
+            ],
+            "timeline_features": {
+              "event_count": 13,
+              "has_submission": true,
+              "has_deadline": false,
+              "has_approval": false,
+              "has_denial": false,
+              "has_extension_request": false,
+              "has_wtp_start": false,
+              "has_wtp_end": false,
+              "has_preliminary_notice": true,
+              "has_final_notice": true,
+              "has_record_closed": true,
+              "has_commission_meeting": false,
+              "has_certification": false,
+              "has_appointment": false,
+              "has_time_extension_request": false,
+              "days_submission_after_deadline": null
+            },
+            "keywords": [
+              "approved",
+              "denied",
+              "major_discipline",
+              "procedural",
+              "submitted"
+            ]
+          },
+          "vote": "unanimous",
+          "decision_type": "appeal",
+          "appeal_type": "major_discipline",
+          "agency_name": "NEW JERSEY DEPARTMENT OF TRANSPORTATION",
+          "agency_level": "state",
+          "meeting_date": "2023-02-22",
+          "year": 2023,
+          "url": "https://www.nj.gov/csc/about/meetings/minutes/decisions/2023pdf/02-22-23/A006%20NGUETSOP ROBERT.PDF",
+          "data_confidence": 1.0
+        },
+        "score": 0.7063,
+        "breakdown": {
+          "timeline": 0.75,
+          "arguments": 1.0,
+          "issues": 1.0,
+          "title": 0.0,
+          "headnote": 0.3158,
+          "topics": 0.6667,
+          "metadata": 0.65,
+          "outcome": 1.0,
+          "confidence_factor": 1.0
+        }
+      },
+      {
+        "case": {
+          "id": 3241,
+          "title": "In the Matter of Matthew Radecky, B",
+          "title_tokens": [
+            "matthew",
+            "radecky"
+          ],
+          "headnote": "Major discipline involving Matthew Radecky, B and City of Plainfield. Outcome: reversed. Topics: major discipline, appeal, municipal service, reversed outcome.",
+          "headnote_tokens": [
+            "major",
+            "discipline",
+            "involving",
+            "matthew",
+            "radecky",
+            "city",
+            "plainfield",
+            "outcome",
+            "reversed",
+            "topics",
+            "major",
+            "discipline",
+            "municipal",
+            "reversed",
+            "outcome"
+          ],
+          "outcome": "reversed",
+          "issues": [
+            "discipline",
+            "oal_referral",
+            "procedural_issue"
+          ],
+          "arguments": [
+            "arbitrary_capricious",
+            "burden_issue",
+            "procedural_failure"
+          ],
+          "topic_tags": [
+            "major discipline",
+            "appeal",
+            "municipal service",
+            "reversed outcome",
+            "discipline",
+            "oal referral",
+            "procedural issue",
+            "arbitrary capricious",
+            "burden issue",
+            "procedural failure",
+            "back pay",
+            "reinstatement",
+            "disciplinary removal"
+          ],
+          "facts": {
+            "appeal_type": "major_discipline",
+            "wtp": false,
+            "extension": false,
+            "extension_requested": false,
+            "timeliness_issue": false,
+            "extension_outcome": "unknown",
+            "dates": [
+              "September 21, 1989",
+              "January 12, 1993",
+              "April 1, 2007",
+              "February 24, 2010",
+              "March 15, 2018",
+              "03/11/2021",
+              "03/16/2021",
+              "03/17/2021",
+              "March 22, 2021",
+              "March 24, 2021",
+              "March 25, 2021",
+              "03/30/2021",
+              "04/01/2021",
+              "04/13/2021",
+              "04/17/2021",
+              "04/18/2021",
+              "04/19/2021",
+              "07/02/2021",
+              "07/12/2021",
+              "07/14/2021",
+              "July 21, 2021",
+              "08/02/2021",
+              "08/03/2021",
+              "August 12, 2021",
+              "08/13/2021",
+              "August 16, 2021",
+              "August 18, 2021",
+              "August 20, 2021",
+              "08/23/2021",
+              "08/24/2021",
+              "08/27/2021",
+              "08/31/2021",
+              "September 7, 2021",
+              "09/08/2021",
+              "09/09/2021",
+              "September 14, 2021",
+              "09/15/2021",
+              "09/16/2021",
+              "09/23/2021",
+              "October 7, 2021",
+              "10/22/2021",
+              "10/25/2021",
+              "10/26/2021",
+              "10/31/2021",
+              "April 5, 2022",
+              "April 7, 2022",
+              "April 18, 2022",
+              "April 19, 2022",
+              "May 3, 2022",
+              "May 18, 2022",
+              "June 7, 2022",
+              "July 21, 2022",
+              "August 24, 2022",
+              "October 25, 2022",
+              "February 15, 2023",
+              "March 28, 2023",
+              "May 3, 2023"
+            ],
+            "event_dates": [
+              {
+                "event": "final_notice",
+                "date": "March 16, 2021",
+                "date_iso": "2021-03-16",
+                "context": "decky disobeyed a direct order for desk duty and neglected his assigned duty by not showing up for work as outlined in detail below stemming from the March 16, 2021 incident. A Final Notice of Disciplinary Action (FNDA) (J4) dated October 7, 2021, was issued to Radecky sustaining all charges and ordering his remo"
+              },
+              {
+                "event": "preliminary_notice",
+                "date": "March 25, 2021",
+                "date_iso": "2021-03-25",
+                "context": "Order dated August 12, 2021 J-38 Preliminary Notice of Disciplinary Action dated August 24, 2022 J-39 E-mail from Chief Robb to Staff Sergeants dated March 25, 2021 51 - Be - - a 7 I in 1 1 I I . te ye x, - i a8 1 x x 7 1 7 i a 6 Z Z cd x I - é wt Bi a 1 I -s J rs : 7 We a 7"
+              },
+              {
+                "event": "received",
+                "date": "April 17, 2021",
+                "date_iso": "2021-04-17",
+                "context": "an ) was working patrol for the Township the night of April 17, 2021. Tinsman testified that Chief Robb was also working patrol with him the night of April 17, 2021. Tinsman testified that at one point he received a radio transmission for either he or Chief Robb to contact dispatch. Tinsman testified that at some"
+              },
+              {
+                "event": "received",
+                "date": "April 17, 2021",
+                "date_iso": "2021-04-17",
+                "context": "is characterized by his own attorney. Radecky received treatment and continues to receive treatment for the mental lapse that caused the incident on April 17, 2021. While there is no dispute that something happened on April 17, 2021. As stipulated above, prior to the instant matters, appellant received only one"
+              },
+              {
+                "event": "received",
+                "date": "April 17, 2021",
+                "date_iso": "2021-04-17",
+                "context": "continues to receive treatment for the mental lapse that caused the incident on April 17, 2021. While there is no dispute that something happened on April 17, 2021. As stipulated above, prior to the instant matters, appellant received only one (1) minor discipline during his entire tenure at the Pohatcong P.D. H"
+              },
+              {
+                "event": "final_notice",
+                "date": "April 17, 2021",
+                "date_iso": "2021-04-17",
+                "context": "ted October 7, 2021 J-2 Preliminary Notice of Disciplinary Action dated October 25, 2021 J-3 Final Notice of Disciplinary Action dated April 5, 2022 (April 17, 2021 Incident) J-4 Final Notice of Disciplinary Action dated April 5, 2022 (Six Separate Incidents) J-5 1A 21-D-001 J-6 1A 21-D-004 J-7 1A 21-D-005 J-8 1A"
+              },
+              {
+                "event": "received",
+                "date": "April 18, 2021",
+                "date_iso": "2021-04-18",
+                "context": "TPD since 2003. On the night in question, while he was off-duty, Cozze testified that he received a knock on his door at home in the early morning of April 18, 2021 from Officer Cliff Tinsman ( Tinsman ) and was notified by Tinsman that Chief Robb was trying to contact him. Cozze testified that the Chief told him"
+              },
+              {
+                "event": "filed",
+                "date": "August 12, 2021",
+                "date_iso": "2021-08-12",
+                "context": "failed to perform his duty as a sergeant and neglected to fill the shift leaving an officer to work alone with no back up. Charge No. 4: On Thursday, August 12, 2021 the Warren County Prosecutor's Office filed for TERPO against Sgt. Radecky, Lt. Derick Kries, and Sgt Teddy Garcia went to Radecky's residence, , to"
+              },
+              {
+                "event": "preliminary_notice",
+                "date": "August 12, 2021",
+                "date_iso": "2021-08-12",
+                "context": "rs Policies and Procedures J-36 Report from Institute of Forensic Psychology dated August 18, 2021 J-37 Temporary Extreme Risk Protective Order dated August 12, 2021 J-38 Preliminary Notice of Disciplinary Action dated August 24, 2022 J-39 E-mail from Chief Robb to Staff Sergeants dated March 25, 2021 51 - Be - -"
+              },
+              {
+                "event": "preliminary_notice",
+                "date": "August 18, 2021",
+                "date_iso": "2021-08-18",
+                "context": "OA for 2020-2021 J-35 Office of the Attorney General Internal Affairs Policies and Procedures J-36 Report from Institute of Forensic Psychology dated August 18, 2021 J-37 Temporary Extreme Risk Protective Order dated August 12, 2021 J-38 Preliminary Notice of Disciplinary Action dated August 24, 2022 J-39 E-mail f"
+              },
+              {
+                "event": "appointment",
+                "date": "August 27, 2021",
+                "date_iso": "2021-08-27",
+                "context": "cky needed to provide Chief Robb with a weekly doctor's note. Radecky testified that he did not tell Chief Robb about his cancelled appointment until August 27, 2021. Radecky believed the note he provided to Robb should have been a sufficient explanation. Cause the -- the stipulations were that it had to be in a l"
+              },
+              {
+                "event": "appointment",
+                "date": "08/27/2021",
+                "date_iso": "2021-08-27",
+                "context": "from Dsg. Barsony to Radecky and Frank Cioffi, Esq. encl 1A Complaint Notification (1A 21-D-005) & 8/31/2021 Representation Letter from Cioffi J-10-M 8/27/2021 Email from Frank Cioffi, Esq. to Chief Robb and Springfield Psychological Note for 8/27/21 appointment J-10-N/P Emails (8/31/21 9/15/21) between Chie"
+              },
+              {
+                "event": "appointment",
+                "date": "08/27/2021",
+                "date_iso": "2021-08-27",
+                "context": "05) & 8/31/2021 Representation Letter from Cioffi J-10-M 8/27/2021 Email from Frank Cioffi, Esq. to Chief Robb and Springfield Psychological Note for 8/27/21 appointment J-10-N/P Emails (8/31/21 9/15/21) between Chief Robb, Frank Cioffi, Esq., Dsg. Barsony, and Art Thibault, Esq. re completion of IA interv"
+              },
+              {
+                "event": "appointment",
+                "date": "08/31/2021",
+                "date_iso": "2021-08-31",
+                "context": "from Cioffi J-10-M 8/27/2021 Email from Frank Cioffi, Esq. to Chief Robb and Springfield Psychological Note for 8/27/21 appointment J-10-N/P Emails (8/31/21 9/15/21) between Chief Robb, Frank Cioffi, Esq., Dsg. Barsony, and Art Thibault, Esq. re completion of IA interviews for open IA matters J-10-O0 Emai"
+              },
+              {
+                "event": "appointment",
+                "date": "09/15/2021",
+                "date_iso": "2021-09-15",
+                "context": "offi J-10-M 8/27/2021 Email from Frank Cioffi, Esq. to Chief Robb and Springfield Psychological Note for 8/27/21 appointment J-10-N/P Emails (8/31/21 9/15/21) between Chief Robb, Frank Cioffi, Esq., Dsg. Barsony, and Art Thibault, Esq. re completion of IA interviews for open IA matters J-10-O0 Emails betwe"
+              },
+              {
+                "event": "preliminary_notice",
+                "date": "October 7, 2021",
+                "date_iso": "2021-10-07",
+                "context": "he violations should not amount to a removal if the instant charges are upheld. The first Preliminary Notice of Disciplinary Action (PNDA) (J1) dated October 7, 2021 was issued to Radecky alleging failing to follow an order to take the first phase of a fitness for duty examination by Chief Robb ( Robb ) on March 1"
+              },
+              {
+                "event": "final_notice",
+                "date": "October 7, 2021",
+                "date_iso": "2021-10-07",
+                "context": "ot showing up for work as outlined in detail below stemming from the March 16, 2021 incident. A Final Notice of Disciplinary Action (FNDA) (J4) dated October 7, 2021, was issued to Radecky sustaining all charges and ordering his removal effective on a date TBD to be determined. The other allegations stemming from"
+              },
+              {
+                "event": "preliminary_notice",
+                "date": "October 7, 2021",
+                "date_iso": "2021-10-07",
+                "context": "olice Officer with the Township of Pohatcong. 2. On or about September 2018, Petitioner was promoted to the rank of Sergeant with the Township. 3. On October 7, 2021 as well as October 25, 2021, Petitioner was served with a Preliminary Notice of Disciplinary Action. Both PNDAs sought Petitioner's removal from his"
+              },
+              {
+                "event": "removal_or_termination",
+                "date": "October 7, 2021",
+                "date_iso": "2021-10-07",
+                "context": "action of the appointing authority is MODIFIED from removal to a 6-month suspension for the appellant in his position as a Police Sergeant, effective October 7, 2021. Should the Commissioner conclude the penalty is properly modified from a removal to a six-month suspension, Radecky may be entitled to mitigated bac"
+              },
+              {
+                "event": "preliminary_notice",
+                "date": "October 25, 2021",
+                "date_iso": "2021-10-25",
+                "context": "DA\"). The FNDA sustained all of the charges within the PNDA and removed Radecky from employment. (J4) Preliminary Notice of Disciplinary Action dated October 25, 2021: Charges: N.J.A.C. 4A:2-2.3(a)(6) Conduct unbecoming a public employee; N.J.A.C. 4A:2-2.3(a)(12) Other sufficient cause; Pohatcong Township Police De"
+              },
+              {
+                "event": "final_notice",
+                "date": "October 25, 2021",
+                "date_iso": "2021-10-25",
+                "context": ". Sgt Radecky later admitted that his BAC at the hospital was approximately 0.27 (J2) Per this second PNDA, Radecky was also immediately suspended on October 25, 2021. On April 5, 2022, the County issued a Final Notice of Disciplinary Action (\"FNDA ). The FNDA sustained all of the charges within the PNDA and remove"
+              },
+              {
+                "event": "preliminary_notice",
+                "date": "October 25, 2021",
+                "date_iso": "2021-10-25",
+                "context": "ship of Pohatcong. 2. On or about September 2018, Petitioner was promoted to the rank of Sergeant with the Township. 3. On October 7, 2021 as well as October 25, 2021, Petitioner was served with a Preliminary Notice of Disciplinary Action. Both PNDAs sought Petitioner's removal from his position with the Township."
+              },
+              {
+                "event": "final_notice",
+                "date": "April 5, 2022",
+                "date_iso": "2022-04-05",
+                "context": "auses & J as outlined in the attached addendum as relayed below. These charged were sustained and a Final Notice of Disciplinary Action was issued on April 5, 2022 noting another removal to be effective immediately. (J3) As a result of the above, the appellant requested a hearing and filed his appeal with the Of"
+              },
+              {
+                "event": "final_notice",
+                "date": "April 5, 2022",
+                "date_iso": "2022-04-05",
+                "context": "ilure to perform duties; (2) insubordination; (6) conduct unbecoming a public employee; (7) neglect of duty; and (12) other sufficient cause. (J1) On April 5, 2022, the Department issued a Final Notice of Disciplinary Action ( FNDA\"). The FNDA sustained all of the charges within the PNDA and removed Radecky from"
+              },
+              {
+                "event": "final_notice",
+                "date": "April 5, 2022",
+                "date_iso": "2022-04-05",
+                "context": "dmitted that his BAC at the hospital was approximately 0.27 (J2) Per this second PNDA, Radecky was also immediately suspended on October 25, 2021. On April 5, 2022, the County issued a Final Notice of Disciplinary Action (\"FNDA ). The FNDA sustained all of the charges within the PNDA and removed Radecky from emp"
+              },
+              {
+                "event": "received",
+                "date": "April 5, 2022",
+                "date_iso": "2022-04-05",
+                "context": "al Notices of Disciplinary Action 5. The two (2) FNDAs effectively terminated Petitioner from his position with the Township. 6. Prior to the two (2) April 5, 2022 FNDAs, Petitioner received no more than a minor discipline during his tenure with the Township. Accordingly, and based upon due consideration of the"
+              },
+              {
+                "event": "final_notice",
+                "date": "April 5, 2022",
+                "date_iso": "2022-04-05",
+                "context": "inary Action dated October 7, 2021 J-2 Preliminary Notice of Disciplinary Action dated October 25, 2021 J-3 Final Notice of Disciplinary Action dated April 5, 2022 (April 17, 2021 Incident) J-4 Final Notice of Disciplinary Action dated April 5, 2022 (Six Separate Incidents) J-5 1A 21-D-001 J-6 1A 21-D-004 J-7 1A"
+              },
+              {
+                "event": "final_notice",
+                "date": "April 5, 2022",
+                "date_iso": "2022-04-05",
+                "context": "October 25, 2021 J-3 Final Notice of Disciplinary Action dated April 5, 2022 (April 17, 2021 Incident) J-4 Final Notice of Disciplinary Action dated April 5, 2022 (Six Separate Incidents) J-5 1A 21-D-001 J-6 1A 21-D-004 J-7 1A 21-D-005 J-8 1A 21-D-006 J-9 1A 21-D-007 J-10 IA Investigation Report dated 9/16/2021"
+              },
+              {
+                "event": "filed",
+                "date": "May 3, 2022",
+                "date_iso": "2022-05-03",
+                "context": "filed his appeal with the Office of Administrative Law (OAL), pursuant to N.J.S.A. 40A:14-202(d). Radecky originally filed his appeal with the OAL on May 3, 2022. The matter was originally assigned to me on May 18, 2022. Subsequently, after conferencing the case, the parties realized that the original file was"
+              },
+              {
+                "event": "filed",
+                "date": "May 18, 2022",
+                "date_iso": "2022-05-18",
+                "context": "AL), pursuant to N.J.S.A. 40A:14-202(d). Radecky originally filed his appeal with the OAL on May 3, 2022. The matter was originally assigned to me on May 18, 2022. Subsequently, after conferencing the case, the parties realized that the original file was missing the second FNDA. As a result of the deficiency, t"
+              },
+              {
+                "event": "received",
+                "date": "June 7, 2022",
+                "date_iso": "2022-06-07",
+                "context": "was adjourned to fix the filing to include the J4 FNDA and to be consolidated with the original file. As a result, the appeal was not perfected until June 7, 2022. With consent of his adversary, and in the normal course, a waiver letter of back pay was received on July 21, 2022 waiving the requirement that Rade"
+              },
+              {
+                "event": "received",
+                "date": "July 21, 2022",
+                "date_iso": "2022-07-21",
+                "context": "the appeal was not perfected until June 7, 2022. With consent of his adversary, and in the normal course, a waiver letter of back pay was received on July 21, 2022 waiving the requirement that Radecky be restored to pay status if a final determination is not rendered in 180 days from the conclusion of the final"
+              },
+              {
+                "event": "preliminary_notice",
+                "date": "August 24, 2022",
+                "date_iso": "2022-08-24",
+                "context": "chology dated August 18, 2021 J-37 Temporary Extreme Risk Protective Order dated August 12, 2021 J-38 Preliminary Notice of Disciplinary Action dated August 24, 2022 J-39 E-mail from Chief Robb to Staff Sergeants dated March 25, 2021 51 - Be - - a 7 I in 1 1 I I . te ye x, - i a8 1 x x 7 1 7 i a 6 Z Z cd x I - é w"
+              },
+              {
+                "event": "hearing",
+                "date": "October 25, 2022",
+                "date_iso": "2022-10-25",
+                "context": "of the final day of hearing. set the case down for inperson hearings at Appeliant s request which were heard on October 3, October 14, October 18 and October 25, 2022. Upon receiving the post-hearing submissions accordingly closed the record. ISSUES PRESENTED Should the disciplinary charges outlined below against S"
+              },
+              {
+                "event": "record_closed",
+                "date": "February 15, 2023",
+                "date_iso": "2023-02-15",
+                "context": "LLC, attorneys) Christopher M. Kurek, Esq., for respondent Pohatcong Twp. PD (Apruzzese, McDermott, Mastro & Murphy, P.C., attorneys) Record Closed: February 15, 2023 Decided: March 28, 2023 BEFORE DANIELLE PASQUALE, ALJ: STATEMENT OF THE CASE AND PROCEDURAL HISTORY Matthew Radecky ( Appellant or Radecky ) appeals"
+              },
+              {
+                "event": "record_closed",
+                "date": "March 28, 2023",
+                "date_iso": "2023-03-28",
+                "context": "r M. Kurek, Esq., for respondent Pohatcong Twp. PD (Apruzzese, McDermott, Mastro & Murphy, P.C., attorneys) Record Closed: February 15, 2023 Decided: March 28, 2023 BEFORE DANIELLE PASQUALE, ALJ: STATEMENT OF THE CASE AND PROCEDURAL HISTORY Matthew Radecky ( Appellant or Radecky ) appeals from the decision of the"
+              }
+            ],
+            "timeline_features": {
+              "event_count": 36,
+              "has_submission": true,
+              "has_deadline": false,
+              "has_approval": false,
+              "has_denial": false,
+              "has_extension_request": false,
+              "has_wtp_start": false,
+              "has_wtp_end": false,
+              "has_preliminary_notice": true,
+              "has_final_notice": true,
+              "has_record_closed": true,
+              "has_commission_meeting": false,
+              "has_certification": false,
+              "has_appointment": true,
+              "has_time_extension_request": false,
+              "days_submission_after_deadline": null
+            },
+            "keywords": [
+              "approved",
+              "denied",
+              "major_discipline",
+              "procedural",
+              "submitted"
+            ]
+          },
+          "vote": "unanimous",
+          "decision_type": "appeal",
+          "appeal_type": "major_discipline",
+          "agency_name": "City of Plainfield",
+          "agency_level": "municipal",
+          "meeting_date": "2023-05-03",
+          "year": 2023,
+          "url": "https://www.nj.gov/csc/about/meetings/minutes/decisions/2023pdf/05-03-23/A009%20RADECKY MATTHEW.pdf",
+          "data_confidence": 1.0
+        },
+        "score": 0.6991,
+        "breakdown": {
+          "timeline": 0.6,
+          "arguments": 1.0,
+          "issues": 1.0,
+          "title": 0.0,
+          "headnote": 0.3158,
+          "topics": 0.8571,
+          "metadata": 0.65,
+          "outcome": 1.0,
+          "confidence_factor": 1.0
+        }
+      },
+      {
+        "case": {
+          "id": 34,
+          "title": "In the Matter of Rene Cruz, a County Correctional Police Officer",
+          "title_tokens": [
+            "rene",
+            "cruz",
+            "county",
+            "correctional",
+            "police",
+            "officer"
+          ],
+          "headnote": "Major discipline involving Rene Cruz, a County Correctional Police Officer and OF THE Department of Corrections. Outcome: granted. Topics: major discipline, appeal, state service, granted outcome.",
+          "headnote_tokens": [
+            "major",
+            "discipline",
+            "involving",
+            "rene",
+            "cruz",
+            "county",
+            "correctional",
+            "police",
+            "officer",
+            "corrections",
+            "outcome",
+            "granted",
+            "topics",
+            "major",
+            "discipline",
+            "granted",
+            "outcome"
+          ],
+          "outcome": "granted",
+          "issues": [
+            "discipline",
+            "oal_referral",
+            "procedural_issue"
+          ],
+          "arguments": [
+            "arbitrary_capricious",
+            "burden_issue",
+            "procedural_failure"
+          ],
+          "topic_tags": [
+            "major discipline",
+            "appeal",
+            "state service",
+            "granted outcome",
+            "discipline",
+            "oal referral",
+            "procedural issue",
+            "arbitrary capricious",
+            "burden issue",
+            "procedural failure",
+            "disciplinary suspension",
+            "settlement"
+          ],
+          "facts": {
+            "appeal_type": "major_discipline",
+            "wtp": false,
+            "extension": false,
+            "extension_requested": false,
+            "timeliness_issue": false,
+            "extension_outcome": "unknown",
+            "dates": [
+              "May 10, 2002",
+              "July 12, 2002",
+              "March 19, 2007",
+              "03/14/2013",
+              "03/15/2013",
+              "03/18/2013",
+              "03/21/2013",
+              "03/26/2013",
+              "03/14/2014",
+              "03/20/2014",
+              "09/04/2021",
+              "09/06/2021",
+              "09/07/2021",
+              "September 13, 2021",
+              "09/16/2021",
+              "09/15/2022",
+              "09/16/2022",
+              "10/04/2022",
+              "10/13/2022",
+              "10/16/2022",
+              "10/18/2022",
+              "10/24/2022",
+              "10/25/2022",
+              "12/01/2022",
+              "12/27/2022",
+              "November 14, 2024",
+              "November 15, 2024",
+              "December 6, 2024",
+              "February 24, 2025",
+              "August 11, 2025",
+              "September 3, 2025",
+              "October 3, 2025",
+              "October 6, 2025",
+              "October 21, 2025",
+              "January 15, 2026",
+              "February 25, 2026",
+              "March 17, 2026"
+            ],
+            "event_dates": [
+              {
+                "event": "record_closed",
+                "date": "September 4, 2021",
+                "date_iso": "2021-09-04",
+                "context": "Counsel) Record Closed: October 21, 2025 Decided: January 15, 2026 BEFORE CARL V. BUCK III, ALJ: STATEMENT OF THE CASE At approximately 1:55 a.m. on September 4, 2021, Rene Cruz (appellant), an offduty Cumberland County Department of Corrections (Cumberland) correctional officer, was involved in a traffic stop (sto"
+              },
+              {
+                "event": "preliminary_notice",
+                "date": "December 27, 2022",
+                "date_iso": "2022-12-27",
+                "context": "violation of N.J.S.A. 39:4-50.2 (Refusal - Ticket 0601-BJ-057851) and to an amended violation of N.J.S.A. 39:4-130 (Immediate Notice of Accident). On December 27, 2022, Cumberland served appellant with a Preliminary Notice of Disciplinary Action (PNDA). The charges listed in the PNDA are violations of: 4. NJAC. 4A:2"
+              },
+              {
+                "event": "final_notice",
+                "date": "November 15, 2024",
+                "date_iso": "2024-11-15",
+                "context": "with a Final Notice of Disciplinary Action (FNDA) sustaining the charges and specifications and imposing the ten-working-day suspension. On or about November 15, 2024, Cruz appealed Cumberland County's determination. The Civil Service Commission transmitted this case to the Office of Administrative Law, where it wa"
+              },
+              {
+                "event": "filed",
+                "date": "December 6, 2024",
+                "date_iso": "2024-12-06",
+                "context": "aled Cumberland County's determination. The Civil Service Commission transmitted this case to the Office of Administrative Law, where it was filed on December 6, 2024, under the Administrative Procedure Act, N.J.S.A. 52:14B-1 to -15, and the act establishing the Office of Administrative Law, N.J.S.A. 52:14F-1 to -2"
+              },
+              {
+                "event": "filed",
+                "date": "February 24, 2025",
+                "date_iso": "2025-02-24",
+                "context": ", N.J.S.A. 52:14F-1 to -23, for a hearing under the Uniform Administrative Procedure Rules, N.J.A.C. 1:1-1.1 to -21.6. The case was assigned to me on February 24, 2025. An issue was brought forth by appellant concerning the 45 day rule. Appellant filed a Motion to Dismiss the disciplinary charges due to a violation"
+              },
+              {
+                "event": "received",
+                "date": "September 3, 2025",
+                "date_iso": "2025-09-03",
+                "context": "N.J.S.A. 40A:14147. The Motion to Dismiss was denied, and the matter proceeded. After numerous conferences with the parties, the hearing was held on September 3, 2025. On October 6, 2025, received the closing brief from Cruz, and on October 3, 2025, received the closing brief from Cumberland County and closed the r"
+              },
+              {
+                "event": "received",
+                "date": "October 6, 2025",
+                "date_iso": "2025-10-06",
+                "context": "he Motion to Dismiss was denied, and the matter proceeded. After numerous conferences with the parties, the hearing was held on September 3, 2025. On October 6, 2025, received the closing brief from Cruz, and on October 3, 2025, received the closing brief from Cumberland County and closed the record. A request to"
+              },
+              {
+                "event": "record_closed",
+                "date": "October 21, 2025",
+                "date_iso": "2025-10-21",
+                "context": ") Jeffrey DiLazzero, Assistant County Counsel, for respondent, Cumberland County Department of Corrections (John Carr, County Counsel) Record Closed: October 21, 2025 Decided: January 15, 2026 BEFORE CARL V. BUCK III, ALJ: STATEMENT OF THE CASE At approximately 1:55 a.m. on September 4, 2021, Rene Cruz (appellant),"
+              },
+              {
+                "event": "record_closed",
+                "date": "January 15, 2026",
+                "date_iso": "2026-01-15",
+                "context": "tant County Counsel, for respondent, Cumberland County Department of Corrections (John Carr, County Counsel) Record Closed: October 21, 2025 Decided: January 15, 2026 BEFORE CARL V. BUCK III, ALJ: STATEMENT OF THE CASE At approximately 1:55 a.m. on September 4, 2021, Rene Cruz (appellant), an offduty Cumberland Cou"
+              },
+              {
+                "event": "received",
+                "date": "January 15, 2026",
+                "date_iso": "2026-01-15",
+                "context": "x 312, Trenton, New Jersey 08625-0312, marked Attention: Exceptions. A copy of any exceptions must be sent to the judge and to the other parties. 2 a January 15, 2026 DATE CARL V. BUCK III, ALJ Date Received at Agency: January 15, 2026 (sent via email) Date Mailed to Parties: January 15, 2026 (sent via email) CVSit"
+              }
+            ],
+            "timeline_features": {
+              "event_count": 10,
+              "has_submission": true,
+              "has_deadline": false,
+              "has_approval": false,
+              "has_denial": false,
+              "has_extension_request": false,
+              "has_wtp_start": false,
+              "has_wtp_end": false,
+              "has_preliminary_notice": true,
+              "has_final_notice": true,
+              "has_record_closed": true,
+              "has_commission_meeting": false,
+              "has_certification": false,
+              "has_appointment": false,
+              "has_time_extension_request": false,
+              "days_submission_after_deadline": null
+            },
+            "keywords": [
+              "denied",
+              "eligible_list",
+              "major_discipline",
+              "procedural",
+              "submitted"
+            ]
+          },
+          "vote": "unanimous",
+          "decision_type": "appeal",
+          "appeal_type": "major_discipline",
+          "agency_name": "OF THE Department of Corrections",
+          "agency_level": "state",
+          "meeting_date": "2026-02-25",
+          "year": 2026,
+          "url": "https://www.nj.gov/csc/about/meetings/minutes/decisions/2026%20pdf%20decisions/2-25-26%20meeting/A004%20CRUZ%20RENE.pdf",
+          "data_confidence": 1.0
+        },
+        "score": 0.6945,
+        "breakdown": {
+          "timeline": 0.75,
+          "arguments": 1.0,
+          "issues": 1.0,
+          "title": 0.5,
+          "headnote": 0.5882,
+          "topics": 0.4706,
+          "metadata": 0.65,
+          "outcome": 0.0,
+          "confidence_factor": 1.0
+        }
+      },
+      {
+        "case": {
+          "id": 398,
+          "title": "In the Matter of Adam Austino",
+          "title_tokens": [
+            "adam",
+            "austino"
+          ],
+          "headnote": "Major discipline involving Adam Austino and City of Vineland Police Department. Outcome: reversed. Topics: major discipline, appeal, municipal service, reversed outcome.",
+          "headnote_tokens": [
+            "major",
+            "discipline",
+            "involving",
+            "adam",
+            "austino",
+            "city",
+            "vineland",
+            "police",
+            "outcome",
+            "reversed",
+            "topics",
+            "major",
+            "discipline",
+            "municipal",
+            "reversed",
+            "outcome"
+          ],
+          "outcome": "reversed",
+          "issues": [
+            "discipline",
+            "oal_referral",
+            "procedural_issue"
+          ],
+          "arguments": [
+            "arbitrary_capricious",
+            "bad_faith",
+            "burden_issue",
+            "procedural_failure"
+          ],
+          "topic_tags": [
+            "major discipline",
+            "appeal",
+            "municipal service",
+            "reversed outcome",
+            "discipline",
+            "oal referral",
+            "procedural issue",
+            "arbitrary capricious",
+            "bad faith",
+            "burden issue",
+            "procedural failure",
+            "ada accommodation",
+            "back pay",
+            "reinstatement",
+            "disciplinary removal"
+          ],
+          "facts": {
+            "appeal_type": "major_discipline",
+            "wtp": false,
+            "extension": false,
+            "extension_requested": false,
+            "timeliness_issue": false,
+            "extension_outcome": "unknown",
+            "dates": [
+              "June 22, 2015",
+              "September 9, 2015",
+              "March 2, 2016",
+              "March 3, 2016",
+              "March 21, 2016",
+              "June 8, 2016",
+              "June 28, 2016",
+              "July 20, 2016",
+              "August 11, 2016",
+              "August 24, 2016",
+              "September 16, 2016",
+              "October 27, 2016",
+              "October 29, 2016",
+              "November 10, 2016",
+              "November 29, 2016",
+              "December 12, 2016",
+              "December 14, 2016",
+              "January 4, 2017",
+              "January 7, 2017",
+              "January 13, 2017",
+              "February 9, 2017",
+              "February 16, 2017",
+              "February 17, 2017",
+              "March 10, 2017",
+              "March 13, 2017",
+              "March 23, 2017",
+              "April 4, 2017",
+              "April 5, 2017",
+              "April 17, 2017",
+              "May 16, 2017",
+              "June 10, 2017",
+              "June 11, 2017",
+              "June 13, 2017",
+              "June 14, 2017",
+              "June 15, 2017",
+              "June 22, 2017",
+              "June 30, 2017",
+              "July 6, 2017",
+              "August 7, 2017",
+              "August 24, 2017",
+              "August 25, 2017",
+              "September 5, 2017",
+              "September 14, 2017",
+              "October 18, 2017",
+              "October 19, 2017",
+              "October 22, 2017",
+              "October 31, 2017",
+              "March 23, 2018",
+              "August 3, 2018",
+              "August 4, 2018",
+              "September 5, 2018",
+              "November 30, 2018",
+              "February 14, 2019",
+              "May 29, 2019",
+              "June 11, 2019",
+              "June 26, 2019",
+              "June 28, 2019",
+              "July 17, 2019",
+              "July 29, 2019",
+              "August 22, 2019",
+              "August 26, 2019",
+              "September 3, 2019",
+              "September 5, 2019",
+              "September 9, 2019",
+              "September 17, 2019",
+              "September 18, 2019",
+              "September 23, 2019",
+              "September 24, 2019",
+              "September 26, 2019",
+              "September 27, 2019",
+              "October 4, 2019",
+              "November 4, 2019",
+              "November 13, 2019",
+              "November 22, 2019",
+              "December 18, 2019",
+              "January 27, 2020",
+              "January 29, 2020",
+              "February 3, 2020",
+              "February 18, 2020",
+              "May 22, 2020",
+              "May 27, 2020",
+              "July 17, 2020",
+              "July 27, 2020",
+              "September 18, 2020",
+              "September 21, 2020",
+              "September 26, 2020",
+              "September 30, 2020",
+              "October 1, 2020",
+              "October 28, 2020",
+              "November 17, 2020",
+              "September 14, 2021",
+              "November 11, 2021",
+              "November 12, 2021",
+              "November 15, 2021",
+              "November 22, 2021",
+              "November 29, 2021",
+              "June 24, 2022",
+              "July 29, 2022",
+              "October 21, 2022",
+              "November 2, 2022",
+              "January 11, 2023",
+              "January 23, 2023",
+              "March 6, 2023",
+              "March 7, 2023",
+              "March 9, 2023",
+              "March 23, 2023",
+              "April 17, 2023",
+              "April 19, 2023",
+              "April 20, 2023",
+              "May 2, 2023",
+              "May 17, 2023",
+              "May 18, 2023",
+              "May 24, 2023",
+              "May 30, 2023",
+              "June 9, 2023",
+              "July 5, 2023",
+              "July 10, 2023",
+              "July 13, 2023",
+              "July 17, 2023",
+              "November 1, 2023",
+              "December 21, 2023",
+              "02/05/2024",
+              "March 20, 2024"
+            ],
+            "event_dates": [
+              {
+                "event": "received",
+                "date": "December 14, 2016",
+                "date_iso": "2016-12-14",
+                "context": "to make it work. Austino did not tell Wolf to activate the live stream as he was not familiar with the software and did not know how to access it. On December 14, 2016, Austino received a call from Chief Codispoti telling him that Pacitto was in his office and upset about wiretapping. Austino then called Fulcher to"
+              },
+              {
+                "event": "filed",
+                "date": "December 14, 2016",
+                "date_iso": "2016-12-14",
+                "context": "he knowledge of the officers. Pacitto believed this was a violation of the NJ wiretapping law. Pacitto also filed a grievance with Chief Codispoti on December 14, 2016, which was denied by Chief Beu on January 7, 2017, indicating that Captain Austino s order to activate the microphones in all vehicles was already re"
+              },
+              {
+                "event": "filed",
+                "date": "January 4, 2017",
+                "date_iso": "2017-01-04",
+                "context": "eau by officers who were less qualified and her junior. Soon after the grievance was filed, Chief Codispoti retired and Beu was promoted to chief. On January 4, 2017, Chief Beu responded to the grievance indicating that Austino s order to activate the microphones in all vehicles was rescinded on December 14, 2016."
+              },
+              {
+                "event": "received",
+                "date": "April 17, 2017",
+                "date_iso": "2017-04-17",
+                "context": "on for this incident. Around May 1, Shaw received notification from Lieutenant Casiano that he was assigned an internal affairs investigation into an April 17, 2017, street crimes car stop that Shaw had assisted in. During the stop, the canine was not needed, but Shaw had used a field cocaine test wipe to test a"
+              },
+              {
+                "event": "received",
+                "date": "May 16, 2017",
+                "date_iso": "2017-05-16",
+                "context": "m in-house, and the number of which was shocking when only six internal affairs complaints were processed, with most of them coming from citizens. On May 16, 2017, Shaw received a notification from Tom Riordan regarding a complaint involving other rule violations specifically a suppression issue which occurred"
+              },
+              {
+                "event": "received",
+                "date": "June 10, 2017",
+                "date_iso": "2017-06-10",
+                "context": "Paragraph five references the MVR system and wiretap issues. Paragraph six references the B.B. matter. Paragraph seven references the T.C. arrest on June 10, 2017. Gelfand received all of these IA files in May 2020. His report starts off with the December 2015 Finley take-home vehicle and Len Wolf and does not"
+              },
+              {
+                "event": "received",
+                "date": "June 10, 2017",
+                "date_iso": "2017-06-10",
+                "context": "ontcue received discipline for this exchange but did not specify the kind of discipline he received and under what charge specifically. Regarding the June 10, 2017, arrest of T.C. and the specifications of the charges against Austino state: On June 10', 2017, Captain Austino, while working on a street assignment"
+              },
+              {
+                "event": "appointment",
+                "date": "August 24, 2017",
+                "date_iso": "2017-08-24",
+                "context": "eland and handled employment matters. The associate solicitor position was an appointed position. All of the officers were represented by counsel. An August 24, 2017, email from Mr. Benson to Mr. Tonetta advised There were also some truthfulness questions concerning Lt. Casiano s denial of certain facts during his"
+              },
+              {
+                "event": "received",
+                "date": "June 28, 2019",
+                "date_iso": "2019-06-28",
+                "context": "of the prosecutor s investigation report of the PBA wiretapping complaint from Tonetta, who received a copy from the prosecutor s office (R35). In a June 28, 2019, telephone conversation, Gelfand requested Austino to provide him with any documentation regarding Austino s CEPA claims regarding the street crimes"
+              },
+              {
+                "event": "filed",
+                "date": "July 17, 2019",
+                "date_iso": "2019-07-17",
+                "context": "had broad discretion to either let Gelfand have them or not and if it was up to them, they would not give them to him. The Chief told Gelfand in that July 17, 2019, conversation that Austino had filed a grievance with the County Prosecutor's office stating that the whole investigation assigned to Gelfand was ill"
+              },
+              {
+                "event": "filed",
+                "date": "February 18, 2020",
+                "date_iso": "2020-02-18",
+                "context": "in Austino s federal CEPA complaint filed by Austino s attorney that Lt. Casiano lied to plaintiff during the investigation. (R78.) By letter, dated February 18, 2020, Solicitor Tonetta complained to Chief Beu that an IA investigation be done concerning Austino s release of confidential IA information. This was for"
+              },
+              {
+                "event": "received",
+                "date": "September 18, 2020",
+                "date_iso": "2020-09-18",
+                "context": "fe instructions of what attorney to call and how to get in touch with bail bondsmen should she suddenly hear he was arrested in Cumberland County. On September 18, 2020, Gelfand s attorney, Mr. Petersen received a letter from the prosecutor's office declining criminal prosecution and administratively closing the case"
+              },
+              {
+                "event": "final_notice",
+                "date": "November 15, 2021",
+                "date_iso": "2021-11-15",
+                "context": "5, 2024 BEFORE CATHERINE A. TUOHY, ALJ: STATEMENT OF THE CASE Appellant, Adam Austino, a Vineland City Police Captain, appeals his removal, effective November 15, 2021, pursuant to a Final Notice of Disciplinary Action (FNDA) dated October 21, 2022 (J-1). The charges presented include: Count 1: NJ.A.C. 4A:2-2.3(a)(1"
+              },
+              {
+                "event": "filed",
+                "date": "November 15, 2021",
+                "date_iso": "2021-11-15",
+                "context": "Notice of Disciplinary Action (FNDA) sustaining the charges in the amended preliminary notice and removing Captain Austino from employment, effective November 15, 2021. (J-1.) Appellant filed a direct filing removal appeal on November 2, 2022, with the Office of Administrative Law (OAL) where it was filed as a conte"
+              },
+              {
+                "event": "hearing",
+                "date": "November 15, 2021",
+                "date_iso": "2021-11-15",
+                "context": "-McRae communicated to Mr. Bell, Mr. Benson, and her staff that she wished for VPD to stand down and wait until they discussed the matter with her on November 15, 2021, before proceeding. Mr. Benson responded that the meeting scheduled as to Austino, Beu, and Riordan was a Loudermill hearing to afford the officers a"
+              },
+              {
+                "event": "final_notice",
+                "date": "October 21, 2022",
+                "date_iso": "2022-10-21",
+                "context": "ino, a Vineland City Police Captain, appeals his removal, effective November 15, 2021, pursuant to a Final Notice of Disciplinary Action (FNDA) dated October 21, 2022 (J-1). The charges presented include: Count 1: NJ.A.C. 4A:2-2.3(a)(12) Other sufficient cause for improper employment practices retaliation and/or di"
+              },
+              {
+                "event": "final_notice",
+                "date": "October 21, 2022",
+                "date_iso": "2022-10-21",
+                "context": "amended with an amended Schedule A . (J-2.) Appellant requested a departmental hearing which was conducted on various dates in June and July 2022. On October 21, 2022, respondent issued a Final Notice of Disciplinary Action (FNDA) sustaining the charges in the amended preliminary notice and removing Captain Austino"
+              },
+              {
+                "event": "removal_or_termination",
+                "date": "October 21, 2022",
+                "date_iso": "2022-10-21",
+                "context": "of Schedule A, Count IV is DISMISSED. ORDER It is ORDERED that the charges and specifications made against the appellant set forth in the FNDA dated October 21, 2022, are not sustained. Appellant's appeal is GRANTED and the charges are DISMISSED. It is further ORDERED that appellant's removal is REVERSED. hereby F"
+              },
+              {
+                "event": "filed",
+                "date": "November 2, 2022",
+                "date_iso": "2022-11-02",
+                "context": "reliminary notice and removing Captain Austino from employment, effective November 15, 2021. (J-1.) Appellant filed a direct filing removal appeal on November 2, 2022, with the Office of Administrative Law (OAL) where it was filed as a contested case pursuant to N.J.S.A. 52:14B-1 to -15; N.J.S.A. 52: 14F-1 to -13."
+              },
+              {
+                "event": "hearing",
+                "date": "January 11, 2023",
+                "date_iso": "2023-01-11",
+                "context": "o N.J.S.A. 52:14B-1 to -15; N.J.S.A. 52: 14F-1 to -13. An order denying the consolidation of this appeal with those of Beu and Riordan was entered on January 11, 2023, by ALJ Calemmo. A prehearing order was entered January 23, 2023. There were numerous telephone status conferences conducted. There were fourteen day"
+              },
+              {
+                "event": "hearing",
+                "date": "January 23, 2023",
+                "date_iso": "2023-01-23",
+                "context": "enying the consolidation of this appeal with those of Beu and Riordan was entered on January 11, 2023, by ALJ Calemmo. A prehearing order was entered January 23, 2023. There were numerous telephone status conferences conducted. There were fourteen days of hearing: March 6, 2023, March 7, 2023, March 9, 2023, March"
+              },
+              {
+                "event": "hearing",
+                "date": "March 6, 2023",
+                "date_iso": "2023-03-06",
+                "context": "mo. A prehearing order was entered January 23, 2023. There were numerous telephone status conferences conducted. There were fourteen days of hearing: March 6, 2023, March 7, 2023, March 9, 2023, March 23, 2023, April 17, 2023, April 19, 2023, April 20, 2023, May 17, 2023, May 18, 2023, May 24, 2023, May 30, 2023"
+              },
+              {
+                "event": "hearing",
+                "date": "March 7, 2023",
+                "date_iso": "2023-03-07",
+                "context": "g order was entered January 23, 2023. There were numerous telephone status conferences conducted. There were fourteen days of hearing: March 6, 2023, March 7, 2023, March 9, 2023, March 23, 2023, April 17, 2023, April 19, 2023, April 20, 2023, May 17, 2023, May 18, 2023, May 24, 2023, May 30, 2023, July 5, 2023,"
+              },
+              {
+                "event": "hearing",
+                "date": "March 9, 2023",
+                "date_iso": "2023-03-09",
+                "context": "ered January 23, 2023. There were numerous telephone status conferences conducted. There were fourteen days of hearing: March 6, 2023, March 7, 2023, March 9, 2023, March 23, 2023, April 17, 2023, April 19, 2023, April 20, 2023, May 17, 2023, May 18, 2023, May 24, 2023, May 30, 2023, July 5, 2023, July 10, 2023,"
+              },
+              {
+                "event": "hearing",
+                "date": "March 23, 2023",
+                "date_iso": "2023-03-23",
+                "context": ", 2023. There were numerous telephone status conferences conducted. There were fourteen days of hearing: March 6, 2023, March 7, 2023, March 9, 2023, March 23, 2023, April 17, 2023, April 19, 2023, April 20, 2023, May 17, 2023, May 18, 2023, May 24, 2023, May 30, 2023, July 5, 2023, July 10, 2023, and July 13, 20"
+              },
+              {
+                "event": "hearing",
+                "date": "April 17, 2023",
+                "date_iso": "2023-04-17",
+                "context": "re numerous telephone status conferences conducted. There were fourteen days of hearing: March 6, 2023, March 7, 2023, March 9, 2023, March 23, 2023, April 17, 2023, April 19, 2023, April 20, 2023, May 17, 2023, May 18, 2023, May 24, 2023, May 30, 2023, July 5, 2023, July 10, 2023, and July 13, 2023. On June 9, 2"
+              },
+              {
+                "event": "hearing",
+                "date": "April 19, 2023",
+                "date_iso": "2023-04-19",
+                "context": "phone status conferences conducted. There were fourteen days of hearing: March 6, 2023, March 7, 2023, March 9, 2023, March 23, 2023, April 17, 2023, April 19, 2023, April 20, 2023, May 17, 2023, May 18, 2023, May 24, 2023, May 30, 2023, July 5, 2023, July 10, 2023, and July 13, 2023. On June 9, 2023, an Order wa"
+              },
+              {
+                "event": "hearing",
+                "date": "April 20, 2023",
+                "date_iso": "2023-04-20",
+                "context": "ferences conducted. There were fourteen days of hearing: March 6, 2023, March 7, 2023, March 9, 2023, March 23, 2023, April 17, 2023, April 19, 2023, April 20, 2023, May 17, 2023, May 18, 2023, May 24, 2023, May 30, 2023, July 5, 2023, July 10, 2023, and July 13, 2023. On June 9, 2023, an Order was entered return"
+              },
+              {
+                "event": "hearing",
+                "date": "May 17, 2023",
+                "date_iso": "2023-05-17",
+                "context": "ed. There were fourteen days of hearing: March 6, 2023, March 7, 2023, March 9, 2023, March 23, 2023, April 17, 2023, April 19, 2023, April 20, 2023, May 17, 2023, May 18, 2023, May 24, 2023, May 30, 2023, July 5, 2023, July 10, 2023, and July 13, 2023. On June 9, 2023, an Order was entered returning Captain Au"
+              },
+              {
+                "event": "hearing",
+                "date": "May 18, 2023",
+                "date_iso": "2023-05-18",
+                "context": "fourteen days of hearing: March 6, 2023, March 7, 2023, March 9, 2023, March 23, 2023, April 17, 2023, April 19, 2023, April 20, 2023, May 17, 2023, May 18, 2023, May 24, 2023, May 30, 2023, July 5, 2023, July 10, 2023, and July 13, 2023. On June 9, 2023, an Order was entered returning Captain Austino to pay s"
+              },
+              {
+                "event": "hearing",
+                "date": "May 24, 2023",
+                "date_iso": "2023-05-24",
+                "context": "of hearing: March 6, 2023, March 7, 2023, March 9, 2023, March 23, 2023, April 17, 2023, April 19, 2023, April 20, 2023, May 17, 2023, May 18, 2023, May 24, 2023, May 30, 2023, July 5, 2023, July 10, 2023, and July 13, 2023. On June 9, 2023, an Order was entered returning Captain Austino to pay status on May 2"
+              },
+              {
+                "event": "record_closed",
+                "date": "December 21, 2023",
+                "date_iso": "2023-12-21",
+                "context": "INO, CITY OF VINELAND. Katherine Hartman, Esgq., for appellant William F. Cook, Esq., for respondent (Brown & Connery, LLP, attorneys) Record closed: December 21, 2023 Decided: February 5, 2024 BEFORE CATHERINE A. TUOHY, ALJ: STATEMENT OF THE CASE Appellant, Adam Austino, a Vineland City Police Captain, appeals his"
+              },
+              {
+                "event": "record_closed",
+                "date": "February 5, 2024",
+                "date_iso": "2024-02-05",
+                "context": "erine Hartman, Esgq., for appellant William F. Cook, Esq., for respondent (Brown & Connery, LLP, attorneys) Record closed: December 21, 2023 Decided: February 5, 2024 BEFORE CATHERINE A. TUOHY, ALJ: STATEMENT OF THE CASE Appellant, Adam Austino, a Vineland City Police Captain, appeals his removal, effective Novembe"
+              }
+            ],
+            "timeline_features": {
+              "event_count": 33,
+              "has_submission": true,
+              "has_deadline": false,
+              "has_approval": false,
+              "has_denial": false,
+              "has_extension_request": false,
+              "has_wtp_start": false,
+              "has_wtp_end": false,
+              "has_preliminary_notice": false,
+              "has_final_notice": true,
+              "has_record_closed": true,
+              "has_commission_meeting": false,
+              "has_certification": false,
+              "has_appointment": true,
+              "has_time_extension_request": false,
+              "days_submission_after_deadline": null
+            },
+            "keywords": [
+              "approved",
+              "bad_faith",
+              "deadline",
+              "denied",
+              "discrimination",
+              "major_discipline",
+              "procedural",
+              "submitted"
+            ]
+          },
+          "vote": "unanimous",
+          "decision_type": "appeal",
+          "appeal_type": "major_discipline",
+          "agency_name": "City of Vineland Police Department",
+          "agency_level": "municipal",
+          "meeting_date": "2024-03-20",
+          "year": 2024,
+          "url": "https://www.nj.gov/csc/about/meetings/minutes/decisions/2024%20pdf decisions/3-20-24 meeting/A002 Austino Adam.pdf",
+          "data_confidence": 1.0
+        },
+        "score": 0.683,
+        "breakdown": {
+          "timeline": 0.75,
+          "arguments": 0.75,
+          "issues": 1.0,
+          "title": 0.0,
+          "headnote": 0.3684,
+          "topics": 0.75,
+          "metadata": 0.65,
+          "outcome": 1.0,
+          "confidence_factor": 1.0
+        }
+      },
+      {
+        "case": {
+          "id": 1175,
+          "title": "In the Matter of Camilla O Neal, 5",
+          "title_tokens": [
+            "camilla",
+            "neal"
+          ],
+          "headnote": "Major discipline involving Camilla O Neal, 5 and Water Analysis, Trenton Department of Water and Sewer. Outcome: reversed. Topics: major discipline, appeal, reversed outcome, discipline.",
+          "headnote_tokens": [
+            "major",
+            "discipline",
+            "involving",
+            "camilla",
+            "neal",
+            "water",
+            "analysis",
+            "trenton",
+            "water",
+            "sewer",
+            "outcome",
+            "reversed",
+            "topics",
+            "major",
+            "discipline",
+            "reversed",
+            "outcome",
+            "discipline"
+          ],
+          "outcome": "reversed",
+          "issues": [
+            "discipline",
+            "oal_referral",
+            "procedural_issue"
+          ],
+          "arguments": [
+            "arbitrary_capricious",
+            "burden_issue",
+            "procedural_failure"
+          ],
+          "topic_tags": [
+            "major discipline",
+            "appeal",
+            "reversed outcome",
+            "discipline",
+            "oal referral",
+            "procedural issue",
+            "arbitrary capricious",
+            "burden issue",
+            "procedural failure",
+            "back pay",
+            "reinstatement",
+            "disciplinary removal"
+          ],
+          "facts": {
+            "appeal_type": "major_discipline",
+            "wtp": false,
+            "extension": false,
+            "extension_requested": false,
+            "timeliness_issue": false,
+            "extension_outcome": "unknown",
+            "dates": [
+              "December 6, 1999",
+              "January 24, 2000",
+              "February 25, 2005",
+              "May 23, 2005",
+              "March 15, 2016",
+              "05/09/2019",
+              "08/06/2019",
+              "October 18, 2019",
+              "November 12, 2019",
+              "11/13/2019",
+              "11/14/2019",
+              "January 1, 2020",
+              "February 3, 2020",
+              "March 20, 2020",
+              "03/24/2020",
+              "June 2, 2020",
+              "April 21, 2021",
+              "May 18, 2021",
+              "March 10, 2022",
+              "April 25, 2022",
+              "June 15, 2022",
+              "June 20, 2022"
+            ],
+            "event_dates": [
+              {
+                "event": "final_notice",
+                "date": "October 18, 2019",
+                "date_iso": "2019-10-18",
+                "context": "en after she completed the testing procedures. PROCEDURAL HISTORY This appeal arises from the March 24, 2020, Final Notice of Disciplinary Action. On October 18, 2019, TWW issued a Preliminary Notice of Disciplinary Action charging the appellant under N.J.A.C. 4A:2-2.3(a) with incompetency, inefficiency, or failure"
+              },
+              {
+                "event": "certification",
+                "date": "November 13, 2019",
+                "date_iso": "2019-11-13",
+                "context": "se its certification. Here, O'Neal documented the water samples as having been read. This created a false report. Brown-Humphrey first learned of the November 13, 2019, incident when Brooks called her into the laboratory to report that two raw samples were found in the water bath and no one could provide an explanat"
+              },
+              {
+                "event": "final_notice",
+                "date": "February 3, 2020",
+                "date_iso": "2020-02-03",
+                "context": ".A.C. 4A:2-2.3(a)(6); neglect of duty, N.J.A.C. 4A:2-2.3(a)(7); and other sufficient cause, N.J.A.C. 4A:2-2.3(a)(12). After a departmental hearing on February 3, 2020, TWW issued a Final Notice of Disciplinary Action on March 24, 2020, sustaining two of the original five charges, incompetency, inefficiency, or fail"
+              },
+              {
+                "event": "final_notice",
+                "date": "March 24, 2020",
+                "date_iso": "2020-03-24",
+                "context": "r samples and cannot be held responsible for actions taken after she completed the testing procedures. PROCEDURAL HISTORY This appeal arises from the March 24, 2020, Final Notice of Disciplinary Action. On October 18, 2019, TWW issued a Preliminary Notice of Disciplinary Action charging the appellant under N.J.A."
+              },
+              {
+                "event": "final_notice",
+                "date": "March 24, 2020",
+                "date_iso": "2020-03-24",
+                "context": "her sufficient cause, N.J.A.C. 4A:2-2.3(a)(12). After a departmental hearing on February 3, 2020, TWW issued a Final Notice of Disciplinary Action on March 24, 2020, sustaining two of the original five charges, incompetency, inefficiency, or failure to perform duties, N.J.A.C. 4A:2-2.3(a)(1), and neglect of duty,"
+              },
+              {
+                "event": "record_closed",
+                "date": "April 21, 2021",
+                "date_iso": "2021-04-21",
+                "context": "Office of Administrative Law for hearing as a contested case pursuant to N.J.S.A. 52:14B-1 to -15 and N.J.S.A. 14F-1 to -13. The matter was heard on April 21, 2021, and May 18, 2021. The record closed after final submissions and completion of post-hearing conference calls on March 10, 2022. FACTUAL DISCUSSION AN"
+              },
+              {
+                "event": "record_closed",
+                "date": "May 18, 2021",
+                "date_iso": "2021-05-18",
+                "context": "ative Law for hearing as a contested case pursuant to N.J.S.A. 52:14B-1 to -15 and N.J.S.A. 14F-1 to -13. The matter was heard on April 21, 2021, and May 18, 2021. The record closed after final submissions and completion of post-hearing conference calls on March 10, 2022. FACTUAL DISCUSSION AND FINDINGS Backgro"
+              },
+              {
+                "event": "record_closed",
+                "date": "March 10, 2022",
+                "date_iso": "2022-03-10",
+                "context": "on of State, County and Municipal Employees New Jersey, AFL-CIO, Staff attorneys) Wesley Bridges, Esq., for respondent City of Trenton Record Closed: March 10, 2022 Decided: April 25, 2022 BEFORE MARY ANN BOGAN, ALJ: STATEMENT OF THE CASE Appeliant, Camilla O Neal, a laboratory technician at respondent, Trenton W"
+              },
+              {
+                "event": "record_closed",
+                "date": "March 10, 2022",
+                "date_iso": "2022-03-10",
+                "context": "he matter was heard on April 21, 2021, and May 18, 2021. The record closed after final submissions and completion of post-hearing conference calls on March 10, 2022. FACTUAL DISCUSSION AND FINDINGS Background By way of background, the TWW is a municipal water utility owned and operated by the City of Trenton, New"
+              },
+              {
+                "event": "record_closed",
+                "date": "April 25, 2022",
+                "date_iso": "2022-04-25",
+                "context": "Municipal Employees New Jersey, AFL-CIO, Staff attorneys) Wesley Bridges, Esq., for respondent City of Trenton Record Closed: March 10, 2022 Decided: April 25, 2022 BEFORE MARY ANN BOGAN, ALJ: STATEMENT OF THE CASE Appeliant, Camilla O Neal, a laboratory technician at respondent, Trenton Water Works (TWW), appeal"
+              }
+            ],
+            "timeline_features": {
+              "event_count": 10,
+              "has_submission": false,
+              "has_deadline": false,
+              "has_approval": false,
+              "has_denial": false,
+              "has_extension_request": false,
+              "has_wtp_start": false,
+              "has_wtp_end": false,
+              "has_preliminary_notice": false,
+              "has_final_notice": true,
+              "has_record_closed": true,
+              "has_commission_meeting": false,
+              "has_certification": true,
+              "has_appointment": false,
+              "has_time_extension_request": false,
+              "days_submission_after_deadline": null
+            },
+            "keywords": [
+              "denied",
+              "eligible_list",
+              "major_discipline",
+              "procedural",
+              "submitted"
+            ]
+          },
+          "vote": "unknown",
+          "decision_type": "appeal",
+          "appeal_type": "major_discipline",
+          "agency_name": "Water Analysis, Trenton Department of Water and Sewer",
+          "agency_level": "unknown",
+          "meeting_date": "2022-06-15",
+          "year": 2022,
+          "url": "https://www.nj.gov/csc/about/meetings/archive/2022/June 2022.zip#member=June 2022/6-15-22/A005 ONEAL CAMILLA.PDF",
+          "data_confidence": 0.98
+        },
+        "score": 0.6771,
+        "breakdown": {
+          "timeline": 0.5,
+          "arguments": 1.0,
+          "issues": 1.0,
+          "title": 0.0,
+          "headnote": 0.3,
+          "topics": 0.9231,
+          "metadata": 0.6,
+          "outcome": 1.0,
+          "confidence_factor": 0.9975
+        }
+      }
+    ],
+    "cluster_size": 30,
+    "cluster_analysis": {
+      "arguments": [
+        {
+          "argument": "bad_faith",
+          "count": 4,
+          "wins": 4,
+          "win_rate": 1.0
+        },
+        {
+          "argument": "arbitrary_capricious",
+          "count": 18,
+          "wins": 16,
+          "win_rate": 0.889
+        },
+        {
+          "argument": "burden_issue",
+          "count": 29,
+          "wins": 22,
+          "win_rate": 0.759
+        },
+        {
+          "argument": "procedural_failure",
+          "count": 23,
+          "wins": 16,
+          "win_rate": 0.696
+        }
+      ],
+      "issues": {
+        "discipline": 30,
+        "oal_referral": 30,
+        "procedural_issue": 23,
+        "timeliness": 1
+      },
+      "outcomes": {
+        "reversed": 21,
+        "granted": 2,
+        "denied": 5,
+        "affirmed": 1,
+        "dismissed": 1
+      },
+      "votes": {
+        "unanimous": 16,
+        "unknown": 9,
+        "split": 5
+      },
+      "appeal_types": {
+        "major_discipline": 30
+      },
+      "agency_levels": {
+        "municipal": 13,
+        "county": 8,
+        "state": 7,
+        "unknown": 2
+      },
+      "topics": {
+        "major discipline": 30,
+        "appeal": 30,
+        "municipal service": 13,
+        "reversed outcome": 21,
+        "discipline": 30,
+        "oal referral": 30,
+        "procedural issue": 23,
+        "arbitrary capricious": 18,
+        "burden issue": 29,
+        "procedural failure": 23,
+        "ada accommodation": 4,
+        "back pay": 21,
+        "reinstatement": 20,
+        "disciplinary removal": 25,
+        "disciplinary suspension": 11,
+        "county service": 8,
+        "disciplinary demotion": 2,
+        "state service": 7,
+        "granted outcome": 2,
+        "settlement": 4,
+        "bad faith": 4,
+        "exam administration": 1,
+        "denied outcome": 5,
+        "residency": 1,
+        "affirmed outcome": 1,
+        "timeliness": 1,
+        "dismissed outcome": 1
+      }
+    },
+    "recommendations": {
+      "cluster_size": 75,
+      "recommendations": [
+        {
+          "argument": "bad_faith",
+          "count": 11,
+          "wins": 10,
+          "win_rate": 0.909
+        },
+        {
+          "argument": "arbitrary_capricious",
+          "count": 43,
+          "wins": 32,
+          "win_rate": 0.744
+        },
+        {
+          "argument": "burden_issue",
+          "count": 68,
+          "wins": 48,
+          "win_rate": 0.706
+        },
+        {
+          "argument": "procedural_failure",
+          "count": 50,
+          "wins": 28,
+          "win_rate": 0.56
+        }
+      ],
+      "analysis": {
+        "arguments": [
+          {
+            "argument": "bad_faith",
+            "count": 11,
+            "wins": 10,
+            "win_rate": 0.909
+          },
+          {
+            "argument": "arbitrary_capricious",
+            "count": 43,
+            "wins": 32,
+            "win_rate": 0.744
+          },
+          {
+            "argument": "burden_issue",
+            "count": 68,
+            "wins": 48,
+            "win_rate": 0.706
+          },
+          {
+            "argument": "procedural_failure",
+            "count": 50,
+            "wins": 28,
+            "win_rate": 0.56
+          }
+        ],
+        "issues": {
+          "discipline": 75,
+          "oal_referral": 75,
+          "procedural_issue": 50,
+          "timeliness": 3
+        },
+        "outcomes": {
+          "reversed": 47,
+          "granted": 4,
+          "denied": 15,
+          "affirmed": 2,
+          "dismissed": 5,
+          "remanded": 1,
+          "modified": 1
+        },
+        "votes": {
+          "unanimous": 38,
+          "unknown": 30,
+          "split": 7
+        },
+        "appeal_types": {
+          "major_discipline": 75
+        },
+        "agency_levels": {
+          "municipal": 25,
+          "county": 22,
+          "state": 17,
+          "unknown": 9,
+          "local_authority": 2
+        },
+        "topics": {
+          "major discipline": 75,
+          "appeal": 75,
+          "municipal service": 25,
+          "reversed outcome": 47,
+          "discipline": 75,
+          "oal referral": 75,
+          "procedural issue": 50,
+          "arbitrary capricious": 43,
+          "burden issue": 68,
+          "procedural failure": 50,
+          "ada accommodation": 12,
+          "back pay": 49,
+          "reinstatement": 35,
+          "disciplinary removal": 63,
+          "disciplinary suspension": 26,
+          "county service": 22,
+          "disciplinary demotion": 7,
+          "state service": 17,
+          "granted outcome": 4,
+          "settlement": 4,
+          "bad faith": 11,
+          "exam administration": 2,
+          "denied outcome": 15,
+          "residency": 5,
+          "affirmed outcome": 2,
+          "timeliness": 3,
+          "dismissed outcome": 5,
+          "education requirements": 2,
+          "medical review panel": 1,
+          "exam score challenge": 1,
+          "remanded outcome": 1,
+          "local authority service": 2,
+          "confidentiality": 2,
+          "modified outcome": 1
+        }
+      }
+    }
+  }
+}

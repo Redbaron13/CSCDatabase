@@ -1,0 +1,317 @@
+- generic [ref=e3]:
+  - banner [ref=e6]:
+    - generic [ref=e9]:
+      - button "Deploy" [ref=e11] [cursor=pointer]:
+        - generic [ref=e13]: Deploy
+      - button "Main menu" [ref=e15] [cursor=pointer]:
+        - img [ref=e16]
+  - generic [ref=e19]:
+    - heading "CSC Precedent Finder and Timeline ML Analyzer" [level=1] [ref=e24]:
+      - text: CSC Precedent Finder and Timeline ML Analyzer
+      - generic [ref=e25]:
+        - link "Link to heading":
+          - /url: "#csc-precedent-finder-and-timeline-ml-analyzer"
+          - img
+    - generic [ref=e29]:
+      - generic [ref=e30]:
+        - tablist [ref=e32]:
+          - tab "Search" [selected] [ref=e33] [cursor=pointer]:
+            - paragraph [ref=e35]: Search
+          - tab "Vote Review" [ref=e36] [cursor=pointer]:
+            - paragraph [ref=e38]: Vote Review
+          - tab "Database Health" [ref=e39] [cursor=pointer]:
+            - paragraph [ref=e41]: Database Health
+          - tab "Case Research" [ref=e42] [cursor=pointer]:
+            - paragraph [ref=e44]: Case Research
+          - tab "Pattern Dashboard" [ref=e45] [cursor=pointer]:
+            - paragraph [ref=e47]: Pattern Dashboard
+          - tab "Saved Reports" [ref=e48] [cursor=pointer]:
+            - paragraph [ref=e50]: Saved Reports
+          - tab "Timeline ML Predictor" [ref=e51] [cursor=pointer]:
+            - paragraph [ref=e53]: Timeline ML Predictor
+          - tab "Predict Existing Case" [ref=e54] [cursor=pointer]:
+            - paragraph [ref=e56]: Predict Existing Case
+          - tab "Argument Optimizer" [ref=e57] [cursor=pointer]:
+            - paragraph [ref=e59]: Argument Optimizer
+        - tabpanel "Search" [ref=e62]:
+          - generic [ref=e63]:
+            - heading "Search Decisions" [level=2] [ref=e68]:
+              - text: Search Decisions
+              - generic [ref=e69]:
+                - link "Link to heading":
+                  - /url: "#search-decisions"
+                  - img
+            - generic [ref=e71]:
+              - paragraph [ref=e75]: Full-text search
+              - textbox "Full-text search" [active] [ref=e78]:
+                - /placeholder: working test period extension deadline
+                - text: Austino
+            - generic [ref=e80]:
+              - generic [ref=e82]:
+                - generic [ref=e84]:
+                  - paragraph [ref=e88]: Decision Type
+                  - generic [ref=e90]:
+                    - combobox "Decision Type" [ref=e93]
+                    - img "open" [ref=e95]
+                - generic [ref=e98]:
+                  - paragraph [ref=e102]: Appeal Type
+                  - generic [ref=e104]:
+                    - combobox "Appeal Type" [ref=e107]
+                    - img "open" [ref=e109]
+              - generic [ref=e112]:
+                - generic [ref=e114]:
+                  - paragraph [ref=e118]: Outcome
+                  - generic [ref=e120]:
+                    - combobox "Outcome" [ref=e123]
+                    - img "open" [ref=e125]
+                - generic [ref=e128]:
+                  - paragraph [ref=e132]: Agency Level
+                  - generic [ref=e134]:
+                    - combobox "Agency Level" [ref=e137]
+                    - img "open" [ref=e139]
+              - generic [ref=e142]:
+                - generic [ref=e144]:
+                  - paragraph [ref=e148]: Vote
+                  - generic [ref=e150]:
+                    - combobox "Vote" [ref=e153]
+                    - img "open" [ref=e155]
+                - generic [ref=e158]:
+                  - paragraph [ref=e162]: Issue contains
+                  - textbox "Issue contains" [ref=e165]:
+                    - /placeholder: working_test_period
+                - generic [ref=e167]:
+                  - paragraph [ref=e171]: Agency contains
+                  - textbox "Agency contains" [ref=e174]:
+                    - /placeholder: Mercer County
+              - generic [ref=e176]:
+                - generic [ref=e178]:
+                  - paragraph [ref=e182]: Confidence
+                  - generic [ref=e184]:
+                    - combobox "Confidence" [ref=e187]
+                    - img "open" [ref=e189]
+                - generic [ref=e192]:
+                  - paragraph [ref=e196]: Topic Tag
+                  - generic [ref=e198]:
+                    - combobox "Topic Tag" [ref=e201]
+                    - img "open" [ref=e203]
+            - paragraph [ref=e1960]: "Results: 5"
+            - button "Save Search Report" [ref=e1963] [cursor=pointer]:
+              - paragraph [ref=e1967]: Save Search Report
+            - heading "#398 - In the Matter of Adam Austino" [level=3] [ref=e1973]:
+              - text: "#398 - In the Matter of Adam Austino"
+              - generic [ref=e1974]:
+                - link "Link to heading":
+                  - /url: "#398-in-the-matter-of-adam-austino"
+                  - img
+            - paragraph [ref=e1979]: "Data Confidence: 1.000 (likely_clean)"
+            - paragraph [ref=e1984]: "Major discipline involving Adam Austino and City of Vineland Police Department. Result: Appeal granted; removal reversed. ALJ recommendation: reverse the removal. Topics: major discipline, discipline, procedural issue, arbitrary capricious."
+            - paragraph [ref=e1989]: "Topics: major discipline, discipline, procedural issue, arbitrary capricious, bad faith, burden issue, procedural failure, ada accommodation, back pay, reinstatement, disciplinary removal"
+            - generic [ref=e1991]:
+              - generic [ref=e1993]:
+                - paragraph [ref=e1998]: "Agency: City of Vineland Police Department"
+                - paragraph [ref=e2003]: "Agency Level: municipal"
+                - paragraph [ref=e2008]: "Appointing Authority: City of Vineland Police Department"
+              - generic [ref=e2010]:
+                - paragraph [ref=e2015]: "Appeal Type: major_discipline"
+                - paragraph [ref=e2020]: "CSC Docket: 2023-932"
+                - paragraph [ref=e2025]: "Outcome: granted"
+                - paragraph [ref=e2030]: "Vote: unanimous"
+                - paragraph [ref=e2035]: "Vote Details: Allison Chris Myers: yes, Dolores Gorczyca: yes"
+              - generic [ref=e2037]:
+                - paragraph [ref=e2042]: "Issues: discipline,procedural_issue"
+                - paragraph [ref=e2047]: "Arguments: arbitrary_capricious,bad_faith,burden_issue,procedural_failure"
+                - paragraph [ref=e2052]: "Meeting Date: 2024-03-20"
+                - paragraph [ref=e2057]: "Source Kind: commission"
+                - paragraph [ref=e2062]: "Counts: yes=2 no=0 abstain=0 recuse=0"
+            - paragraph [ref=e2067]:
+              - text: "[Open Decision]("
+              - link "https://www.nj.gov/csc/about/meetings/minutes/decisions/2024%20pdf" [ref=e2068] [cursor=pointer]:
+                - /url: https://www.nj.gov/csc/about/meetings/minutes/decisions/2024%20pdf
+              - text: decisions/3-20-24 meeting/A002 Austino Adam.pdf)
+            - button "Find Similar Cases" [ref=e2071] [cursor=pointer]:
+              - paragraph [ref=e2075]: Find Similar Cases
+            - group [ref=e2078]:
+              - generic "keyboard_arrow_right Extracted Facts / Timeline" [ref=e2079] [cursor=pointer]:
+                - generic [ref=e2080]:
+                  - generic [ref=e2082]: keyboard_arrow_right
+                  - paragraph [ref=e2085]: Extracted Facts / Timeline
+            - group [ref=e2088]:
+              - generic "keyboard_arrow_right Full Text" [ref=e2089] [cursor=pointer]:
+                - generic [ref=e2090]:
+                  - generic [ref=e2092]: keyboard_arrow_right
+                  - paragraph [ref=e2095]: Full Text
+            - heading "#481 - In the Matter of Rudolph Beu" [level=3] [ref=e2101]:
+              - text: "#481 - In the Matter of Rudolph Beu"
+              - generic [ref=e2102]:
+                - link "Link to heading":
+                  - /url: "#481-in-the-matter-of-rudolph-beu"
+                  - img
+            - paragraph [ref=e2107]: "Data Confidence: 1.000 (likely_clean)"
+            - paragraph [ref=e2112]: "Major discipline involving Rudolph Beu and City of Vineland Police Department. Result: Appeal granted; removal reversed. ALJ recommendation: reverse the removal. Topics: major discipline, discipline, procedural issue, timeliness."
+            - paragraph [ref=e2117]: "Topics: major discipline, discipline, procedural issue, timeliness, arbitrary capricious, bad faith, burden issue, ada accommodation, residency, back pay, reinstatement, disciplinary removal"
+            - generic [ref=e2119]:
+              - generic [ref=e2121]:
+                - paragraph [ref=e2126]: "Agency: City of Vineland Police Department"
+                - paragraph [ref=e2131]: "Agency Level: municipal"
+                - paragraph [ref=e2136]: "Appointing Authority: City of Vineland Police Department"
+              - generic [ref=e2138]:
+                - paragraph [ref=e2143]: "Appeal Type: major_discipline"
+                - paragraph [ref=e2148]: "CSC Docket: 2023-939"
+                - paragraph [ref=e2153]: "Outcome: granted"
+                - paragraph [ref=e2158]: "Vote: unanimous"
+                - paragraph [ref=e2163]: "Vote Details: Allison Chris Myers: yes, Delores Gorczyca: yes, Daniel O'Mullan: yes"
+              - generic [ref=e2165]:
+                - paragraph [ref=e2170]: "Issues: discipline,procedural_issue,timeliness"
+                - paragraph [ref=e2175]: "Arguments: arbitrary_capricious,bad_faith,burden_issue"
+                - paragraph [ref=e2180]: "Meeting Date: 2024-01-17"
+                - paragraph [ref=e2185]: "Source Kind: commission"
+                - paragraph [ref=e2190]: "Counts: yes=3 no=0 abstain=0 recuse=0"
+            - paragraph [ref=e2195]:
+              - text: "[Open Decision]("
+              - link "https://www.nj.gov/csc/about/meetings/minutes/decisions/2024%20pdf" [ref=e2196] [cursor=pointer]:
+                - /url: https://www.nj.gov/csc/about/meetings/minutes/decisions/2024%20pdf
+              - text: decisions/1-17-24 meeting/A003 BEU RUDOLPH.pdf)
+            - button "Find Similar Cases" [ref=e2199] [cursor=pointer]:
+              - paragraph [ref=e2203]: Find Similar Cases
+            - group [ref=e2206]:
+              - generic "keyboard_arrow_right Extracted Facts / Timeline" [ref=e2207] [cursor=pointer]:
+                - generic [ref=e2208]:
+                  - generic [ref=e2210]: keyboard_arrow_right
+                  - paragraph [ref=e2213]: Extracted Facts / Timeline
+            - group [ref=e2216]:
+              - generic "keyboard_arrow_right Full Text" [ref=e2217] [cursor=pointer]:
+                - generic [ref=e2218]:
+                  - generic [ref=e2220]: keyboard_arrow_right
+                  - paragraph [ref=e2223]: Full Text
+            - heading "#342 - In the Matter of Thomas Riordan, Fs" [level=3] [ref=e2229]:
+              - text: "#342 - In the Matter of Thomas Riordan, Fs"
+              - generic [ref=e2230]:
+                - link "Link to heading":
+                  - /url: "#342-in-the-matter-of-thomas-riordan-fs"
+                  - img
+            - paragraph [ref=e2235]: "Data Confidence: 0.980 (likely_clean)"
+            - paragraph [ref=e2240]: "Major discipline involving Thomas Riordan, Fs and City of Vineland Police Department. Result: Appeal granted; removal reversed. ALJ recommendation: reverse the removal. Topics: major discipline, discipline, procedural issue, arbitrary capricious."
+            - paragraph [ref=e2245]: "Topics: major discipline, discipline, procedural issue, arbitrary capricious, bad faith, burden issue, procedural failure, ada accommodation, back pay, reinstatement, disciplinary removal"
+            - generic [ref=e2247]:
+              - generic [ref=e2249]:
+                - paragraph [ref=e2254]: "Agency: City of Vineland Police Department"
+                - paragraph [ref=e2259]: "Agency Level: municipal"
+                - paragraph [ref=e2264]: "Appointing Authority: City of Vineland Police Department"
+              - generic [ref=e2266]:
+                - paragraph [ref=e2271]: "Appeal Type: major_discipline"
+                - paragraph [ref=e2276]: "CSC Docket: 2023-979"
+                - paragraph [ref=e2281]: "Outcome: granted"
+                - paragraph [ref=e2286]: "Vote: unknown"
+                - paragraph [ref=e2291]: "Vote Details: {}"
+              - generic [ref=e2293]:
+                - paragraph [ref=e2298]: "Issues: discipline,procedural_issue"
+                - paragraph [ref=e2303]: "Arguments: arbitrary_capricious,bad_faith,burden_issue,procedural_failure"
+                - paragraph [ref=e2308]: "Meeting Date: 2024-06-12"
+                - paragraph [ref=e2313]: "Source Kind: commission"
+                - paragraph [ref=e2318]: "Counts: yes=0 no=0 abstain=0 recuse=0"
+            - paragraph [ref=e2323]:
+              - text: "[Open Decision]("
+              - link "https://www.nj.gov/csc/about/meetings/minutes/decisions/2024%20pdf" [ref=e2324] [cursor=pointer]:
+                - /url: https://www.nj.gov/csc/about/meetings/minutes/decisions/2024%20pdf
+              - text: decisions/6-12-24 meeting/A006 Thomas Riordan.pdf)
+            - button "Find Similar Cases" [ref=e2327] [cursor=pointer]:
+              - paragraph [ref=e2331]: Find Similar Cases
+            - group [ref=e2334]:
+              - generic "keyboard_arrow_right Extracted Facts / Timeline" [ref=e2335] [cursor=pointer]:
+                - generic [ref=e2336]:
+                  - generic [ref=e2338]: keyboard_arrow_right
+                  - paragraph [ref=e2341]: Extracted Facts / Timeline
+            - group [ref=e2344]:
+              - generic "keyboard_arrow_right Full Text" [ref=e2345] [cursor=pointer]:
+                - generic [ref=e2346]:
+                  - generic [ref=e2348]: keyboard_arrow_right
+                  - paragraph [ref=e2351]: Full Text
+            - heading "#205 - In the Matter of Rudolph Beu" [level=3] [ref=e2357]:
+              - text: "#205 - In the Matter of Rudolph Beu"
+              - generic [ref=e2358]:
+                - link "Link to heading":
+                  - /url: "#205-in-the-matter-of-rudolph-beu"
+                  - img
+            - paragraph [ref=e2363]: "Data Confidence: 1.000 (likely_clean)"
+            - paragraph [ref=e2368]: "Back pay request involving Rudolph Beu and City of Vineland Police Department. Result: Appeal granted; back pay awarded. Topics: back pay request, back pay, back pay argument, burden issue."
+            - paragraph [ref=e2373]: "Topics: back pay request, back pay, back pay argument, burden issue, ada accommodation"
+            - generic [ref=e2375]:
+              - generic [ref=e2377]:
+                - paragraph [ref=e2382]: "Agency: City of Vineland Police Department"
+                - paragraph [ref=e2387]: "Agency Level: municipal"
+                - paragraph [ref=e2392]: "Appointing Authority: City of Vineland Police Department"
+              - generic [ref=e2394]:
+                - paragraph [ref=e2399]: "Appeal Type: back_pay"
+                - paragraph [ref=e2404]: "CSC Docket: 2024-1843"
+                - paragraph [ref=e2409]: "Outcome: granted"
+                - paragraph [ref=e2414]: "Vote: unanimous"
+                - paragraph [ref=e2419]: "Vote Details: Allison Chris Myers: yes, Daniel O'Mullan: yes, Christina Mongon: yes"
+              - generic [ref=e2421]:
+                - paragraph [ref=e2426]: "Issues: back_pay"
+                - paragraph [ref=e2431]: "Arguments: back_pay_argument,burden_issue"
+                - paragraph [ref=e2436]: "Meeting Date: 2024-09-25"
+                - paragraph [ref=e2441]: "Source Kind: commission"
+                - paragraph [ref=e2446]: "Counts: yes=3 no=0 abstain=0 recuse=0"
+            - paragraph [ref=e2451]:
+              - text: "[Open Decision]("
+              - link "https://www.nj.gov/csc/about/meetings/minutes/decisions/2024%20pdf" [ref=e2452] [cursor=pointer]:
+                - /url: https://www.nj.gov/csc/about/meetings/minutes/decisions/2024%20pdf
+              - text: decisions/9-25-24 decisions/B-030 09-25-2024 BPG.pdf)
+            - button "Find Similar Cases" [ref=e2455] [cursor=pointer]:
+              - paragraph [ref=e2459]: Find Similar Cases
+            - group [ref=e2462]:
+              - generic "keyboard_arrow_right Extracted Facts / Timeline" [ref=e2463] [cursor=pointer]:
+                - generic [ref=e2464]:
+                  - generic [ref=e2466]: keyboard_arrow_right
+                  - paragraph [ref=e2469]: Extracted Facts / Timeline
+            - group [ref=e2472]:
+              - generic "keyboard_arrow_right Full Text" [ref=e2473] [cursor=pointer]:
+                - generic [ref=e2474]:
+                  - generic [ref=e2476]: keyboard_arrow_right
+                  - paragraph [ref=e2479]: Full Text
+            - heading "#1179 - In the Matter of E.R." [level=3] [ref=e2485]:
+              - text: "#1179 - In the Matter of E.R."
+              - generic [ref=e2486]:
+                - link "Link to heading":
+                  - /url: "#1179-in-the-matter-of-e-r"
+                  - img
+            - paragraph [ref=e2491]: "Data Confidence: 0.980 (likely_clean)"
+            - paragraph [ref=e2496]: "Medical or psychological disqualification involving E.R. and Cumberland County. Result: Appeal granted; disqualification overturned. Topics: medical or psychological disqualification, medical psychological disqualification, burden issue, education requirements."
+            - paragraph [ref=e2501]: "Topics: medical or psychological disqualification, medical psychological disqualification, burden issue, education requirements, ada accommodation, back pay, reinstatement, medical review panel"
+            - generic [ref=e2503]:
+              - generic [ref=e2505]:
+                - paragraph [ref=e2510]: "Agency: Cumberland County"
+                - paragraph [ref=e2515]: "Agency Level: county"
+                - paragraph [ref=e2520]: "Appointing Authority: Cumberland County"
+              - generic [ref=e2522]:
+                - paragraph [ref=e2527]: "Appeal Type: medical_psychological_disqualification"
+                - paragraph [ref=e2532]: "CSC Docket: 2022-565"
+                - paragraph [ref=e2537]: "Outcome: granted"
+                - paragraph [ref=e2542]: "Vote: unknown"
+                - paragraph [ref=e2547]: "Vote Details: Deirdré L. Webster Cobb: yes, Dolores Gorczyca: yes, Diomedes Tsitouras: yes"
+              - generic [ref=e2549]:
+                - paragraph [ref=e2554]: "Issues: medical_psychological_disqualification"
+                - paragraph [ref=e2559]: "Arguments: burden_issue"
+                - paragraph [ref=e2564]: "Meeting Date: 2022-06-15"
+                - paragraph [ref=e2569]: "Source Kind: commission"
+                - paragraph [ref=e2574]: "Counts: yes=3 no=0 abstain=0 recuse=0"
+            - paragraph [ref=e2579]:
+              - text: "[Open Decision]("
+              - link "https://www.nj.gov/csc/about/meetings/archive/2022/June" [ref=e2580] [cursor=pointer]:
+                - /url: https://www.nj.gov/csc/about/meetings/archive/2022/June
+              - text: 2022.zip#member=June 2022/6-15-22/B-001 6-15-22LRG.pdf)
+            - button "Find Similar Cases" [ref=e2583] [cursor=pointer]:
+              - paragraph [ref=e2587]: Find Similar Cases
+            - group [ref=e2590]:
+              - generic "keyboard_arrow_right Extracted Facts / Timeline" [ref=e2591] [cursor=pointer]:
+                - generic [ref=e2592]:
+                  - generic [ref=e2594]: keyboard_arrow_right
+                  - paragraph [ref=e2597]: Extracted Facts / Timeline
+            - group [ref=e2600]:
+              - generic "keyboard_arrow_right Full Text" [ref=e2601] [cursor=pointer]:
+                - generic [ref=e2602]:
+                  - generic [ref=e2604]: keyboard_arrow_right
+                  - paragraph [ref=e2607]: Full Text
+            - separator [ref=e2612]
+      - button "Scroll tabs right" [ref=e205] [cursor=pointer]:
+        - img [ref=e206]

@@ -1,0 +1,97 @@
+- generic [ref=e3]:
+  - banner [ref=e6]:
+    - generic [ref=e9]:
+      - button "Deploy" [ref=e11] [cursor=pointer]:
+        - generic [ref=e13]: Deploy
+      - button "Main menu" [ref=e15] [cursor=pointer]:
+        - img [ref=e16]
+  - generic [ref=e19]:
+    - heading "CSC Precedent Finder and Timeline ML Analyzer" [level=1] [ref=e24]:
+      - text: CSC Precedent Finder and Timeline ML Analyzer
+      - generic [ref=e25]:
+        - link "Link to heading":
+          - /url: "#csc-precedent-finder-and-timeline-ml-analyzer"
+          - img
+    - generic [ref=e29]:
+      - generic [ref=e30]:
+        - tablist [ref=e32]:
+          - tab "Search" [active] [selected] [ref=e33] [cursor=pointer]:
+            - paragraph [ref=e35]: Search
+          - tab "Vote Review" [ref=e36] [cursor=pointer]:
+            - paragraph [ref=e38]: Vote Review
+          - tab "Database Health" [ref=e39] [cursor=pointer]:
+            - paragraph [ref=e41]: Database Health
+          - tab "Case Research" [ref=e42] [cursor=pointer]:
+            - paragraph [ref=e44]: Case Research
+          - tab "Pattern Dashboard" [ref=e45] [cursor=pointer]:
+            - paragraph [ref=e47]: Pattern Dashboard
+          - tab "Saved Reports" [ref=e48] [cursor=pointer]:
+            - paragraph [ref=e50]: Saved Reports
+          - tab "Timeline ML Predictor" [ref=e51] [cursor=pointer]:
+            - paragraph [ref=e53]: Timeline ML Predictor
+          - tab "Predict Existing Case" [ref=e54] [cursor=pointer]:
+            - paragraph [ref=e56]: Predict Existing Case
+          - tab "Argument Optimizer" [ref=e57] [cursor=pointer]:
+            - paragraph [ref=e59]: Argument Optimizer
+        - tabpanel "Search" [ref=e62]:
+          - generic [ref=e63]:
+            - heading "Search Decisions" [level=2] [ref=e68]:
+              - text: Search Decisions
+              - generic [ref=e69]:
+                - link "Link to heading":
+                  - /url: "#search-decisions"
+                  - img
+            - generic [ref=e71]:
+              - paragraph [ref=e75]: Full-text search
+              - textbox "Full-text search" [ref=e78]:
+                - /placeholder: working test period extension deadline
+            - generic [ref=e80]:
+              - generic [ref=e82]:
+                - generic [ref=e84]:
+                  - paragraph [ref=e88]: Decision Type
+                  - generic [ref=e90]:
+                    - combobox "Decision Type" [ref=e93]
+                    - img "open" [ref=e95]
+                - generic [ref=e98]:
+                  - paragraph [ref=e102]: Appeal Type
+                  - generic [ref=e104]:
+                    - combobox "Appeal Type" [ref=e107]
+                    - img "open" [ref=e109]
+              - generic [ref=e112]:
+                - generic [ref=e114]:
+                  - paragraph [ref=e118]: Outcome
+                  - generic [ref=e120]:
+                    - combobox "Outcome" [ref=e123]
+                    - img "open" [ref=e125]
+                - generic [ref=e128]:
+                  - paragraph [ref=e132]: Agency Level
+                  - generic [ref=e134]:
+                    - combobox "Agency Level" [ref=e137]
+                    - img "open" [ref=e139]
+              - generic [ref=e142]:
+                - generic [ref=e144]:
+                  - paragraph [ref=e148]: Vote
+                  - generic [ref=e150]:
+                    - combobox "Vote" [ref=e153]
+                    - img "open" [ref=e155]
+                - generic [ref=e158]:
+                  - paragraph [ref=e162]: Issue contains
+                  - textbox "Issue contains" [ref=e165]:
+                    - /placeholder: working_test_period
+                - generic [ref=e167]:
+                  - paragraph [ref=e171]: Agency contains
+                  - textbox "Agency contains" [ref=e174]:
+                    - /placeholder: Mercer County
+              - generic [ref=e176]:
+                - generic [ref=e178]:
+                  - paragraph [ref=e182]: Confidence
+                  - generic [ref=e184]:
+                    - combobox "Confidence" [ref=e187]
+                    - img "open" [ref=e189]
+                - generic [ref=e192]:
+                  - paragraph [ref=e196]: Topic Tag
+                  - generic [ref=e198]:
+                    - combobox "Topic Tag" [ref=e201]
+                    - img "open" [ref=e203]
+      - button "Scroll tabs right" [ref=e205] [cursor=pointer]:
+        - img [ref=e206]
